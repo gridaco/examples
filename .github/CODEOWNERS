@@ -1,0 +1,8 @@
+# The examples repository maintainers coordinate review with the upstream
+# maintainers listed in CONTRIBUTING.md.
+* @gridaco/hackers-web
+
+# Format-specific review paths.
+/fx-*/ @gridaco/hackers-web
+/film-*/ @gridaco/hackers-web
+/canvas-*/ @gridaco/hackers-web

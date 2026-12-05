@@ -1,0 +1,16 @@
+# Grida Examples
+
+> Standalone Grida FX, Film, and Canvas projects. Each example lives in a top-level folder named for its type and subject.
+
+## Repository
+
+- [README](https://raw.githubusercontent.com/gridaco/examples/main/README.md): Project types and folder naming.
+- [Contributing](https://raw.githubusercontent.com/gridaco/examples/main/CONTRIBUTING.md): How to add and verify an example.
+- [Agent instructions](https://raw.githubusercontent.com/gridaco/examples/main/AGENTS.md): How to work in the repository.
+
+## Project references
+
+- [FX](https://github.com/gridaco/fx): Workflow engine.
+- [N4](https://github.com/gridaco/nothing): Film project tooling.
+- [Film integration](https://github.com/gridaco/grida/pull/1227): Grida Desktop work in progress.
+- [dotcanvas](https://grida.co/dotcanvas): Canvas project format and tooling.

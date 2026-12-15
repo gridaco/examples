@@ -1,0 +1,552 @@
+<scene width="1920" height="1080" frame-rate="24">
+  <group id="hand-to-orbit">
+    <animate attributeName="opacity" fill="freeze">
+      <key frame="0" value="1" ease="hold"/>
+      <key frame="1344" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+      <key frame="1368" value="0"/>
+    </animate>
+    <!-- Local frame 96 lands at 00:44. The two views are 240 units apart and the thumb is 1,200 units ahead. -->
+    <group id="the-drawing" translate-x="398" translate-y="637" rotate="-18">
+      <group id="sight-lines" opacity="1">
+        <group id="one-view" translate-x="0" translate-y="-120" rotate="5.710593137499643">
+          <shape>
+            <path d="M0 0 L1507.48 0"/>
+            <stroke stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+                <animate attributeName="end" fill="freeze">
+                  <key frame="0" value="0" ease="hold"/>
+                  <key frame="218" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="320" value="1" ease="hold"/>
+                  <key frame="486" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="525" value="0.8"/>
+                </animate>
+              </trim>
+              <paint><solid color="#96CBF21C"/></paint></stroke>
+          </shape>
+          <shape>
+            <path d="M0 0 L1507.48 0"/>
+            <stroke stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+                <animate attributeName="end" fill="freeze">
+                  <key frame="0" value="0" ease="hold"/>
+                  <key frame="218" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="320" value="1" ease="hold"/>
+                  <key frame="486" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="525" value="0.8"/>
+                </animate>
+              </trim>
+              <paint><solid color="#96CBF2FF"/></paint></stroke>
+          </shape>
+          <group id="draw-one-view">
+            <animate attributeName="opacity" fill="freeze">
+              <key frame="0" value="0" ease="hold"/>
+              <key frame="218" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+              <key frame="223" value="1" ease="hold"/>
+              <key frame="320" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+              <key frame="328" value="0"/>
+            </animate>
+            <animate attributeName="translate-x" fill="freeze">
+              <key frame="0" value="0" ease="hold"/>
+              <key frame="218" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+              <key frame="320" value="1507.48"/>
+            </animate>
+            <sequence href="art/ice.nothing" begin="0s" dur="1440f" source-start="0s" translate-x="-70.2" translate-y="-70.2" scale-x="0.702" scale-y="0.702"/>
+            <shape>
+              <circle r="6" offset-x="0" offset-y="0"/>
+              <fill><paint><solid color="#FFFADEFF"/></paint></fill>
+            </shape>
+          </group>
+        </group>
+        <group id="second-view" translate-x="0" translate-y="120" rotate="-5.710593137499643">
+          <shape>
+            <path d="M0 0 L1507.48 0"/>
+            <stroke stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+                <animate attributeName="end" fill="freeze">
+                  <key frame="0" value="0" ease="hold"/>
+                  <key frame="468" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="531" value="0.8" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="541" value="0.87" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="560" value="0.8"/>
+                </animate>
+              </trim>
+              <paint><solid color="#FFF3D31C"/></paint></stroke>
+          </shape>
+          <shape>
+            <path d="M0 0 L1507.48 0"/>
+            <stroke stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+                <animate attributeName="end" fill="freeze">
+                  <key frame="0" value="0" ease="hold"/>
+                  <key frame="468" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="531" value="0.8" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="541" value="0.87" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="560" value="0.8"/>
+                </animate>
+              </trim>
+              <paint><solid color="#FFF3D3FF"/></paint></stroke>
+          </shape>
+          <group id="draw-second-view">
+            <animate attributeName="opacity" fill="freeze">
+              <key frame="0" value="0" ease="hold"/>
+              <key frame="468" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+              <key frame="473" value="1" ease="hold"/>
+              <key frame="531" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+              <key frame="539" value="0"/>
+            </animate>
+            <animate attributeName="translate-x" fill="freeze">
+              <key frame="0" value="0" ease="hold"/>
+              <key frame="468" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+              <key frame="531" value="1205.985"/>
+            </animate>
+            <sequence href="art/gold.nothing" begin="0s" dur="1440f" source-start="1.75s" translate-x="-70.2" translate-y="-70.2" scale-x="0.702" scale-y="0.702"/>
+            <shape>
+              <circle r="6" offset-x="0" offset-y="0"/>
+              <fill><paint><solid color="#FFFADEFF"/></paint></fill>
+            </shape>
+          </group>
+        </group>
+        <animate attributeName="opacity" fill="freeze">
+          <key frame="0" value="1" ease="linear"/>
+          <key frame="984" value="1" ease="linear"/>
+          <key frame="1013" value="0" ease="linear"/>
+          <key frame="1230" value="0" ease="linear"/>
+          <key frame="1260" value="1"/>
+        </animate>
+      </group>
+      <group id="find-the-thumb">
+        <group id="possibilities" opacity="1">
+          <group id="guess-1" translate-x="360" translate-y="-84" rotate="5" scale-x="0.9" scale-y="0.9" opacity="0">
+            <group>
+              <animate attributeName="scale-x" fill="freeze">
+                <key frame="0" value="0.95" ease="hold"/>
+                <key frame="360" value="0.95" ease="spline" keySplines="0.38 0 0.35 1"/>
+                <key frame="369" value="1.12" ease="spline" keySplines="0.38 0 0.35 1"/>
+                <key frame="378" value="1"/>
+              </animate>
+              <animate attributeName="scale-y" fill="freeze">
+                <key frame="0" value="0.95" ease="hold"/>
+                <key frame="360" value="0.95" ease="spline" keySplines="0.38 0 0.35 1"/>
+                <key frame="369" value="1.12" ease="spline" keySplines="0.38 0 0.35 1"/>
+                <key frame="378" value="1"/>
+              </animate>
+              <group>
+                <animate attributeName="opacity" fill="freeze">
+                  <key frame="0" value="0" ease="hold"/>
+                  <key frame="360" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="366" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="383" value="0"/>
+                </animate>
+                <sequence href="art/gold.nothing" begin="0s" dur="1440f" source-start="0.75s" translate-x="-116.64" translate-y="-116.64" scale-x="1.166" scale-y="1.166"/>
+                <shape>
+                  <circle r="7" offset-x="0" offset-y="0"/>
+                  <fill><paint><solid color="#FFFCDBFF"/></paint></fill>
+                </shape>
+              </group>
+              <sequence href="art/thumb.nothing" begin="0s" dur="100s" source-start="0s" translate-x="-87" translate-y="-50"/>
+            </group>
+            <animate attributeName="opacity" fill="freeze">
+              <key frame="0" value="0" ease="linear"/>
+              <key frame="360" value="0" ease="linear"/>
+              <key frame="370" value="0.56"/>
+            </animate>
+          </group>
+          <group id="guess-2" translate-x="780" translate-y="-42" rotate="5" scale-x="0.9" scale-y="0.9" opacity="0">
+            <group>
+              <animate attributeName="scale-x" fill="freeze">
+                <key frame="0" value="0.95" ease="hold"/>
+                <key frame="388" value="0.95" ease="spline" keySplines="0.38 0 0.35 1"/>
+                <key frame="397" value="1.12" ease="spline" keySplines="0.38 0 0.35 1"/>
+                <key frame="406" value="1"/>
+              </animate>
+              <animate attributeName="scale-y" fill="freeze">
+                <key frame="0" value="0.95" ease="hold"/>
+                <key frame="388" value="0.95" ease="spline" keySplines="0.38 0 0.35 1"/>
+                <key frame="397" value="1.12" ease="spline" keySplines="0.38 0 0.35 1"/>
+                <key frame="406" value="1"/>
+              </animate>
+              <group>
+                <animate attributeName="opacity" fill="freeze">
+                  <key frame="0" value="0" ease="hold"/>
+                  <key frame="388" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="394" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="411" value="0"/>
+                </animate>
+                <sequence href="art/gold.nothing" begin="0s" dur="1440f" source-start="2.75s" translate-x="-116.64" translate-y="-116.64" scale-x="1.166" scale-y="1.166"/>
+                <shape>
+                  <circle r="7" offset-x="0" offset-y="0"/>
+                  <fill><paint><solid color="#FFFCDBFF"/></paint></fill>
+                </shape>
+              </group>
+              <sequence href="art/thumb.nothing" begin="0s" dur="100s" source-start="0s" translate-x="-87" translate-y="-50"/>
+            </group>
+            <animate attributeName="opacity" fill="freeze">
+              <key frame="0" value="0" ease="linear"/>
+              <key frame="388" value="0" ease="linear"/>
+              <key frame="397" value="0.56"/>
+            </animate>
+          </group>
+          <group id="guess-3" translate-x="1200" translate-y="0" rotate="5" scale-x="0.9" scale-y="0.9" opacity="0">
+            <group>
+              <animate attributeName="scale-x" fill="freeze">
+                <key frame="0" value="0.95" ease="hold"/>
+                <key frame="415" value="0.95" ease="spline" keySplines="0.38 0 0.35 1"/>
+                <key frame="424" value="1.12" ease="spline" keySplines="0.38 0 0.35 1"/>
+                <key frame="433" value="1"/>
+              </animate>
+              <animate attributeName="scale-y" fill="freeze">
+                <key frame="0" value="0.95" ease="hold"/>
+                <key frame="415" value="0.95" ease="spline" keySplines="0.38 0 0.35 1"/>
+                <key frame="424" value="1.12" ease="spline" keySplines="0.38 0 0.35 1"/>
+                <key frame="433" value="1"/>
+              </animate>
+              <group>
+                <animate attributeName="opacity" fill="freeze">
+                  <key frame="0" value="0" ease="hold"/>
+                  <key frame="415" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="421" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="438" value="0"/>
+                </animate>
+                <sequence href="art/gold.nothing" begin="0s" dur="1440f" source-start="1s" translate-x="-116.64" translate-y="-116.64" scale-x="1.166" scale-y="1.166"/>
+                <shape>
+                  <circle r="7" offset-x="0" offset-y="0"/>
+                  <fill><paint><solid color="#FFFCDBFF"/></paint></fill>
+                </shape>
+              </group>
+              <sequence href="art/thumb.nothing" begin="0s" dur="100s" source-start="0s" translate-x="-87" translate-y="-50"/>
+            </group>
+            <animate attributeName="opacity" fill="freeze">
+              <key frame="0" value="0" ease="linear"/>
+              <key frame="415" value="0" ease="linear"/>
+              <key frame="425" value="0.56"/>
+            </animate>
+          </group>
+          <animate attributeName="opacity" fill="freeze">
+            <key frame="0" value="1" ease="linear"/>
+            <key frame="486" value="1" ease="linear"/>
+            <key frame="506" value="0"/>
+          </animate>
+        </group>
+        <group id="the-answer" opacity="0">
+          <group id="found-it" translate-x="1200" translate-y="0" rotate="5" scale-x="0.9" scale-y="0.9">
+            <animate attributeName="scale-x" fill="freeze">
+              <key frame="0" value="0.78" ease="hold"/>
+              <key frame="530" value="0.78" ease="spline" keySplines="0.38 0 0.35 1"/>
+              <key frame="544" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+              <key frame="561" value="0.9"/>
+            </animate>
+            <animate attributeName="scale-y" fill="freeze">
+              <key frame="0" value="0.78" ease="hold"/>
+              <key frame="530" value="0.78" ease="spline" keySplines="0.38 0 0.35 1"/>
+              <key frame="544" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+              <key frame="561" value="0.9"/>
+            </animate>
+            <group opacity="0.76">
+              <sequence href="art/gold.nothing" begin="0s" dur="1440f" source-start="2.25s" translate-x="-114.48" translate-y="-114.48" scale-x="1.145" scale-y="1.145"/>
+            </group>
+            <sequence href="art/thumb.nothing" begin="0s" dur="100s" source-start="0s" translate-x="-87" translate-y="-50"/>
+            <shape>
+              <path d="M-51 -21 l-32 -15 M-30 -42 l-14 -25 M0 -52 l4 -31 M32 -40 l22 -24 M44 -13 l31 -6"/>
+              <stroke stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFE4A1FF"/></paint></stroke>
+            </shape>
+          </group>
+          <animate attributeName="opacity" fill="freeze">
+            <key frame="0" value="0" ease="hold"/>
+            <key frame="530" value="0" ease="linear"/>
+            <key frame="539" value="1" ease="linear"/>
+            <key frame="1013" value="1" ease="linear"/>
+            <key frame="1032" value="0"/>
+          </animate>
+        </group>
+        <group id="measure" opacity="0">
+          <group id="eye-spacing">
+            <shape>
+              <path d="M-96 -120 l-34 0 Q-125 -28 -129 120 l33 0"/>
+              <stroke stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+            </shape>
+            <group id="six-centimetres" translate-x="-301" translate-y="-76" rotate="18">
+              <shape>
+                <path d="M29 0 Q4 14 3 36 C1 62 27 60 32 41 C37 20 13 19 4 37 "/>
+                <stroke stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+              </shape>
+              <shape translate-x="71" translate-y="17">
+                <path d="M2 7 C-16 -1 -29 42 -4 34 L4 29 M14 6 L12 35 Q17 4 28 6 Q34 8 29 33 Q37 3 45 6 C52 6 46 34 56 32"/>
+                <stroke stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+              </shape>
+            </group>
+          </group>
+          <group id="ruler-guides" opacity="0">
+            <shape>
+              <path d="M0 182 l0 10 M0 206 l0 10 M0 230 l0 10 M0 254 l0 10 M1200 236 l0 10 M1200 260 l0 10"/>
+              <stroke stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFDF939C"/></paint></stroke>
+            </shape>
+            <animate attributeName="opacity" fill="freeze">
+              <key frame="0" value="0" ease="linear"/>
+              <key frame="770" value="0" ease="linear"/>
+              <key frame="780" value="1"/>
+            </animate>
+          </group>
+          <group id="turn-the-gap" opacity="0" translate-x="-128" translate-y="0" rotate="90">
+            <shape>
+              <path d="M-120 -14 L-120 14 M-120 0 L120 0 M120 -14 L120 14"/>
+              <stroke stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFE4A1FF"/></paint></stroke>
+            </shape>
+            <animate attributeName="translate-x" fill="freeze">
+              <key frame="746" value="-128" ease="hold"/>
+              <key frame="760" value="-128" ease="spline" keySplines="0.35 0 0.48 1"/>
+              <key frame="780" value="120"/>
+            </animate>
+            <animate attributeName="translate-y" fill="freeze">
+              <key frame="746" value="0" ease="spline" keySplines="0.40 0 0.40 1"/>
+              <key frame="766" value="278" ease="hold"/>
+              <key frame="780" value="278"/>
+            </animate>
+            <animate attributeName="rotate" fill="freeze">
+              <key frame="746" value="90" ease="spline" keySplines="0.38 0 0.42 1"/>
+              <key frame="780" value="0"/>
+            </animate>
+            <animate attributeName="opacity" fill="freeze">
+              <key frame="746" value="0" ease="linear"/>
+              <key frame="750" value="1" ease="linear"/>
+              <key frame="785" value="1" ease="linear"/>
+              <key frame="790" value="0"/>
+            </animate>
+          </group>
+          <group id="five-lengths">
+            <group id="span-1" translate-x="0" translate-y="278" opacity="0">
+              <group>
+                <animate attributeName="opacity" fill="freeze">
+                  <key frame="0" value="0" ease="hold"/>
+                  <key frame="780" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="786" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="798" value="0"/>
+                </animate>
+                <sequence href="art/gold.nothing" begin="0s" dur="1440f" source-start="0.25s" translate-x="188.16" translate-y="-51.84" scale-x="0.518" scale-y="0.518"/>
+                <shape>
+                  <circle r="6" offset-x="240" offset-y="0"/>
+                  <fill><paint><solid color="#FFF7BAFF"/></paint></fill>
+                </shape>
+              </group>
+              <shape>
+                <path d="M0 -14 L0 14 M1 0 Q133 -2 240 0 M240 -14 L240 14"/>
+                <stroke stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+              </shape>
+              <shape>
+                <path d="M5 4 Q120 0 221 3"/>
+                <stroke stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFB34266"/></paint></stroke>
+              </shape>
+              <animate attributeName="opacity" fill="freeze">
+                <key frame="780" value="0" ease="linear"/>
+                <key frame="786" value="1"/>
+              </animate>
+            </group>
+            <group id="span-2" translate-x="240" translate-y="278" opacity="0">
+              <group>
+                <animate attributeName="opacity" fill="freeze">
+                  <key frame="0" value="0" ease="hold"/>
+                  <key frame="794" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="800" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="812" value="0"/>
+                </animate>
+                <sequence href="art/gold.nothing" begin="0s" dur="1440f" source-start="1.25s" translate-x="188.16" translate-y="-51.84" scale-x="0.518" scale-y="0.518"/>
+                <shape>
+                  <circle r="6" offset-x="240" offset-y="0"/>
+                  <fill><paint><solid color="#FFF7BAFF"/></paint></fill>
+                </shape>
+              </group>
+              <shape>
+                <path d="M0 -14 L0 14 M1 0 Q133 -2 240 0 M240 -14 L240 14"/>
+                <stroke stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+              </shape>
+              <shape>
+                <path d="M5 4 Q120 0 221 3"/>
+                <stroke stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFB34266"/></paint></stroke>
+              </shape>
+              <animate attributeName="opacity" fill="freeze">
+                <key frame="794" value="0" ease="linear"/>
+                <key frame="800" value="1"/>
+              </animate>
+            </group>
+            <group id="span-3" translate-x="480" translate-y="278" opacity="0">
+              <group>
+                <animate attributeName="opacity" fill="freeze">
+                  <key frame="0" value="0" ease="hold"/>
+                  <key frame="808" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="814" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="826" value="0"/>
+                </animate>
+                <sequence href="art/gold.nothing" begin="0s" dur="1440f" source-start="3s" translate-x="188.16" translate-y="-51.84" scale-x="0.518" scale-y="0.518"/>
+                <shape>
+                  <circle r="6" offset-x="240" offset-y="0"/>
+                  <fill><paint><solid color="#FFF7BAFF"/></paint></fill>
+                </shape>
+              </group>
+              <shape>
+                <path d="M0 -14 L0 14 M1 0 Q133 -2 240 0 M240 -14 L240 14"/>
+                <stroke stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+              </shape>
+              <shape>
+                <path d="M5 4 Q120 0 221 3"/>
+                <stroke stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFB34266"/></paint></stroke>
+              </shape>
+              <animate attributeName="opacity" fill="freeze">
+                <key frame="808" value="0" ease="linear"/>
+                <key frame="814" value="1"/>
+              </animate>
+            </group>
+            <group id="span-4" translate-x="720" translate-y="278" opacity="0">
+              <group>
+                <animate attributeName="opacity" fill="freeze">
+                  <key frame="0" value="0" ease="hold"/>
+                  <key frame="822" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="828" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="840" value="0"/>
+                </animate>
+                <sequence href="art/gold.nothing" begin="0s" dur="1440f" source-start="2.25s" translate-x="188.16" translate-y="-51.84" scale-x="0.518" scale-y="0.518"/>
+                <shape>
+                  <circle r="6" offset-x="240" offset-y="0"/>
+                  <fill><paint><solid color="#FFF7BAFF"/></paint></fill>
+                </shape>
+              </group>
+              <shape>
+                <path d="M0 -14 L0 14 M1 0 Q133 -2 240 0 M240 -14 L240 14"/>
+                <stroke stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+              </shape>
+              <shape>
+                <path d="M5 4 Q120 0 221 3"/>
+                <stroke stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFB34266"/></paint></stroke>
+              </shape>
+              <animate attributeName="opacity" fill="freeze">
+                <key frame="822" value="0" ease="linear"/>
+                <key frame="828" value="1"/>
+              </animate>
+            </group>
+            <group id="span-5" translate-x="960" translate-y="278" opacity="0">
+              <group>
+                <animate attributeName="opacity" fill="freeze">
+                  <key frame="0" value="0" ease="hold"/>
+                  <key frame="836" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="842" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+                  <key frame="854" value="0"/>
+                </animate>
+                <sequence href="art/gold.nothing" begin="0s" dur="1440f" source-start="1.5s" translate-x="188.16" translate-y="-51.84" scale-x="0.518" scale-y="0.518"/>
+                <shape>
+                  <circle r="6" offset-x="240" offset-y="0"/>
+                  <fill><paint><solid color="#FFF7BAFF"/></paint></fill>
+                </shape>
+              </group>
+              <shape>
+                <path d="M0 -14 L0 14 M1 0 Q133 -2 240 0 M240 -14 L240 14"/>
+                <stroke stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+              </shape>
+              <shape>
+                <path d="M5 4 Q120 0 221 3"/>
+                <stroke stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFB34266"/></paint></stroke>
+              </shape>
+              <animate attributeName="opacity" fill="freeze">
+                <key frame="836" value="0" ease="linear"/>
+                <key frame="842" value="1"/>
+              </animate>
+            </group>
+            <group id="result" opacity="0">
+              <group id="thirty-centimetres" translate-x="510" translate-y="326" rotate="3">
+                <shape>
+                  <path d="M0 5 C31 -11 41 9 12 23 C46 15 31 60 0 50 M54 2 C28 17 37 72 59 48 C71 32 73 -4 54 2 "/>
+                  <stroke stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+                </shape>
+                <shape translate-x="108" translate-y="17">
+                  <path d="M2 7 C-16 -1 -29 42 -4 34 L4 29 M14 6 L12 35 Q17 4 28 6 Q34 8 29 33 Q37 3 45 6 C52 6 46 34 56 32"/>
+                  <stroke stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+                </shape>
+              </group>
+              <shape>
+                <path d="M500 403 Q607 394 706 406 M507 410 L565 408"/>
+                <stroke stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#F49C43FF"/></paint></stroke>
+              </shape>
+              <animate attributeName="opacity" fill="freeze">
+                <key frame="850" value="0" ease="linear"/>
+                <key frame="862" value="1"/>
+              </animate>
+            </group>
+          </group>
+          <animate attributeName="opacity" fill="freeze">
+            <key frame="0" value="0" ease="linear"/>
+            <key frame="672" value="0" ease="linear"/>
+            <key frame="691" value="1" ease="linear"/>
+            <key frame="960" value="1" ease="linear"/>
+            <key frame="991" value="0"/>
+          </animate>
+        </group>
+      </group>
+      <!-- The two views stay put. Exaggerate the angle so the lines meet on screen. -->
+      <group id="opposite-views" opacity="0">
+        <shape>
+          <circle r="120"/>
+          <stroke stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#ADC5EE94"/></paint></stroke>
+        </shape>
+        <group id="sun">
+          <animate attributeName="scale-x" fill="freeze">
+            <key frame="0" value="0.05" ease="hold"/>
+            <key frame="1015" value="0.05" ease="spline" keySplines="0.38 0 0.35 1"/>
+            <key frame="1046" value="1.07" ease="spline" keySplines="0.38 0 0.35 1"/>
+            <key frame="1063" value="1"/>
+          </animate>
+          <animate attributeName="scale-y" fill="freeze">
+            <key frame="0" value="0.05" ease="hold"/>
+            <key frame="1015" value="0.05" ease="spline" keySplines="0.38 0 0.35 1"/>
+            <key frame="1046" value="1.07" ease="spline" keySplines="0.38 0 0.35 1"/>
+            <key frame="1063" value="1"/>
+          </animate>
+          <group id="closer-orbit" translate-x="0" translate-y="0" rotate="18" scale-x="0.85" scale-y="0.85">
+            <sequence href="art/sun.nothing" begin="0s" dur="100s" source-start="0s" translate-x="-320" translate-y="-320"/>
+          </group>
+        </group>
+        <group id="halfway-round">
+          <shape>
+            <path d="M0 -120 C-66.3 -120 -120 -66.3 -120 0 C-120 66.3 -66.3 120 0 120"/>
+            <stroke stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+                <animate attributeName="end" fill="freeze">
+                  <key frame="0" value="0" ease="hold"/>
+                  <key frame="1104" value="0" ease="linear"/>
+                  <key frame="1224" value="1"/>
+                </animate>
+              </trim>
+              <paint><solid color="#FFF0A8FF"/></paint></stroke>
+          </shape>
+        </group>
+        <shape>
+          <circle r="36" offset-y="-120"/>
+          <fill><paint><solid color="#0A1740FF"/></paint></fill>
+        </shape>
+        <group id="first-view" opacity="0">
+          <sequence href="art/earth.nothing" begin="0s" dur="100s" source-start="0s" translate-x="-48" translate-y="-168"/>
+          <animate attributeName="opacity" fill="freeze">
+            <key frame="0" value="0" ease="linear"/>
+            <key frame="1096" value="0" ease="linear"/>
+            <key frame="1104" value="0.93" ease="spline" keySplines="0.38 0 0.35 1"/>
+            <key frame="1128" value="0.6"/>
+          </animate>
+        </group>
+        <group id="six-month-journey" rotate="0">
+          <sequence href="art/airglow.nothing" begin="0s" dur="100s" source-start="0s" translate-x="-124" translate-y="-244"/>
+          <animate attributeName="rotate" fill="freeze">
+            <key frame="1104" value="0" ease="linear"/>
+            <key frame="1224" value="-180"/>
+          </animate>
+        </group>
+        <group id="the-same-point" translate-x="1200" translate-y="0" rotate="18" scale-x="1.28" scale-y="1.28">
+          <sequence href="art/vega.nothing" begin="0s" dur="100s" source-start="0s" translate-x="-72" translate-y="-72"/>
+        </group>
+        <animate attributeName="opacity" fill="freeze">
+          <key frame="0" value="0" ease="linear"/>
+          <key frame="1015" value="0" ease="linear"/>
+          <key frame="1042" value="1"/>
+        </animate>
+      </group>
+    </group>
+    <group id="sky-writing" opacity="0">
+      <sequence href="art/labels.nothing" begin="0s" dur="100s" source-start="0s" translate-x="0" translate-y="0"/>
+      <animate attributeName="opacity" fill="freeze">
+        <key frame="0" value="0" ease="linear"/>
+        <key frame="1094" value="0" ease="linear"/>
+        <key frame="1108" value="1"/>
+      </animate>
+    </group>
+  </group>
+</scene>

@@ -1,0 +1,46 @@
+<scene width="1920" height="1080" frame-rate="24">
+  <!-- The seat and passenger pass out of sight before the hand fills the window. -->
+  <group id="in-the-seat" translate-x="96" translate-y="95" scale-x="1.01" scale-y="1.01">
+    <sequence href="art/reach.nothing" begin="0s" dur="25s" source-start="0s" translate-x="0" translate-y="0"/>
+    <group id="over-her-shoulder">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="0" ease="hold"/>
+        <key frame="53" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="84" value="-2330" ease="hold"/>
+        <key frame="216" value="-2330" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="233" value="0" ease="hold"/>
+        <key frame="540" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="576" value="-2330"/>
+      </animate>
+      <animate attributeName="translate-y" fill="freeze">
+        <key frame="0" value="0" ease="hold"/>
+        <key frame="53" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="84" value="-620" ease="hold"/>
+        <key frame="216" value="-620" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="233" value="0" ease="hold"/>
+        <key frame="540" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="576" value="-620"/>
+      </animate>
+      <animate attributeName="scale-x" fill="freeze">
+        <key frame="0" value="1" ease="hold"/>
+        <key frame="53" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="84" value="3.3" ease="hold"/>
+        <key frame="216" value="3.3" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="233" value="1" ease="hold"/>
+        <key frame="540" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="576" value="3.3"/>
+      </animate>
+      <animate attributeName="scale-y" fill="freeze">
+        <key frame="0" value="1" ease="hold"/>
+        <key frame="53" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="84" value="3.3" ease="hold"/>
+        <key frame="216" value="3.3" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="233" value="1" ease="hold"/>
+        <key frame="540" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="576" value="3.3"/>
+      </animate>
+      <sequence href="art/lean.nothing" begin="0s" dur="25s" source-start="0s" translate-x="0" translate-y="0"/>
+      <sequence href="art/shoulder.nothing" begin="0s" dur="25s" source-start="0s" translate-x="0" translate-y="0"/>
+    </group>
+  </group>
+</scene>

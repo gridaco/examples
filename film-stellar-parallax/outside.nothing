@@ -1,0 +1,141 @@
+<scene width="1920" height="1080" frame-rate="24">
+  <!-- The horizon and the star stay registered throughout the ride. -->
+  <sequence href="art/valley.nothing" begin="0s" dur="45s" source-start="0s" translate-x="-192" translate-y="-108"/>
+  <group id="trackside" translate-x="0">
+    <animate attributeName="translate-x" fill="freeze">
+      <key frame="0" value="0" ease="hold"/>
+      <key frame="120" value="0" ease="spline" keySplines="0.36 0 0.64 1"/>
+      <key frame="132" value="-8" ease="hold"/>
+      <key frame="187" value="-8" ease="spline" keySplines="0.36 0 0.64 1"/>
+      <key frame="199" value="0" ease="hold"/>
+      <key frame="763" value="0" ease="spline" keySplines="0.36 0 0.64 1"/>
+      <key frame="779" value="-8" ease="hold"/>
+      <key frame="835" value="-8" ease="spline" keySplines="0.36 0 0.64 1"/>
+      <key frame="851" value="0" ease="hold"/>
+      <key frame="979" value="0" ease="spline" keySplines="0.36 0 0.64 1"/>
+      <key frame="993" value="-8" ease="hold"/>
+      <key frame="1034" value="-8" ease="spline" keySplines="0.36 0 0.64 1"/>
+      <key frame="1050" value="0"/>
+    </animate>
+    <group id="post-0" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="31" value="2200" ease="linear"/>
+        <key frame="41" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="30f" dur="12f" source-start="0s"/>
+    </group>
+    <group id="post-1" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="110" value="2200" ease="linear"/>
+        <key frame="120" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="109f" dur="12f" source-start="0s"/>
+    </group>
+    <group id="post-2" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="168" value="2200" ease="linear"/>
+        <key frame="178" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="167f" dur="12f" source-start="0s"/>
+    </group>
+    <group id="post-3" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="259" value="2200" ease="linear"/>
+        <key frame="269" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="258f" dur="12f" source-start="0s"/>
+    </group>
+    <group id="post-4" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="306" value="2200" ease="linear"/>
+        <key frame="316" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="305f" dur="12f" source-start="0s"/>
+    </group>
+    <group id="post-5" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="388" value="2200" ease="linear"/>
+        <key frame="398" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="387f" dur="12f" source-start="0s"/>
+    </group>
+    <group id="post-6" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="456" value="2200" ease="linear"/>
+        <key frame="466" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="455f" dur="12f" source-start="0s"/>
+    </group>
+    <group id="post-7" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="459" value="2200" ease="linear"/>
+        <key frame="469" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="458f" dur="12f" source-start="0s"/>
+    </group>
+    <group id="post-8" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="523" value="2200" ease="linear"/>
+        <key frame="533" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="522f" dur="12f" source-start="0s"/>
+    </group>
+    <group id="post-9" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="595" value="2200" ease="linear"/>
+        <key frame="605" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="594f" dur="12f" source-start="0s"/>
+    </group>
+    <group id="post-10" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="697" value="2200" ease="linear"/>
+        <key frame="707" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="696f" dur="12f" source-start="0s"/>
+    </group>
+    <group id="post-11" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="794" value="2200" ease="linear"/>
+        <key frame="804" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="793f" dur="12f" source-start="0s"/>
+    </group>
+    <group id="post-12" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="863" value="2200" ease="linear"/>
+        <key frame="873" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="862f" dur="12f" source-start="0s"/>
+    </group>
+    <group id="post-13" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="939" value="2200" ease="linear"/>
+        <key frame="949" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="938f" dur="12f" source-start="0s"/>
+    </group>
+    <group id="post-14" translate-x="2200" translate-y="-80">
+      <animate attributeName="translate-x" fill="freeze">
+        <key frame="0" value="2200" ease="hold"/>
+        <key frame="1017" value="2200" ease="linear"/>
+        <key frame="1027" value="-710"/>
+      </animate>
+      <sequence href="art/post.nothing" begin="1016f" dur="12f" source-start="0s"/>
+    </group>
+  </group>
+</scene>

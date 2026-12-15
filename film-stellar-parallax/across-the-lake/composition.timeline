@@ -1,0 +1,25 @@
+#timeline 0.9
+composition fps 24/1 size 1920x1080
+marker window at 0f "Back at the window"
+marker light-years range [65f,187f) "The distance in the window"
+marker last-light at 240f "Twenty-five years"
+marker thumb at 324f "And it just hit my thumb"
+marker let-go at 368f "There you are"
+marker home at 408f "Just the train"
+marker lake at 480f "Across the lake"
+marker window-light at 528f "One lit window"
+marker credit range [600f,664f) "Made with Grida"
+marker behind at 614f "Behind the hill"
+marker goodnight range [624f,672f) "Vega stays a moment longer"
+[0,240) V1 ../this-window.nothing
+[0,480) V5 ../captions.nothing in 3360
+[0,480) A1 ../sound/ride.opus in 3360
+[0,480) A3 ../sound/window.opus
+[65,187) V3 ../light-years.nothing
+[240,408) V1 ../over-the-lake.nothing
+[240,408) V2 ../glass.nothing in 576
+[240,408) V3 ../one-last-time.nothing
+[408,480) V1 ../this-window.nothing in 408
+[456,672) A4 ../sound/across.opus
+[480,672) V1 ../one-window.nothing
+[600,664) V2 ../made-with-grida.nothing

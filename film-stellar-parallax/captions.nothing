@@ -1,0 +1,132 @@
+<scene width="1920" height="1080" frame-rate="24">
+  <!-- English captions for the narrator’s copy. Leave the five notes of the ruler clear. -->
+  <group id="read-along" opacity="0">
+    <animate attributeName="opacity" fill="freeze">
+      <key frame="0" value="0" ease="hold"/>
+      <key frame="242" value="1" ease="hold"/>
+      <key frame="327" value="0" ease="hold"/>
+      <key frame="337" value="1" ease="hold"/>
+      <key frame="381" value="0" ease="hold"/>
+      <key frame="398" value="1" ease="hold"/>
+      <key frame="574" value="0" ease="hold"/>
+      <key frame="578" value="1" ease="hold"/>
+      <key frame="804" value="0" ease="hold"/>
+      <key frame="872" value="1" ease="hold"/>
+      <key frame="920" value="0" ease="hold"/>
+      <key frame="946" value="1" ease="hold"/>
+      <key frame="1030" value="0" ease="hold"/>
+      <key frame="1048" value="1" ease="hold"/>
+      <key frame="1138" value="0" ease="hold"/>
+      <key frame="1149" value="1" ease="hold"/>
+      <key frame="1440" value="0" ease="hold"/>
+      <key frame="1492" value="1" ease="hold"/>
+      <key frame="1743" value="0" ease="hold"/>
+      <key frame="1804" value="1" ease="hold"/>
+      <key frame="1884" value="0" ease="hold"/>
+      <key frame="1895" value="1" ease="hold"/>
+      <key frame="2071" value="0" ease="hold"/>
+      <key frame="2086" value="1" ease="hold"/>
+      <key frame="2175" value="0" ease="hold"/>
+      <key frame="2189" value="1" ease="hold"/>
+      <key frame="2270" value="0" ease="hold"/>
+      <key frame="2305" value="1" ease="hold"/>
+      <key frame="2705" value="0" ease="hold"/>
+      <key frame="2716" value="1" ease="hold"/>
+      <key frame="3056" value="0" ease="hold"/>
+      <key frame="3079" value="1" ease="hold"/>
+      <key frame="3217" value="0" ease="hold"/>
+      <key frame="3259" value="1" ease="hold"/>
+      <key frame="3331" value="0" ease="hold"/>
+      <key frame="3366" value="1" ease="hold"/>
+      <key frame="3445" value="0" ease="hold"/>
+      <key frame="3457" value="1" ease="hold"/>
+      <key frame="3634" value="0" ease="hold"/>
+      <key frame="3651" value="1" ease="hold"/>
+      <key frame="3711" value="0"/>
+    </animate>
+    <shape>
+      <rect width="1920" height="216" offset-y="864" anchor-u="0" anchor-v="0"/>
+      <fill><paint><gradient type="linear" x1="0" y1="864" x2="0" y2="1080" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#04081E00"/>
+        <stop offset="0.62" stop-color="#04081EAD"/>
+        <stop offset="1" stop-color="#04081EB7"/>
+      </gradient></paint></fill>
+    </shape>
+    <shape>
+      <text x="960" y="994" font-family="Avenir Next" font-size="47" font-weight="600" text-anchor="middle"><animate attributeName="value" fill="freeze">
+        <key frame="0" value=" " ease="hold"/>
+        <key frame="242" value="That star’s been following me for three stops." ease="hold"/>
+        <key frame="327" value=" " ease="hold"/>
+        <key frame="337" value="It’s called Vega." ease="hold"/>
+        <key frame="381" value=" " ease="hold"/>
+        <key frame="398" value="That silly thing I’m doing with my thumb?" ease="hold"/>
+        <key frame="475" value="It’s pretty much how we figured out" ease="hold"/>
+        <key frame="531" value="how far away Vega is." ease="hold"/>
+        <key frame="574" value=" " ease="hold"/>
+        <key frame="578" value="Try it. Pick a spot across the room." ease="hold"/>
+        <key frame="643" value="Close one eye." ease="hold"/>
+        <key frame="680" value="Hide that spot behind your thumb." ease="hold"/>
+        <key frame="733" value="Hold still." ease="hold"/>
+        <key frame="759" value="Now switch eyes." ease="hold"/>
+        <key frame="804" value=" " ease="hold"/>
+        <key frame="872" value="See how my thumb jumped?" ease="hold"/>
+        <key frame="920" value=" " ease="hold"/>
+        <key frame="946" value="The closer I bring it, the bigger the jump." ease="hold"/>
+        <key frame="1030" value=" " ease="hold"/>
+        <key frame="1048" value="Now, take my thumb out of the picture." ease="hold"/>
+        <key frame="1138" value=" " ease="hold"/>
+        <key frame="1149" value="If I told you which way each eye was looking," ease="hold"/>
+        <key frame="1232" value="could you put it back?" ease="hold"/>
+        <key frame="1300" value="From this eye, it could be here." ease="hold"/>
+        <key frame="1360" value="Or here." ease="hold"/>
+        <key frame="1391" value="Anywhere along that line." ease="hold"/>
+        <key frame="1440" value=" " ease="hold"/>
+        <key frame="1492" value="Oh." ease="hold"/>
+        <key frame="1519" value="Only one place works for both." ease="hold"/>
+        <key frame="1584" value="So how far away is my thumb?" ease="hold"/>
+        <key frame="1639" value="Well, I can measure the gap between my eyes." ease="hold"/>
+        <key frame="1716" value="There’s my ruler." ease="hold"/>
+        <key frame="1743" value=" " ease="hold"/>
+        <key frame="1804" value="In this case, about thirty centimetres." ease="hold"/>
+        <key frame="1884" value=" " ease="hold"/>
+        <key frame="1895" value="Trouble is, when I switch eyes," ease="hold"/>
+        <key frame="1958" value="Vega hardly moves." ease="hold"/>
+        <key frame="2010" value="I’d need a much wider head." ease="hold"/>
+        <key frame="2071" value=" " ease="hold"/>
+        <key frame="2086" value="Or… I could look again in six months." ease="hold"/>
+        <key frame="2175" value=" " ease="hold"/>
+        <key frame="2189" value="By then, we’ll be on the other side of the Sun." ease="hold"/>
+        <key frame="2270" value=" " ease="hold"/>
+        <key frame="2305" value="Through a telescope, Vega shifts a tiny bit" ease="hold"/>
+        <key frame="2374" value="against the stars much farther away." ease="hold"/>
+        <key frame="2440" value="But hang on. Vega’s moving too." ease="hold"/>
+        <key frame="2511" value="So we keep looking." ease="hold"/>
+        <key frame="2555" value="Vega drifts along." ease="hold"/>
+        <key frame="2611" value="The part that repeats every year?" ease="hold"/>
+        <key frame="2668" value="That’s us." ease="hold"/>
+        <key frame="2705" value=" " ease="hold"/>
+        <key frame="2716" value="That little shift is called parallax." ease="hold"/>
+        <key frame="2796" value="And we’ve got our ruler, too." ease="hold"/>
+        <key frame="2859" value="The width of Earth’s orbit." ease="hold"/>
+        <key frame="2929" value="The smaller the shift," ease="hold"/>
+        <key frame="2970" value="the farther those lines have to go" ease="hold"/>
+        <key frame="3017" value="before they meet." ease="hold"/>
+        <key frame="3056" value=" " ease="hold"/>
+        <key frame="3079" value="If that whole orbit fit between my eyes," ease="hold"/>
+        <key frame="3171" value="where would we put Vega?" ease="hold"/>
+        <key frame="3217" value=" " ease="hold"/>
+        <key frame="3259" value="Nearly fifty kilometres down the line." ease="hold"/>
+        <key frame="3331" value=" " ease="hold"/>
+        <key frame="3366" value="So how far away is Vega, really?" ease="hold"/>
+        <key frame="3445" value=" " ease="hold"/>
+        <key frame="3457" value="Well, that light coming through the window" ease="hold"/>
+        <key frame="3515" value="right now…" ease="hold"/>
+        <key frame="3552" value="It left Vega about twenty-five years ago." ease="hold"/>
+        <key frame="3634" value=" " ease="hold"/>
+        <key frame="3651" value="And it just hit my thumb." ease="hold"/>
+        <key frame="3711" value=" "/>
+      </animate></text>
+      <fill><paint><solid color="#FFF4DDFF"/></paint></fill>
+    </shape>
+  </group>
+</scene>

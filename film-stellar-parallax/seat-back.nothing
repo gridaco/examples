@@ -1,0 +1,41 @@
+<scene width="1920" height="1080" frame-rate="24">
+  <group id="past-the-seat">
+    <animate attributeName="translate-x" fill="freeze">
+      <key frame="0" value="0" ease="hold"/>
+      <key frame="48" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="84" value="-1380" ease="hold"/>
+      <key frame="216" value="-1380" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="235" value="0" ease="hold"/>
+      <key frame="535" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="576" value="-1380"/>
+    </animate>
+    <animate attributeName="translate-y" fill="freeze">
+      <key frame="0" value="0" ease="hold"/>
+      <key frame="48" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="84" value="-150" ease="hold"/>
+      <key frame="216" value="-150" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="235" value="0" ease="hold"/>
+      <key frame="535" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="576" value="-150"/>
+    </animate>
+    <animate attributeName="scale-x" fill="freeze">
+      <key frame="0" value="1" ease="hold"/>
+      <key frame="48" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="84" value="2.05" ease="hold"/>
+      <key frame="216" value="2.05" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="235" value="1" ease="hold"/>
+      <key frame="535" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="576" value="2.05"/>
+    </animate>
+    <animate attributeName="scale-y" fill="freeze">
+      <key frame="0" value="1" ease="hold"/>
+      <key frame="48" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="84" value="2.05" ease="hold"/>
+      <key frame="216" value="2.05" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="235" value="1" ease="hold"/>
+      <key frame="535" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="576" value="2.05"/>
+    </animate>
+    <sequence href="art/seat.nothing" begin="0s" dur="25s" source-start="0s" translate-x="0" translate-y="0" scale-x="1.14832" scale-y="1.14832"/>
+  </group>
+</scene>

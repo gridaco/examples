@@ -1,0 +1,845 @@
+<scene width="1920" height="1080" frame-rate="24">
+  <!-- The diagrams share a quiet sky. Behind them the train runs to the right as the camera follows it. -->
+  <sequence href="art/viaduct-valley.nothing" begin="0s" dur="2016f" source-start="0s" translate-x="0" translate-y="0"/>
+  <group id="faint-sky">
+    <animate attributeName="opacity" fill="freeze">
+      <key frame="0" value="0.36" ease="spline" keySplines="0.38 0 0.35 1"/>
+      <key frame="381" value="0.95" ease="spline" keySplines="0.38 0 0.35 1"/>
+      <key frame="611" value="0.43" ease="spline" keySplines="0.38 0 0.35 1"/>
+      <key frame="979" value="0.67" ease="spline" keySplines="0.38 0 0.35 1"/>
+      <key frame="1220" value="0.9" ease="spline" keySplines="0.38 0 0.35 1"/>
+      <key frame="1512" value="0.32" ease="spline" keySplines="0.38 0 0.35 1"/>
+      <key frame="2016" value="0.64"/>
+    </animate>
+    <shape>
+      <circle r="2.2" offset-x="604" offset-y="588"/>
+      <fill><paint><solid color="#FFEAC1C4"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.6" offset-x="349" offset-y="576"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="2.2" offset-x="1620" offset-y="529"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="2.1" offset-x="468" offset-y="761"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.5" offset-x="1759" offset-y="107"/>
+      <fill><paint><solid color="#FFEAC1C4"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.6" offset-x="253" offset-y="675"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="2.2" offset-x="1913" offset-y="563"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="2.2" offset-x="1528" offset-y="396"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="2" offset-x="1620" offset-y="802"/>
+      <fill><paint><solid color="#FFEAC1C4"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.7" offset-x="630" offset-y="720"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="2.4" offset-x="1203" offset-y="441"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="2.4" offset-x="911" offset-y="561"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.5" offset-x="948" offset-y="53"/>
+      <fill><paint><solid color="#FFEAC1C4"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="2" offset-x="591" offset-y="777"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="2" offset-x="366" offset-y="676"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.1" offset-x="1888" offset-y="582"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.3" offset-x="1461" offset-y="347"/>
+      <fill><paint><solid color="#FFEAC1C4"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.2" offset-x="1351" offset-y="136"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.5" offset-x="1853" offset-y="85"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.7" offset-x="159" offset-y="69"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.1" offset-x="967" offset-y="238"/>
+      <fill><paint><solid color="#FFEAC1C4"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="2.3" offset-x="1900" offset-y="320"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.4" offset-x="1543" offset-y="311"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.7" offset-x="586" offset-y="634"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.4" offset-x="1618" offset-y="317"/>
+      <fill><paint><solid color="#FFEAC1C4"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="2.3" offset-x="1608" offset-y="345"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.9" offset-x="968" offset-y="840"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.2" offset-x="1027" offset-y="802"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="1.8" offset-x="294" offset-y="586"/>
+      <fill><paint><solid color="#FFEAC1C4"/></paint></fill>
+    </shape>
+    <shape>
+      <circle r="2.2" offset-x="275" offset-y="291"/>
+      <fill><paint><solid color="#9EC3EF94"/></paint></fill>
+    </shape>
+  </group>
+  <sequence href="art/viaduct.nothing" begin="0s" dur="2016f" source-start="0s" translate-x="0" translate-y="0"/>
+  <group id="the-cypress-grove">
+    <animate attributeName="translate-x" fill="freeze">
+      <key frame="0" value="0" ease="linear"/>
+      <key frame="2016" value="-482"/>
+    </animate>
+    <shape>
+      <path d="M-30 1025 Q86 978 225 999 T511 1021 C676 1036 735 967 878 993 Q938 1006 1006 1011 C1147 1019 1157 1051 1241 1059 Q1272 1068 1295 1106 H-30Z"/>
+      <fill><paint><solid color="#0D1A4AFF"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M382 1041 Q591 1050 758 997 M716 1015 Q798 954 955 1010 M967 1012 L1202 1058"/>
+      <stroke stroke-width="31" stroke-profile-widths="0.44 0.97 1 0.48">
+        <brush type="stretch" href="art/brushes/scumble.png"/>
+        <paint><solid color="#1A336A8D"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M428 1059 Q652 1046 787 1006 M665 1047 Q757 1006 915 1026 M784 1042 Q1003 1001 1142 1054"/>
+      <stroke stroke-width="31" stroke-profile-widths="0.19 0.91 1 0.36">
+        <brush type="stretch" href="art/brushes/wash.png"/>
+        <paint><solid color="#182D66AB"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M469 1021 Q653 1043 806 990 M510 1058 Q749 1029 789 1005 M841 988 Q949 1008 1031 1015 M1109 1030 L1205 1061"/>
+      <stroke stroke-width="13" stroke-profile-widths="0.09 0.77 1 0.23">
+        <brush type="stretch" href="art/brushes/drag.png"/>
+        <paint><solid color="#233C7BAB"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M410 1051 Q702 1031 771 1014 M765 1001 Q820 970 900 1004 M947 1016 Q1067 1020 1154 1047"/>
+      <stroke stroke-width="7" stroke-profile-widths="0.09 0.77 1 0.23">
+        <brush type="stretch" href="art/brushes/drag.png"/>
+        <paint><solid color="#35488888"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-24 990 Q110 944 279 1009 Q402 1063 619 1041 C725 1047 819 1017 943 1037 Q1258 1057 1275 1090 H-16Z"/>
+      <fill><paint><solid color="#081239FF"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M259 1006 Q580 1149 854 1037 M808 1033 L1228 1073"/>
+      <stroke stroke-width="28" stroke-profile-widths="0.19 0.91 1 0.36">
+        <brush type="stretch" href="art/brushes/wash.png"/>
+        <paint><solid color="#1020589D"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M304 1030 Q485 1073 648 1045 M665 1041 Q779 1025 820 1034 M1039 1049 L1224 1076"/>
+      <stroke stroke-width="11" stroke-profile-widths="0.09 0.77 1 0.23">
+        <brush type="stretch" href="art/brushes/drag.png"/>
+        <paint><solid color="#1B316ABA"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-30 1025 Q-10 992 16 1004 Q41 960 67 993 Q87 984 119 1009 Q188 994 229 1012 Q252 994 266 1016 Q300 1005 322 1031 Q345 1032 364 1047 Q381 1034 398 1042 Q427 1018 460 1058 Q480 1055 513 1072 Q542 1041 575 1067 Q600 1056 630 1075 L777 1094 H-30Z"/>
+      <fill><paint><solid color="#050C2BFF"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M-37 1029 Q19 956 85 1005 M217 1027 Q254 993 301 1025 M355 1058 Q409 1008 453 1050 M462 1052 Q483 1048 516 1075"/>
+      <stroke stroke-width="17" stroke-profile-widths="0.09 0.77 1 0.23">
+        <brush type="stretch" href="art/brushes/drag.png"/>
+        <paint><solid color="#102157CA"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M65 1012 Q129 1003 246 1034 M215 1028 L439 1069 M527 1072 Q564 1053 596 1078"/>
+      <stroke stroke-width="15" stroke-profile-widths="0.19 0.91 1 0.36">
+        <brush type="stretch" href="art/brushes/wash.png"/>
+        <paint><solid color="#102453E0"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-23 1003 C153 963 281 1016 402 1047 Q548 1081 728 1089 H-23Z"/>
+      <fill><paint><solid color="#071237FF"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M-40 1021 C111 955 224 1005 384 1048"/>
+      <stroke stroke-width="39" stroke-profile-widths="0.44 0.97 1 0.48">
+        <brush type="stretch" href="art/brushes/scumble.png"/>
+        <paint><solid color="#17275E80"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-43 1005 Q119 972 365 1032"/>
+      <stroke stroke-width="22" stroke-profile-widths="0.19 0.91 1 0.36">
+        <brush type="stretch" href="art/brushes/wash.png"/>
+        <paint><solid color="#172855D5"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M43 990 Q189 972 385 1046 M118 1013 Q177 987 303 1027 M357 1049 L476 1062"/>
+      <stroke stroke-width="12" stroke-profile-widths="0.09 0.77 1 0.23">
+        <brush type="stretch" href="art/brushes/drag.png"/>
+        <paint><solid color="#182E5DCA"/></paint>
+      </stroke>
+    </shape>
+    <group translate-x="141" translate-y="1009" scale-x="0.88" scale-y="0.88" rotate="3">
+      <shape>
+        <path d="M-3 4 L-2 -23 C-8 -25 -15 -35 -12 -52 Q-16 -65 -10 -80 Q-13 -89 -7 -102 C-5 -121 -2 -131 1 -138 Q6 -121 6 -111 L9 -102 Q8 -90 12 -87 Q11 -81 13 -75 C17 -52 15 -31 6 -25 L3 -21 L4 5Z"/>
+        <fill><paint><solid color="#060E2AFF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-3 -23 Q-15 -62 -3 -119"/>
+        <stroke stroke-width="13" stroke-profile-widths="0.19 0.91 1 0.36">
+          <brush type="stretch" href="art/brushes/wash.png"/>
+          <paint><solid color="#102456B5"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M3 -42 Q5 -83 -1 -119"/>
+        <stroke stroke-width="13" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#091632D5"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-10 -45 Q-15 -73 -8 -89 M-6 -81 L1 -137 M-3 -53 L-2 -73"/>
+        <stroke stroke-width="4.8" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#253C6DA7"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M5 -110 L10 -75 M8 -67 Q17 -39 5 -27"/>
+        <stroke stroke-width="3.4" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#304476B3"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M3 4 L-1 -52 L-6 -63 M0 -34 L7 -58"/>
+        <stroke stroke-width="2.7" stroke-profile-widths="0.23 0.88 1 0.13">
+          <brush type="stretch" href="art/brushes/filbert.png"/>
+          <paint><solid color="#02071DDE"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-7 -37 L-5 -52 M-5 -64 L-1 -95 M4 -88 L4 -117 M7 -53 L9 -73"/>
+        <stroke stroke-width="5.8" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#132959B6"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="188" translate-y="1013" scale-x="1.16" scale-y="1.16" rotate="-2">
+      <shape>
+        <path d="M-3 4 L-2 -23 C-8 -25 -15 -35 -12 -52 Q-16 -65 -10 -80 Q-13 -89 -7 -102 C-5 -121 -2 -131 1 -138 Q6 -121 6 -111 L9 -102 Q8 -90 12 -87 Q11 -81 13 -75 C17 -52 15 -31 6 -25 L3 -21 L4 5Z"/>
+        <fill><paint><solid color="#060E2AFF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-3 -23 Q-15 -62 -3 -119"/>
+        <stroke stroke-width="13" stroke-profile-widths="0.19 0.91 1 0.36">
+          <brush type="stretch" href="art/brushes/wash.png"/>
+          <paint><solid color="#102456B5"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M3 -42 Q5 -83 -1 -119"/>
+        <stroke stroke-width="13" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#091632D5"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-10 -45 Q-15 -73 -8 -89 M-6 -81 L1 -137 M-3 -53 L-2 -73"/>
+        <stroke stroke-width="4.8" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#253C6DA7"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M5 -110 L10 -75 M8 -67 Q17 -39 5 -27"/>
+        <stroke stroke-width="3.4" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#304476B3"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M3 4 L-1 -52 L-6 -63 M0 -34 L7 -58"/>
+        <stroke stroke-width="2.7" stroke-profile-widths="0.23 0.88 1 0.13">
+          <brush type="stretch" href="art/brushes/filbert.png"/>
+          <paint><solid color="#02071DDE"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-7 -37 L-5 -52 M-5 -64 L-1 -95 M4 -88 L4 -117 M7 -53 L9 -73"/>
+        <stroke stroke-width="5.8" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#132959B6"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="226" translate-y="1018" scale-x="0.9" scale-y="0.9" rotate="1">
+      <shape>
+        <path d="M-3 4 L-2 -23 C-8 -25 -15 -35 -12 -52 Q-16 -65 -10 -80 Q-13 -89 -7 -102 C-5 -121 -2 -131 1 -138 Q6 -121 6 -111 L9 -102 Q8 -90 12 -87 Q11 -81 13 -75 C17 -52 15 -31 6 -25 L3 -21 L4 5Z"/>
+        <fill><paint><solid color="#060E2AFF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-3 -23 Q-15 -62 -3 -119"/>
+        <stroke stroke-width="13" stroke-profile-widths="0.19 0.91 1 0.36">
+          <brush type="stretch" href="art/brushes/wash.png"/>
+          <paint><solid color="#102456B5"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M3 -42 Q5 -83 -1 -119"/>
+        <stroke stroke-width="13" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#091632D5"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-10 -45 Q-15 -73 -8 -89 M-6 -81 L1 -137 M-3 -53 L-2 -73"/>
+        <stroke stroke-width="4.8" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#1A3362B8"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M5 -110 L10 -75 M8 -67 Q17 -39 5 -27"/>
+        <stroke stroke-width="3.4" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#304476B3"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M3 4 L-1 -52 L-6 -63 M0 -34 L7 -58"/>
+        <stroke stroke-width="2.7" stroke-profile-widths="0.23 0.88 1 0.13">
+          <brush type="stretch" href="art/brushes/filbert.png"/>
+          <paint><solid color="#02071DDE"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-7 -37 L-5 -52 M-5 -64 L-1 -95 M4 -88 L4 -117 M7 -53 L9 -73"/>
+        <stroke stroke-width="5.8" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#132959B6"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="374" translate-y="1054" scale-x="0.8" scale-y="0.8" rotate="3">
+      <shape>
+        <path d="M-3 4 L-2 -23 C-8 -25 -15 -35 -12 -52 Q-16 -65 -10 -80 Q-13 -89 -7 -102 C-5 -121 -2 -131 1 -138 Q6 -121 6 -111 L9 -102 Q8 -90 12 -87 Q11 -81 13 -75 C17 -52 15 -31 6 -25 L3 -21 L4 5Z"/>
+        <fill><paint><solid color="#060E2AFF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-3 -23 Q-15 -62 -3 -119"/>
+        <stroke stroke-width="13" stroke-profile-widths="0.19 0.91 1 0.36">
+          <brush type="stretch" href="art/brushes/wash.png"/>
+          <paint><solid color="#102456B5"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M3 -42 Q5 -83 -1 -119"/>
+        <stroke stroke-width="13" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#091632D5"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-10 -45 Q-15 -73 -8 -89 M-6 -81 L1 -137 M-3 -53 L-2 -73"/>
+        <stroke stroke-width="4.8" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#253C6DA7"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M5 -110 L10 -75 M8 -67 Q17 -39 5 -27"/>
+        <stroke stroke-width="3.4" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#304476B3"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M3 4 L-1 -52 L-6 -63 M0 -34 L7 -58"/>
+        <stroke stroke-width="2.7" stroke-profile-widths="0.23 0.88 1 0.13">
+          <brush type="stretch" href="art/brushes/filbert.png"/>
+          <paint><solid color="#02071DDE"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-7 -37 L-5 -52 M-5 -64 L-1 -95 M4 -88 L4 -117 M7 -53 L9 -73"/>
+        <stroke stroke-width="5.8" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#132959B6"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <shape>
+      <path d="M108 1007 L155 1012 M128 1013 L232 1014 M192 1025 L273 1016 M314 1049 L393 1056"/>
+      <stroke stroke-width="8" stroke-profile-widths="0.09 0.77 1 0.23">
+        <brush type="stretch" href="art/brushes/drag.png"/>
+        <paint><solid color="#040B27FA"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M92 1001 Q177 976 305 1029 M402 1049 L525 1067"/>
+      <stroke stroke-width="3" stroke-profile-widths="0.23 0.88 1 0.13">
+        <brush type="stretch" href="art/brushes/filbert.png"/>
+        <paint><solid color="#1E3162CD"/></paint>
+      </stroke>
+    </shape>
+  </group>
+  <group id="through-the-cutting" translate-x="140" translate-y="0">
+    <animate attributeName="translate-x" fill="freeze">
+      <key frame="0" value="140" ease="linear"/>
+      <key frame="2016" value="-2680"/>
+    </animate>
+    <shape>
+      <path d="M-180 1120 L-180 1033 Q102 986 310 1064 Q669 1168 1044 1105 Q1368 1020 1638 1089 Q2152 1179 2430 1084 Q2759 993 3098 1098 Q3548 1180 3806 1068 Q4102 1016 4608 1121 L4660 1155Z"/>
+      <fill><paint><solid color="#040C26FF"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M-107 1022 Q149 984 349 1077 M1129 1088 Q1376 1007 1675 1094 M2430 1087 Q2731 994 3098 1097 M3712 1096 Q4026 1003 4548 1119"/>
+      <stroke stroke-width="16" stroke-profile-widths="0.09 0.77 1 0.23">
+        <brush type="stretch" href="art/brushes/drag.png"/>
+        <paint><solid color="#091532D6"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M117 1038 L339 1073 M1254 1073 Q1379 1039 1522 1067 M2466 1087 L2852 1037 M3739 1102 Q4040 1038 4353 1081"/>
+      <stroke stroke-width="22" stroke-profile-widths="0.19 0.91 1 0.36">
+        <brush type="stretch" href="art/brushes/wash.png"/>
+        <paint><solid color="#14203EAD"/></paint>
+      </stroke>
+    </shape>
+    <group translate-x="14" translate-y="1045" scale-x="0.86" scale-y="0.86">
+      <shape>
+        <path d="M-4 0 L-4 -17 C-13 -31 -11 -59 -5 -73 Q-5 -96 4 -115 L8 -82 Q15 -43 6 -23 L4 -15 L5 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M0 -107 Q-9 -63 -10 -36 M4 -28 L7 -61"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="42" translate-y="1052" scale-x="0.62" scale-y="0.62">
+      <shape>
+        <path d="M-3 0 L-3 -13 Q-14 -26 -11 -59 L-4 -105 L-1 -119 Q3 -92 9 -79 L8 -71 Q15 -40 6 -25 L3 -15 L3 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-4 -93 L-11 -36 M6 -77 Q15 -36 3 -24"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="77" translate-y="1055" scale-x="1.04" scale-y="1.04">
+      <shape>
+        <path d="M-4 0 L-3 -19 Q-11 -35 -8 -58 Q-3 -73 -1 -121 Q4 -112 5 -90 Q11 -56 7 -25 L4 -18 L4 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-1 -110 L-7 -56 M4 -83 L7 -58"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="152" translate-y="1063" scale-x="0.59" scale-y="0.59">
+      <shape>
+        <path d="M-5 0 Q-4 -15 -8 -23 L-5 -25 Q-11 -63 0 -117 Q5 -84 9 -57 L7 -42 Q13 -24 5 -14 L6 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-4 -97 Q-15 -51 -6 -22 M5 -86 L9 -56"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="236" translate-y="1080" scale-x="0.74" scale-y="0.74">
+      <shape>
+        <path d="M-4 0 L-4 -17 C-13 -31 -11 -59 -5 -73 Q-5 -96 4 -115 L8 -82 Q15 -43 6 -23 L4 -15 L5 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M0 -107 Q-9 -63 -10 -36 M4 -28 L7 -61"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="1234" translate-y="1102" scale-x="0.95" scale-y="0.95">
+      <shape>
+        <path d="M-3 0 L-3 -13 Q-14 -26 -11 -59 L-4 -105 L-1 -119 Q3 -92 9 -79 L8 -71 Q15 -40 6 -25 L3 -15 L3 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-4 -93 L-11 -36 M6 -77 Q15 -36 3 -24"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="1286" translate-y="1092" scale-x="1.11" scale-y="1.11">
+      <shape>
+        <path d="M-4 0 L-3 -19 Q-11 -35 -8 -58 Q-3 -73 -1 -121 Q4 -112 5 -90 Q11 -56 7 -25 L4 -18 L4 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-1 -110 L-7 -56 M4 -83 L7 -58"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="1306" translate-y="1092" scale-x="0.68" scale-y="0.68">
+      <shape>
+        <path d="M-5 0 Q-4 -15 -8 -23 L-5 -25 Q-11 -63 0 -117 Q5 -84 9 -57 L7 -42 Q13 -24 5 -14 L6 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-4 -97 Q-15 -51 -6 -22 M5 -86 L9 -56"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="1430" translate-y="1070" scale-x="0.89" scale-y="0.89">
+      <shape>
+        <path d="M-4 0 L-4 -17 C-13 -31 -11 -59 -5 -73 Q-5 -96 4 -115 L8 -82 Q15 -43 6 -23 L4 -15 L5 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M0 -107 Q-9 -63 -10 -36 M4 -28 L7 -61"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="1462" translate-y="1064" scale-x="0.5" scale-y="0.5">
+      <shape>
+        <path d="M-3 0 L-3 -13 Q-14 -26 -11 -59 L-4 -105 L-1 -119 Q3 -92 9 -79 L8 -71 Q15 -40 6 -25 L3 -15 L3 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-4 -93 L-11 -36 M6 -77 Q15 -36 3 -24"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="1523" translate-y="1090" scale-x="0.95" scale-y="0.95">
+      <shape>
+        <path d="M-4 0 L-3 -19 Q-11 -35 -8 -58 Q-3 -73 -1 -121 Q4 -112 5 -90 Q11 -56 7 -25 L4 -18 L4 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-1 -110 L-7 -56 M4 -83 L7 -58"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="2520" translate-y="1082" scale-x="0.76" scale-y="0.76">
+      <shape>
+        <path d="M-5 0 Q-4 -15 -8 -23 L-5 -25 Q-11 -63 0 -117 Q5 -84 9 -57 L7 -42 Q13 -24 5 -14 L6 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-4 -97 Q-15 -51 -6 -22 M5 -86 L9 -56"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="2570" translate-y="1070" scale-x="0.92" scale-y="0.92">
+      <shape>
+        <path d="M-4 0 L-4 -17 C-13 -31 -11 -59 -5 -73 Q-5 -96 4 -115 L8 -82 Q15 -43 6 -23 L4 -15 L5 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M0 -107 Q-9 -63 -10 -36 M4 -28 L7 -61"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="2685" translate-y="1070" scale-x="0.71" scale-y="0.71">
+      <shape>
+        <path d="M-3 0 L-3 -13 Q-14 -26 -11 -59 L-4 -105 L-1 -119 Q3 -92 9 -79 L8 -71 Q15 -40 6 -25 L3 -15 L3 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-4 -93 L-11 -36 M6 -77 Q15 -36 3 -24"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="2723" translate-y="1076">
+      <shape>
+        <path d="M-4 0 L-3 -19 Q-11 -35 -8 -58 Q-3 -73 -1 -121 Q4 -112 5 -90 Q11 -56 7 -25 L4 -18 L4 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-1 -110 L-7 -56 M4 -83 L7 -58"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="2789" translate-y="1080" scale-x="0.65" scale-y="0.65">
+      <shape>
+        <path d="M-5 0 Q-4 -15 -8 -23 L-5 -25 Q-11 -63 0 -117 Q5 -84 9 -57 L7 -42 Q13 -24 5 -14 L6 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-4 -97 Q-15 -51 -6 -22 M5 -86 L9 -56"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="3845" translate-y="1068" scale-x="0.61" scale-y="0.61">
+      <shape>
+        <path d="M-4 0 L-4 -17 C-13 -31 -11 -59 -5 -73 Q-5 -96 4 -115 L8 -82 Q15 -43 6 -23 L4 -15 L5 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M0 -107 Q-9 -63 -10 -36 M4 -28 L7 -61"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="3894" translate-y="1075" scale-x="0.86" scale-y="0.86">
+      <shape>
+        <path d="M-3 0 L-3 -13 Q-14 -26 -11 -59 L-4 -105 L-1 -119 Q3 -92 9 -79 L8 -71 Q15 -40 6 -25 L3 -15 L3 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-4 -93 L-11 -36 M6 -77 Q15 -36 3 -24"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="3950" translate-y="1076" scale-x="0.92" scale-y="0.92">
+      <shape>
+        <path d="M-4 0 L-3 -19 Q-11 -35 -8 -58 Q-3 -73 -1 -121 Q4 -112 5 -90 Q11 -56 7 -25 L4 -18 L4 0Z"/>
+        <fill><paint><solid color="#040C26FF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-1 -110 L-7 -56 M4 -83 L7 -58"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.09 0.77 1 0.23">
+          <brush type="stretch" href="art/brushes/drag.png"/>
+          <paint><solid color="#122451C1"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M-3 -21 Q4 -55 1 -94"/>
+        <stroke stroke-width="9" stroke-profile-widths="0.44 0.97 1 0.48">
+          <brush type="stretch" href="art/brushes/scumble.png"/>
+          <paint><solid color="#071233DE"/></paint>
+        </stroke>
+      </shape>
+    </group>
+  </group>
+</scene>

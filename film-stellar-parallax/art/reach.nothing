@@ -1,0 +1,202 @@
+<scene width="1672" height="1080" frame-rate="24">
+  <!-- The common point is the nail. The forearm turns underneath it as the camera goes by the shoulder. -->
+  <group id="rolled-sleeve" translate-x="778" translate-y="433">
+    <animate attributeName="translate-x" fill="freeze">
+      <key frame="0" value="778" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="37" value="789" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="53" value="803" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="84" value="1003.96" ease="hold"/>
+      <key frame="216" value="1249.505" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="234" value="764" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="265" value="604" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="309" value="553" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="459" value="545" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="504" value="738" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="539" value="796" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="576" value="944.554"/>
+    </animate>
+    <animate attributeName="translate-y" fill="freeze">
+      <key frame="0" value="433" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="34" value="377" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="53" value="390" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="84" value="537.624" ease="hold"/>
+      <key frame="216" value="553.465" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="234" value="704" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="255" value="1138" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="454" value="1142" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="518" value="698" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="539" value="573" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="576" value="537.624"/>
+    </animate>
+    <animate attributeName="rotate" fill="freeze">
+      <key frame="0" value="3" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="46" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="53" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="84" value="-21" ease="hold"/>
+      <key frame="216" value="-9" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="234" value="8" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="255" value="29" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="457" value="23" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="514" value="5" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="539" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="576" value="-23"/>
+    </animate>
+    <animate attributeName="scale-x" fill="freeze">
+      <key frame="0" value="1" ease="hold"/>
+      <key frame="53" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="84" value="2.218812" ease="hold"/>
+      <key frame="216" value="2.218812" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="232" value="1" ease="hold"/>
+      <key frame="539" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="576" value="2.218812"/>
+    </animate>
+    <animate attributeName="scale-y" fill="freeze">
+      <key frame="0" value="1" ease="hold"/>
+      <key frame="53" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="84" value="2.218812" ease="hold"/>
+      <key frame="216" value="2.218812" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="232" value="1" ease="hold"/>
+      <key frame="539" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="576" value="2.218812"/>
+    </animate>
+    <group translate-x="-823.667" translate-y="-312.667">
+      <group id="sleeve" translate-x="812.667" translate-y="478">
+        <animate attributeName="translate-x" fill="freeze">
+          <key frame="0" value="812.667" ease="hold"/>
+          <key frame="53" value="812.667" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="84" value="817.333" ease="hold"/>
+          <key frame="216" value="817.333" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="232" value="812.667" ease="hold"/>
+          <key frame="539" value="812.667" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="576" value="817.333"/>
+        </animate>
+        <animate attributeName="translate-y" fill="freeze">
+          <key frame="0" value="478" ease="hold"/>
+          <key frame="53" value="478" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="84" value="473.333" ease="hold"/>
+          <key frame="216" value="477" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="232" value="478" ease="hold"/>
+          <key frame="539" value="478" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="576" value="473.333"/>
+        </animate>
+        <animate attributeName="rotate" fill="freeze">
+          <key frame="0" value="0" ease="hold"/>
+          <key frame="53" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="84" value="-23" ease="hold"/>
+          <key frame="216" value="-16" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="232" value="0" ease="hold"/>
+          <key frame="539" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="576" value="-21"/>
+        </animate>
+        <group translate-x="-812.667" translate-y="-478">
+          <group id="elbow">
+            <shape>
+              <path d="M461 728 C533 675 582 671 619 681 Q634 659 659 655 Q689 592 731 558 Q799 506 850 595 Q881 656 822 767 C788 884 713 913 619 946 L476 1008 Z"/>
+              <fill><paint><solid color="#BF631CFF"/></paint></fill>
+            </shape>
+            <shape>
+              <path d="M473 734 C571 670 588 683 621 682 L660 653 Q699 564 741 550 Q803 526 840 583 C782 588 780 628 736 660 Q718 667 692 675 Q774 679 758 759 Q713 700 619 694 L481 805Z"/>
+              <fill><paint><solid color="#E59224FF"/></paint></fill>
+            </shape>
+            <shape>
+              <path d="M651 659 Q688 586 726 558 Q757 531 805 556 Q759 565 718 612 L688 652Z"/>
+              <fill><paint><solid color="#FFC354FF"/></paint></fill>
+            </shape>
+            <shape>
+              <path d="M578 849 C743 867 868 500 782 603"/>
+              <stroke stroke-width="171" stroke-profile-widths="0.21 0.93 1 0.6">
+                <brush type="stretch" href="brushes/wash.png"/>
+                <paint><solid color="#D97D19E0"/></paint>
+              </stroke>
+            </shape>
+            <shape>
+              <path d="M662 651 Q739 517 803 554 M671 652 L763 560"/>
+              <stroke stroke-width="30" stroke-profile-widths="0.45 1 0.72 0.08">
+                <brush type="stretch" href="brushes/drag.png"/>
+                <paint><solid color="#FFBD36FF"/></paint>
+              </stroke>
+            </shape>
+            <shape>
+              <path d="M636 686 C721 644 759 696 758 752 Q724 689 636 686Z"/>
+              <fill><paint><solid color="#AC5121FF"/></paint></fill>
+            </shape>
+            <shape>
+              <path d="M608 686 Q701 622 749 679 M620 689 Q692 700 735 745"/>
+              <stroke stroke-width="26" stroke-profile-widths="0.08 0.85 0.73 0.08">
+                <brush type="stretch" href="brushes/filbert.png"/>
+                <paint><solid color="#FAB237FF"/></paint>
+              </stroke>
+            </shape>
+            <shape>
+              <path d="M642 666 Q729 637 763 704 M801 814 Q869 672 848 609"/>
+              <stroke stroke-width="21" stroke-profile-widths="0.45 1 0.72 0.08">
+                <brush type="stretch" href="brushes/drag.png"/>
+                <paint><solid color="#E9961DFF"/></paint>
+              </stroke>
+            </shape>
+            <shape>
+              <path d="M792 836 Q849 720 856 647"/>
+              <stroke stroke-width="37" stroke-profile-widths="0.17 1 0.28">
+                <brush type="stretch" href="brushes/filbert.png"/>
+                <paint><solid color="#883739B2"/></paint>
+              </stroke>
+            </shape>
+          </group>
+        </group>
+      </group>
+      <group id="wrist" translate-x="817" translate-y="475">
+        <animate attributeName="rotate" fill="freeze">
+          <key frame="0" value="7" ease="spline" keySplines="0.38 0 0.35 1"/>
+          <key frame="18" value="-3" ease="spline" keySplines="0.38 0 0.35 1"/>
+          <key frame="34" value="-6" ease="spline" keySplines="0.38 0 0.35 1"/>
+          <key frame="50" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+          <key frame="66" value="3" ease="spline" keySplines="0.38 0 0.35 1"/>
+          <key frame="84" value="0" ease="hold"/>
+          <key frame="216" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+          <key frame="226" value="7" ease="spline" keySplines="0.38 0 0.35 1"/>
+          <key frame="238" value="14" ease="spline" keySplines="0.38 0 0.35 1"/>
+          <key frame="255" value="10" ease="spline" keySplines="0.38 0 0.35 1"/>
+          <key frame="496" value="9" ease="spline" keySplines="0.38 0 0.35 1"/>
+          <key frame="535" value="-5" ease="spline" keySplines="0.38 0 0.35 1"/>
+          <key frame="549" value="2" ease="spline" keySplines="0.38 0 0.35 1"/>
+          <key frame="576" value="0"/>
+        </animate>
+        <group translate-x="-817" translate-y="-475">
+          <sequence href="right-hand.nothing" begin="0s" dur="25s" source-start="0s" translate-x="706" translate-y="268" scale-x="0.33333333" scale-y="0.33333333"/>
+        </group>
+      </group>
+      <group id="cuff" translate-x="812.667" translate-y="478">
+        <animate attributeName="translate-x" fill="freeze">
+          <key frame="0" value="812.667" ease="hold"/>
+          <key frame="53" value="812.667" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="84" value="817.333" ease="hold"/>
+          <key frame="216" value="817.333" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="232" value="812.667" ease="hold"/>
+          <key frame="539" value="812.667" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="576" value="817.333"/>
+        </animate>
+        <animate attributeName="translate-y" fill="freeze">
+          <key frame="0" value="478" ease="hold"/>
+          <key frame="53" value="478" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="84" value="473.333" ease="hold"/>
+          <key frame="216" value="477" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="232" value="478" ease="hold"/>
+          <key frame="539" value="478" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="576" value="473.333"/>
+        </animate>
+        <animate attributeName="rotate" fill="freeze">
+          <key frame="0" value="0" ease="hold"/>
+          <key frame="53" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="84" value="-23" ease="hold"/>
+          <key frame="216" value="-16" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="232" value="0" ease="hold"/>
+          <key frame="539" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+          <key frame="576" value="-21"/>
+        </animate>
+        <group translate-x="-812.667" translate-y="-478">
+          <sequence href="ribbed-cuff.nothing" begin="0s" dur="25s" source-start="0s" translate-x="706" translate-y="268" scale-x="0.33333333" scale-y="0.33333333"/>
+        </group>
+      </group>
+    </group>
+  </group>
+</scene>

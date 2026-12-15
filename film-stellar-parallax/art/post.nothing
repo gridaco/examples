@@ -1,0 +1,34 @@
+<scene width="440" height="1300" frame-rate="24">
+  <shape>
+    <path d="M176 -25 L248 -25 L228 1320 L155 1320Z M24 178 L397 166 L397 200 L21 212Z M40 156 L85 156 L85 189 L40 189Z M318 134 L364 135 L365 182 L319 185Z"/>
+    <fill><paint><solid color="#080E22FF"/></paint></fill>
+  </shape>
+  <shape>
+    <path d="M202 -221 L178 1364"/>
+    <stroke stroke-width="117" stroke-profile-widths="0.85 1 1">
+      <brush type="stretch" href="brushes/filbert.png"/>
+      <paint><solid color="#0A1227E5"/></paint>
+    </stroke>
+  </shape>
+  <shape>
+    <path d="M173 86 L163 1230"/>
+    <stroke stroke-width="43" stroke-profile-widths="0.45 1 0.72 0.08">
+      <brush type="stretch" href="brushes/drag.png"/>
+      <paint><solid color="#6E72A553"/></paint>
+    </stroke>
+  </shape>
+  <shape>
+    <path d="M7 189 L379 174"/>
+    <stroke stroke-width="60" stroke-profile-widths="0.4 1 0.83">
+      <brush type="stretch" href="brushes/filbert.png"/>
+      <paint><solid color="#090E25B3"/></paint>
+    </stroke>
+  </shape>
+  <shape>
+    <path d="M214 913 L227 100 M87 154 L16 156"/>
+    <stroke stroke-width="9" stroke-profile-widths="0.45 1 0.72 0.08">
+      <brush type="stretch" href="brushes/drag.png"/>
+      <paint><solid color="#A48872A3"/></paint>
+    </stroke>
+  </shape>
+</scene>

@@ -1,0 +1,86 @@
+<scene width="2260" height="1280" frame-rate="24">
+  <shape>
+    <path d="M269 189 L1271 105 M1559 75 L1950 32"/>
+    <stroke stroke-width="186" stroke-profile-widths="0.45 1 0.72 0.08">
+      <brush type="stretch" href="brushes/wash.png"/>
+      <paint><solid color="#FF9B451E"/></paint>
+    </stroke>
+  </shape>
+  <shape>
+    <path d="M261 162 L741 127 M757 126 L872 119 M1628 109 L1937 83"/>
+    <stroke stroke-width="48" stroke-profile-widths="0.8 1 0.91 0.7">
+      <brush type="stretch" href="brushes/filbert.png"/>
+      <paint><solid color="#EF9E5232"/></paint>
+    </stroke>
+  </shape>
+  <shape>
+    <path d="M267 164 L728 128 M757 125 L876 118 M1863 91 L1978 84"/>
+    <stroke stroke-width="37" stroke-profile-widths="1 0.8 0.8">
+      <brush type="stretch" href="brushes/drag.png"/>
+      <paint><solid color="#FFC77050"/></paint>
+    </stroke>
+  </shape>
+  <group id="yellow-in-the-pane">
+    <animate attributeName="opacity" repeatCount="12" fill="freeze">
+      <key frame="0" value="0.78" ease="hold"/>
+      <key frame="7" value="0.8" ease="hold"/>
+      <key frame="14" value="0.83" ease="hold"/>
+      <key frame="19" value="0.85" ease="hold"/>
+      <key frame="24" value="0.88" ease="hold"/>
+      <key frame="26" value="0.9" ease="hold"/>
+      <key frame="31" value="0.93" ease="hold"/>
+      <key frame="36" value="0.95" ease="hold"/>
+      <key frame="38" value="0.93" ease="hold"/>
+      <key frame="43" value="0.9" ease="hold"/>
+      <key frame="50" value="0.87" ease="hold"/>
+      <key frame="58" value="0.84" ease="hold"/>
+      <key frame="62" value="0.8" ease="hold"/>
+      <key frame="70" value="0.78" ease="hold"/>
+      <key frame="77" value="0.76" ease="hold"/>
+      <key frame="86" value="0.76" ease="hold"/>
+      <key frame="108" value="0.78"/>
+    </animate>
+    <shape>
+      <path d="M176 202 Q443 131 798 133"/>
+      <stroke stroke-width="140" stroke-profile-widths="0.44 0.97 1 0.48">
+        <brush type="stretch" href="brushes/scumble.png"/>
+        <paint><solid color="#FF9A3431"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M209 169 Q413 147 774 125"/>
+      <stroke stroke-width="65" stroke-profile-widths="0.33 1 0.9 0.24">
+        <brush type="stretch" href="brushes/scumble.png"/>
+        <paint><solid color="#FFC46042"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M717 137 Q793 113 924 120"/>
+      <stroke stroke-width="68" stroke-profile-widths="0.44 0.97 1 0.48">
+        <brush type="stretch" href="brushes/scumble.png"/>
+        <paint><solid color="#FFCB632F"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M1614 118 Q1817 64 2017 83"/>
+      <stroke stroke-width="106" stroke-profile-widths="0.44 0.97 1 0.48">
+        <brush type="stretch" href="brushes/scumble.png"/>
+        <paint><solid color="#F9A73D33"/></paint>
+      </stroke>
+    </shape>
+  </group>
+  <shape>
+    <path d="M1456 738 L1679 92 M1517 817 L1764 62"/>
+    <stroke stroke-width="116" stroke-profile-widths="0.45 1 0.72 0.08">
+      <brush type="stretch" href="brushes/drag.png"/>
+      <paint><solid color="#92B9F010"/></paint>
+    </stroke>
+  </shape>
+  <shape>
+    <path d="M627 836 L645 835 M777 171 L898 160"/>
+    <stroke stroke-width="6" stroke-profile-widths="0.45 1 0.72 0.08">
+      <brush type="stretch" href="brushes/filbert.png"/>
+      <paint><solid color="#FFCE8752"/></paint>
+    </stroke>
+  </shape>
+</scene>

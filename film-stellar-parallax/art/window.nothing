@@ -1,0 +1,120 @@
+<scene width="2704" height="1350" frame-rate="24">
+  <!-- An open aperture. The opaque sill passes in front of the hills and behind the hand. -->
+  <shape>
+    <path fill-rule="evenodd" d="M0 0 H2704 V1350 H0 Z M444 303 Q445 165 591 164 L2127 164 Q2257 171 2256 301 L2256 1045 Q2250 1184 2121 1185 L577 1185 Q443 1184 444 1041 Z"/>
+    <fill><paint><solid color="#0A112AFF"/></paint></fill>
+  </shape>
+  <shape>
+    <path d="M-10 0 H2704 V68 L2294 94 Q2200 112 2140 103 L488 106 Q384 124 368 250 L340 1184 L-10 1217Z"/>
+    <fill><paint><solid color="#171D38FF"/></paint></fill>
+  </shape>
+  <shape>
+    <path d="M2704 34 L2314 61 L2310 1094 Q2306 1220 2181 1243 L2228 1281 L2704 1300Z"/>
+    <fill><paint><solid color="#19233AFF"/></paint></fill>
+  </shape>
+  <shape>
+    <path d="M0 1250 L2633 1194 L2704 1285 L2704 1350 L0 1350Z"/>
+    <fill><paint><solid color="#35253AFF"/></paint></fill>
+  </shape>
+  <shape>
+    <path d="M316 1320 L432 1222 L2237 1220 L2704 1271"/>
+    <stroke stroke-width="41" stroke-profile-widths="0.1 0.8 0.52 0.31">
+      <brush type="stretch" href="brushes/filbert.png"/>
+      <paint><solid color="#794438EB"/></paint>
+    </stroke>
+  </shape>
+  <shape>
+    <path d="M418 1136 Q425 1202 595 1204 L2106 1204 Q2286 1205 2271 969 L2271 281 Q2268 142 2125 139 L522 143 Q421 151 423 305 L424 966"/>
+    <stroke stroke-width="30" stroke-profile-widths="0.5 1 0.76 0.89 1 0.5">
+      <brush type="stretch" href="brushes/filbert.png"/>
+      <paint><solid color="#465079AF"/></paint>
+    </stroke>
+  </shape>
+  <shape>
+    <path d="M430 402 Q406 143 566 154 L1624 149 M2217 1118 Q2184 1195 2095 1194 L1034 1198"/>
+    <stroke stroke-width="11" stroke-profile-widths="0.45 1 0.72 0.08">
+      <brush type="stretch" href="brushes/filbert.png"/>
+      <paint><solid color="#A57762CC"/></paint>
+    </stroke>
+  </shape>
+  <shape>
+    <path d="M481 201 Q515 145 694 153 L1312 150 M2091 1191 Q2266 1191 2262 989 M2288 929 L2295 313 M581 1212 L1353 1211"/>
+    <stroke stroke-width="20" stroke-profile-widths="0.45 1 0.72 0.08">
+      <brush type="stretch" href="brushes/drag.png"/>
+      <paint><solid color="#F9AD5CA9"/></paint>
+    </stroke>
+  </shape>
+  <shape>
+    <path d="M160 55 L144 1190 M2449 140 L2431 1221"/>
+    <stroke stroke-width="404" stroke-profile-widths="0.45 1 0.72 0.08">
+      <brush type="stretch" href="brushes/wash.png"/>
+      <paint><solid color="#1B284AEB"/></paint>
+    </stroke>
+  </shape>
+  <shape>
+    <path d="M353 1309 Q182 1283 2 1297 M2678 1267 L1396 1256 M852 1236 L2090 1229"/>
+    <stroke stroke-width="27" stroke-profile-widths="0.45 1 0.72 0.08">
+      <brush type="stretch" href="brushes/drag.png"/>
+      <paint><solid color="#FFC47B80"/></paint>
+    </stroke>
+  </shape>
+  <shape>
+    <path d="M2345 1268 L2082 1264 M205 1283 L882 1268"/>
+    <stroke stroke-width="12" stroke-profile-widths="0.45 1 0.72 0.08">
+      <brush type="stretch" href="brushes/filbert.png"/>
+      <paint><solid color="#FFCB8477"/></paint>
+    </stroke>
+  </shape>
+  <group translate-x="405" translate-y="315">
+    <shape>
+      <circle r="8" offset-x="0" offset-y="0"/>
+      <fill><paint><solid color="#414459FF"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M-6 -4 L5 -2"/>
+      <stroke stroke-width="4" stroke-profile-widths="0.45 1 0.72 0.08">
+        <brush type="stretch" href="brushes/filbert.png"/>
+        <paint><solid color="#C18E69BF"/></paint>
+      </stroke>
+    </shape>
+  </group>
+  <group translate-x="405" translate-y="997">
+    <shape>
+      <circle r="8" offset-x="0" offset-y="0"/>
+      <fill><paint><solid color="#414459FF"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M-6 -4 L5 -2"/>
+      <stroke stroke-width="4" stroke-profile-widths="0.45 1 0.72 0.08">
+        <brush type="stretch" href="brushes/filbert.png"/>
+        <paint><solid color="#C18E69BF"/></paint>
+      </stroke>
+    </shape>
+  </group>
+  <group translate-x="2305" translate-y="364">
+    <shape>
+      <circle r="8" offset-x="0" offset-y="0"/>
+      <fill><paint><solid color="#414459FF"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M-6 -4 L5 -2"/>
+      <stroke stroke-width="4" stroke-profile-widths="0.45 1 0.72 0.08">
+        <brush type="stretch" href="brushes/filbert.png"/>
+        <paint><solid color="#C18E69BF"/></paint>
+      </stroke>
+    </shape>
+  </group>
+  <group translate-x="2301" translate-y="1037">
+    <shape>
+      <circle r="8" offset-x="0" offset-y="0"/>
+      <fill><paint><solid color="#414459FF"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M-6 -4 L5 -2"/>
+      <stroke stroke-width="4" stroke-profile-widths="0.45 1 0.72 0.08">
+        <brush type="stretch" href="brushes/filbert.png"/>
+        <paint><solid color="#C18E69BF"/></paint>
+      </stroke>
+    </shape>
+  </group>
+</scene>

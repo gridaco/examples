@@ -1,0 +1,10 @@
+# Local previews and exports
+/.local/
+/renders/
+/exports/
+/*.mp4
+/*.mov
+
+# Personal readings and temporary audio encodes
+/sound/voice.m4a
+/sound/*.new.opus

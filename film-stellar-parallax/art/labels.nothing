@@ -1,0 +1,106 @@
+<scene width="1920" height="1080" frame-rate="24">
+  <group id="half-a-year">
+    <group translate-x="107" translate-y="410" rotate="-9" scale-x="0.91" scale-y="0.91">
+      <shape translate-x="0" translate-y="0">
+        <path d="M29 0 Q4 14 3 36 C1 62 27 60 32 41 C37 20 13 19 4 37"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="73" translate-y="-1" rotate="-1">
+        <path d="M3 21 L0 53 Q7 17 17 20 Q24 23 20 51 Q26 18 37 20 Q43 21 41 38 Q40 54 46 52"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="127" translate-y="1" rotate="1">
+        <path d="M19 19 C1 15 -5 57 13 52 C26 49 33 21 19 19"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="164" translate-y="0">
+        <path d="M4 19 L1 53 Q10 18 21 20 Q28 22 24 44 Q24 55 30 52"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="202" translate-y="1" rotate="-2">
+        <path d="M16 3 Q0 69 22 47 M0 23 L26 20"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="233" translate-y="-1" rotate="-1">
+        <path d="M9 -3 Q2 22 1 53 Q9 20 22 20 Q29 22 25 43 Q25 56 31 51"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="273" translate-y="1" rotate="1">
+        <path d="M26 23 C19 11 -6 27 12 35 C41 43 10 61 1 49"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+      </shape>
+    </group>
+    <shape>
+      <path d="M210 471 Q108 669 250 789 L245 762 M250 789 l-29 -3"/>
+      <stroke stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+    </shape>
+  </group>
+  <group id="name-of-the-star">
+    <group translate-x="1476" translate-y="113" rotate="-5" scale-x="1.05" scale-y="1.05">
+      <shape translate-x="0" translate-y="0">
+        <path d="M0 0 L11 54 Q24 28 42 -3"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="50" translate-y="1" rotate="-2">
+        <path d="M5 39 Q34 31 23 20 C15 13 -2 33 4 46 Q9 59 28 45"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="86" translate-y="-1" rotate="-1">
+        <path d="M28 26 C18 5 -6 40 6 51 Q16 59 29 25 L24 63 C22 84 -5 77 2 67 Q6 61 33 50"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="125" translate-y="1" rotate="1">
+        <path d="M27 26 C18 5 -6 42 6 51 Q17 58 28 21 Q22 53 32 53"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
+      </shape>
+    </group>
+    <shape>
+      <path d="M1542 203 l-1 15"/>
+      <stroke stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
+    </shape>
+  </group>
+  <group id="scale-note">
+    <group translate-x="1449" translate-y="815" rotate="-2" scale-x="0.81" scale-y="0.81">
+      <shape translate-x="0" translate-y="0">
+        <path d="M0 52 L9 0 L33 53 L44 -2"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#96CBF2FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="54" translate-y="1" rotate="-2">
+        <path d="M19 19 C1 15 -5 57 13 52 C26 49 33 21 19 19"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#96CBF2FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="91" translate-y="-1" rotate="-1">
+        <path d="M16 3 Q0 69 22 47 M0 23 L26 20"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#96CBF2FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="149" translate-y="0">
+        <path d="M16 3 Q0 69 22 47 M0 23 L26 20"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#96CBF2FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="180" translate-y="1" rotate="-2">
+        <path d="M19 19 C1 15 -5 57 13 52 C26 49 33 21 19 19"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#96CBF2FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="244" translate-y="1" rotate="1">
+        <path d="M26 23 C19 11 -6 27 12 35 C41 43 10 61 1 49"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#96CBF2FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="277" translate-y="0">
+        <path d="M27 23 C12 4 -13 51 10 53 Q17 54 27 44"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#96CBF2FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="312" translate-y="1" rotate="-2">
+        <path d="M27 26 C18 5 -6 42 6 51 Q17 58 28 21 Q22 53 32 53"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#96CBF2FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="351" translate-y="-1" rotate="-1">
+        <path d="M9 -2 Q-3 57 13 52"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#96CBF2FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="371" translate-y="1" rotate="1">
+        <path d="M5 39 Q34 31 23 20 C15 13 -2 33 4 46 Q9 59 28 45"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#96CBF2FF"/></paint></stroke>
+      </shape>
+    </group>
+  </group>
+</scene>

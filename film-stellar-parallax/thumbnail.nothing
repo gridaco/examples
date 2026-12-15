@@ -1,0 +1,6 @@
+<scene width="1920" height="1080" frame-rate="24">
+  <sequence href="outside.nothing" begin="0s" dur="1.5s" source-start="0s"/>
+  <sequence href="glass.nothing" begin="0s" dur="1.5s" source-start="0s"/>
+  <sequence href="one-row-back.nothing" begin="0s" dur="1.5s" source-start="0s"/>
+  <sequence href="seat-back.nothing" begin="0s" dur="1.5s" source-start="0s"/>
+</scene>

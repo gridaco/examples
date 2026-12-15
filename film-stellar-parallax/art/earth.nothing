@@ -1,0 +1,62 @@
+<scene width="96" height="96" frame-rate="24">
+  <group id="earth" translate-x="48" translate-y="48">
+    <!-- Local +y faces the Sun through both placements of this orbital diagram. -->
+    <shape>
+      <path d="M-36 -4 C-35 -28 -8 -43 13 -34 Q38 -25 36 2 C37 20 16 42 -8 36 Q-39 29 -36 -4Z"/>
+      <fill><paint><solid color="#4873CCFF"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M-30 5 C-22 30 19 32 32 1"/>
+      <stroke stroke-width="27" stroke-profile-widths="0.24 1 0.9 0.8 0.19">
+        <brush type="stretch" href="brushes/wash.png"/>
+        <paint><solid color="#6DC1E9FF"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-31 -18 Q-20 -37 3 -35 L9 -30 L0 -25 L7 -18 L-3 -15 L-13 -9 L-12 2 L-18 -3 L-23 -12 L-33 -13Z M-13 0 L2 3 L9 8 L3 15 L-7 29 L-10 15 L-17 8Z M21 -28 Q35 -19 36 0 L29 4 L29 13 L20 9 L18 -2 L23 -12 L17 -14Z"/>
+      <fill><paint><solid color="#92DDBAFF"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M-13 3 Q-3 6 -7 25 M19 -3 Q24 -10 31 -11"/>
+      <stroke stroke-width="10" stroke-profile-widths="0.7 1 0.13">
+        <brush type="stretch" href="brushes/drag.png"/>
+        <paint><solid color="#C2E4BAFF"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-32 -11 Q-4 -39 32 -14"/>
+      <stroke stroke-width="26" stroke-profile-widths="0.25 1 0.84 0.18">
+        <brush type="stretch" href="brushes/wash.png"/>
+        <paint><solid color="#193879D9"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-24 -6 Q-11 -2 4 -5 M4 16 Q17 18 28 11 M-12 -21 L8 -22"/>
+      <stroke stroke-width="6.8" stroke-profile-widths="0.21 1 0.92 0.11">
+        <brush type="stretch" href="brushes/filbert.png"/>
+        <paint><solid color="#ECF7FFFF"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-26 0 Q-18 4 -9 1 M-5 21 Q8 24 25 16"/>
+      <stroke stroke-width="7" stroke-profile-widths="0.44 1 0.07">
+        <brush type="stretch" href="brushes/drag.png"/>
+        <paint><solid color="#E4F9FFD5"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-36 -6 Q-30 -34 -4 -36 C17 -38 34 -21 36 1"/>
+      <stroke stroke-width="3.2" stroke-profile-widths="0.66 0.89 1 0.61">
+        <brush type="stretch" href="brushes/filbert.png"/>
+        <paint><solid color="#88ACF0FF"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-36 -6 C-40 25 -12 47 16 33 Q38 21 36 -1"/>
+      <stroke stroke-width="5.5" stroke-profile-widths="0.14 0.73 1 0.66 0.07">
+        <brush type="stretch" href="brushes/filbert.png"/>
+        <paint><solid color="#B4EDFFFF"/></paint>
+      </stroke>
+    </shape>
+  </group>
+</scene>

@@ -1,0 +1,149 @@
+<scene width="1920" height="1080" frame-rate="24">
+  <group id="deep-water-blue">
+    <shape>
+      <path d="M-60 -60 H1980 V1140 H-60Z"/>
+      <fill><paint>
+        <gradient type="linear" x1="860" y1="-30" x2="964" y2="905" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#071337FF"/>
+          <stop offset="0.42" stop-color="#0C2052FF"/>
+          <stop offset="0.74" stop-color="#142D69FF"/>
+          <stop offset="0.91" stop-color="#293E78FF"/>
+          <stop offset="1" stop-color="#5C6194FF"/>
+        </gradient>
+      </paint></fill>
+    </shape>
+    <shape>
+      <path d="M-386 883 Q367 831 995 184"/>
+      <stroke stroke-width="886" stroke-profile-widths="0.44 0.97 1 0.48">
+        <brush type="stretch" href="brushes/scumble.png"/>
+        <paint><solid color="#142E724C"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M16 738 Q537 212 1301 -159"/>
+      <stroke stroke-width="688" stroke-profile-widths="0.44 0.97 1 0.48">
+        <brush type="stretch" href="brushes/scumble.png"/>
+        <paint><solid color="#07113177"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M289 1014 Q912 747 1720 291"/>
+      <stroke stroke-width="665" stroke-profile-widths="0.44 0.97 1 0.48">
+        <brush type="stretch" href="brushes/scumble.png"/>
+        <paint><solid color="#16367B66"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M1308 785 Q1650 367 2140 79"/>
+      <stroke stroke-width="844" stroke-profile-widths="0.44 0.97 1 0.48">
+        <brush type="stretch" href="brushes/scumble.png"/>
+        <paint><solid color="#15174252"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-520 586 Q924 8 2082 -118"/>
+      <stroke stroke-width="624" stroke-profile-widths="0.19 0.91 1 0.36">
+        <brush type="stretch" href="brushes/wash.png"/>
+        <paint><solid color="#0A16403E"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-126 834 Q864 604 1461 356"/>
+      <stroke stroke-width="360" stroke-profile-widths="0.19 0.91 1 0.36">
+        <brush type="stretch" href="brushes/wash.png"/>
+        <paint><solid color="#1F427F25"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M2223 568 Q1435 524 700 822"/>
+      <stroke stroke-width="290" stroke-profile-widths="0.19 0.91 1 0.36">
+        <brush type="stretch" href="brushes/wash.png"/>
+        <paint><solid color="#30498721"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-95 815 Q784 730 1447 497"/>
+      <stroke stroke-width="354" stroke-profile-widths="0.44 0.97 1 0.48">
+        <brush type="stretch" href="brushes/scumble.png"/>
+        <paint><solid color="#45629A4D"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M502 979 Q1089 610 2263 615"/>
+      <stroke stroke-width="346" stroke-profile-widths="0.44 0.97 1 0.48">
+        <brush type="stretch" href="brushes/scumble.png"/>
+        <paint><solid color="#41589D4A"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-221 665 Q800 590 1840 -134 M584 710 Q951 641 1635 249"/>
+      <stroke stroke-width="210" stroke-profile-widths="0.09 0.77 1 0.23">
+        <brush type="stretch" href="brushes/drag.png"/>
+        <paint><solid color="#416AB51C"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M237 555 Q413 522 792 337 M296 469 Q399 424 528 308 M747 553 Q1013 502 1076 406"/>
+      <stroke stroke-width="68" stroke-profile-widths="0.09 0.77 1 0.23">
+        <brush type="stretch" href="brushes/drag.png"/>
+        <paint><solid color="#426DB91D"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M1138 489 Q1563 268 1716 163 M801 700 Q1373 485 1848 378 M1256 541 L1705 368"/>
+      <stroke stroke-width="104" stroke-profile-widths="0.09 0.77 1 0.23">
+        <brush type="stretch" href="brushes/drag.png"/>
+        <paint><solid color="#0A1C532D"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M-189 706 Q575 700 1243 578 M730 691 Q1183 672 1776 495"/>
+      <stroke stroke-width="104" stroke-profile-widths="0.09 0.77 1 0.23">
+        <brush type="stretch" href="brushes/drag.png"/>
+        <paint><solid color="#5875AA23"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M218 839 Q810 748 1695 746"/>
+      <stroke stroke-width="148" stroke-profile-widths="0.44 0.97 1 0.48">
+        <brush type="stretch" href="brushes/scumble.png"/>
+        <paint><solid color="#9194BE53"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M1951 734 Q1411 760 718 736"/>
+      <stroke stroke-width="62" stroke-profile-widths="0.19 0.91 1 0.36">
+        <brush type="stretch" href="brushes/wash.png"/>
+        <paint><solid color="#677AB246"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M95 758 Q592 722 832 738 M1025 717 L1640 687"/>
+      <stroke stroke-width="32" stroke-profile-widths="0.09 0.77 1 0.23">
+        <brush type="stretch" href="brushes/drag.png"/>
+        <paint><solid color="#8390C038"/></paint>
+      </stroke>
+    </shape>
+    <shape>
+      <path d="M566 740 L663 736 M741 743 L884 742 M1137 725 L1435 708"/>
+      <stroke stroke-width="10" stroke-profile-widths="0.09 0.77 1 0.23">
+        <brush type="stretch" href="brushes/drag.png"/>
+        <paint><solid color="#A699B94C"/></paint>
+      </stroke>
+    </shape>
+  </group>
+  <group id="a-few-stars">
+    <shape>
+      <path d="M286 327.75 q1.25 0 1.25 1.25 q0 1.25 -1.25 1.25 q-1.25 0 -1.25 -1.25 q0 -1.25 1.25 -1.25Z M368 210.5 q1.5 0 1.5 1.5 q0 1.5 -1.5 1.5 q-1.5 0 -1.5 -1.5 q0 -1.5 1.5 -1.5Z M455 470.9 q1.1 0 1.1 1.1 q0 1.1 -1.1 1.1 q-1.1 0 -1.1 -1.1 q0 -1.1 1.1 -1.1Z M595 248.3 q1.7 0 1.7 1.7 q0 1.7 -1.7 1.7 q-1.7 0 -1.7 -1.7 q0 -1.7 1.7 -1.7Z M781 479.85 q1.15 0 1.15 1.15 q0 1.15 -1.15 1.15 q-1.15 0 -1.15 -1.15 q0 -1.15 1.15 -1.15Z M842 499.7 q1.3 0 1.3 1.3 q0 1.3 -1.3 1.3 q-1.3 0 -1.3 -1.3 q0 -1.3 1.3 -1.3Z M981 171.5 q1.5 0 1.5 1.5 q0 1.5 -1.5 1.5 q-1.5 0 -1.5 -1.5 q0 -1.5 1.5 -1.5Z M1094 477.75 q1.25 0 1.25 1.25 q0 1.25 -1.25 1.25 q-1.25 0 -1.25 -1.25 q0 -1.25 1.25 -1.25Z M1212 643.7 q1.3 0 1.3 1.3 q0 1.3 -1.3 1.3 q-1.3 0 -1.3 -1.3 q0 -1.3 1.3 -1.3Z M1377 607.5 q1.5 0 1.5 1.5 q0 1.5 -1.5 1.5 q-1.5 0 -1.5 -1.5 q0 -1.5 1.5 -1.5Z M1443 198.7 q1.3 0 1.3 1.3 q0 1.3 -1.3 1.3 q-1.3 0 -1.3 -1.3 q0 -1.3 1.3 -1.3Z M1633 464.28 q1.72 0 1.72 1.72 q0 1.72 -1.72 1.72 q-1.72 0 -1.72 -1.72 q0 -1.72 1.72 -1.72Z M1703 338.82 q1.18 0 1.18 1.18 q0 1.18 -1.18 1.18 q-1.18 0 -1.18 -1.18 q0 -1.18 1.18 -1.18Z M1754 224.7 q1.3 0 1.3 1.3 q0 1.3 -1.3 1.3 q-1.3 0 -1.3 -1.3 q0 -1.3 1.3 -1.3Z M558 629.9 q1.1 0 1.1 1.1 q0 1.1 -1.1 1.1 q-1.1 0 -1.1 -1.1 q0 -1.1 1.1 -1.1Z M959 373.9 q1.1 0 1.1 1.1 q0 1.1 -1.1 1.1 q-1.1 0 -1.1 -1.1 q0 -1.1 1.1 -1.1Z M623 412.5 q1.5 0 1.5 1.5 q0 1.5 -1.5 1.5 q-1.5 0 -1.5 -1.5 q0 -1.5 1.5 -1.5Z M524 529.65 q1.35 0 1.35 1.35 q0 1.35 -1.35 1.35 q-1.35 0 -1.35 -1.35 q0 -1.35 1.35 -1.35Z M1791 568.4 q1.6 0 1.6 1.6 q0 1.6 -1.6 1.6 q-1.6 0 -1.6 -1.6 q0 -1.6 1.6 -1.6Z M333 498.7 q1.3 0 1.3 1.3 q0 1.3 -1.3 1.3 q-1.3 0 -1.3 -1.3 q0 -1.3 1.3 -1.3Z M1024 594.95 q1.05 0 1.05 1.05 q0 1.05 -1.05 1.05 q-1.05 0 -1.05 -1.05 q0 -1.05 1.05 -1.05Z M587 578.7 q1.3 0 1.3 1.3 q0 1.3 -1.3 1.3 q-1.3 0 -1.3 -1.3 q0 -1.3 1.3 -1.3Z"/>
+      <fill><paint><solid color="#AECAF084"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M358 403.2 q1.8 0 1.8 1.8 q0 1.8 -1.8 1.8 q-1.8 0 -1.8 -1.8 q0 -1.8 1.8 -1.8Z M882 185.3 q1.7 0 1.7 1.7 q0 1.7 -1.7 1.7 q-1.7 0 -1.7 -1.7 q0 -1.7 1.7 -1.7Z M765 383.35 q1.65 0 1.65 1.65 q0 1.65 -1.65 1.65 q-1.65 0 -1.65 -1.65 q0 -1.65 1.65 -1.65Z M1603 286.2 q1.8 0 1.8 1.8 q0 1.8 -1.8 1.8 q-1.8 0 -1.8 -1.8 q0 -1.8 1.8 -1.8Z M1443 454.2 q1.8 0 1.8 1.8 q0 1.8 -1.8 1.8 q-1.8 0 -1.8 -1.8 q0 -1.8 1.8 -1.8Z M1090 551.6 q1.4 0 1.4 1.4 q0 1.4 -1.4 1.4 q-1.4 0 -1.4 -1.4 q0 -1.4 1.4 -1.4Z M1238 410.5 q1.5 0 1.5 1.5 q0 1.5 -1.5 1.5 q-1.5 0 -1.5 -1.5 q0 -1.5 1.5 -1.5Z M568 164.65 q1.35 0 1.35 1.35 q0 1.35 -1.35 1.35 q-1.35 0 -1.35 -1.35 q0 -1.35 1.35 -1.35Z M993 547.6 q1.4 0 1.4 1.4 q0 1.4 -1.4 1.4 q-1.4 0 -1.4 -1.4 q0 -1.4 1.4 -1.4Z"/>
+      <fill><paint><solid color="#FFF2CAA8"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M587 191.2 q1.8 0 1.8 1.8 q0 1.8 -1.8 1.8 q-1.8 0 -1.8 -1.8 q0 -1.8 1.8 -1.8Z M781 407.6 q1.4 0 1.4 1.4 q0 1.4 -1.4 1.4 q-1.4 0 -1.4 -1.4 q0 -1.4 1.4 -1.4Z M1053 377.4 q1.6 0 1.6 1.6 q0 1.6 -1.6 1.6 q-1.6 0 -1.6 -1.6 q0 -1.6 1.6 -1.6Z M1602 400.4 q1.6 0 1.6 1.6 q0 1.6 -1.6 1.6 q-1.6 0 -1.6 -1.6 q0 -1.6 1.6 -1.6Z M1194 548.6 q1.4 0 1.4 1.4 q0 1.4 -1.4 1.4 q-1.4 0 -1.4 -1.4 q0 -1.4 1.4 -1.4Z M1321 565.9 q1.1 0 1.1 1.1 q0 1.1 -1.1 1.1 q-1.1 0 -1.1 -1.1 q0 -1.1 1.1 -1.1Z M1390 219.6 q1.4 0 1.4 1.4 q0 1.4 -1.4 1.4 q-1.4 0 -1.4 -1.4 q0 -1.4 1.4 -1.4Z M1110 498.6 q1.4 0 1.4 1.4 q0 1.4 -1.4 1.4 q-1.4 0 -1.4 -1.4 q0 -1.4 1.4 -1.4Z M420 412.9 q1.1 0 1.1 1.1 q0 1.1 -1.1 1.1 q-1.1 0 -1.1 -1.1 q0 -1.1 1.1 -1.1Z M1502 562.9 q1.1 0 1.1 1.1 q0 1.1 -1.1 1.1 q-1.1 0 -1.1 -1.1 q0 -1.1 1.1 -1.1Z M616 580.9 q1.1 0 1.1 1.1 q0 1.1 -1.1 1.1 q-1.1 0 -1.1 -1.1 q0 -1.1 1.1 -1.1Z M295 549.7 q1.3 0 1.3 1.3 q0 1.3 -1.3 1.3 q-1.3 0 -1.3 -1.3 q0 -1.3 1.3 -1.3Z M1670 258.6 q1.4 0 1.4 1.4 q0 1.4 -1.4 1.4 q-1.4 0 -1.4 -1.4 q0 -1.4 1.4 -1.4Z M1729 236.8 q1.2 0 1.2 1.2 q0 1.2 -1.2 1.2 q-1.2 0 -1.2 -1.2 q0 -1.2 1.2 -1.2Z M1784 254.8 q1.2 0 1.2 1.2 q0 1.2 -1.2 1.2 q-1.2 0 -1.2 -1.2 q0 -1.2 1.2 -1.2Z M662 485.9 q1.1 0 1.1 1.1 q0 1.1 -1.1 1.1 q-1.1 0 -1.1 -1.1 q0 -1.1 1.1 -1.1Z M493 647.4 q1.6 0 1.6 1.6 q0 1.6 -1.6 1.6 q-1.6 0 -1.6 -1.6 q0 -1.6 1.6 -1.6Z M786 612.8 q1.2 0 1.2 1.2 q0 1.2 -1.2 1.2 q-1.2 0 -1.2 -1.2 q0 -1.2 1.2 -1.2Z M466 390.8 q1.2 0 1.2 1.2 q0 1.2 -1.2 1.2 q-1.2 0 -1.2 -1.2 q0 -1.2 1.2 -1.2Z M732 519.7 q1.3 0 1.3 1.3 q0 1.3 -1.3 1.3 q-1.3 0 -1.3 -1.3 q0 -1.3 1.3 -1.3Z M1538 204.75 q1.25 0 1.25 1.25 q0 1.25 -1.25 1.25 q-1.25 0 -1.25 -1.25 q0 -1.25 1.25 -1.25Z M1547 379.7 q1.3 0 1.3 1.3 q0 1.3 -1.3 1.3 q-1.3 0 -1.3 -1.3 q0 -1.3 1.3 -1.3Z M1485 259.8 q1.2 0 1.2 1.2 q0 1.2 -1.2 1.2 q-1.2 0 -1.2 -1.2 q0 -1.2 1.2 -1.2Z M1264 508.25 q1.75 0 1.75 1.75 q0 1.75 -1.75 1.75 q-1.75 0 -1.75 -1.75 q0 -1.75 1.75 -1.75Z M1155 400.9 q1.1 0 1.1 1.1 q0 1.1 -1.1 1.1 q-1.1 0 -1.1 -1.1 q0 -1.1 1.1 -1.1Z M1353 419.9 q1.1 0 1.1 1.1 q0 1.1 -1.1 1.1 q-1.1 0 -1.1 -1.1 q0 -1.1 1.1 -1.1Z M1582 550.6 q1.4 0 1.4 1.4 q0 1.4 -1.4 1.4 q-1.4 0 -1.4 -1.4 q0 -1.4 1.4 -1.4Z"/>
+      <fill><paint><solid color="#819FE76A"/></paint></fill>
+    </shape>
+  </group>
+</scene>

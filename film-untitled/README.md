@@ -9,7 +9,7 @@ homepage: null
 
 # Untitled
 
-This film is a placeholder. Its title and concept are open.
+An empty N4 film with one blank frame at 1920 × 1080.
 
 ## How to open or run
 

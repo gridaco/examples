@@ -1,8 +1,18 @@
 # Contributing
 
 1. Add one top-level folder per example. Use `fx-<name>/`, `film-<name>/`, or `canvas-<name>/` with a descriptive lowercase kebab-case name.
-2. Keep project files and assets inside that folder. Add a short `README.md` that explains what the example shows, how to open or run it, and any required tools or versions.
-3. Open or run the example using those instructions before submitting it.
+2. Keep project files, assets, credits, and licenses together in that folder. Write a `README.md` that explains how to run the project, why you made key choices, and what readers can try changing.
+3. Test the folder on its own with the latest public release of the tools it needs. Record the versions you tested in the README.
+
+## Working with upstream projects
+
+You can develop a sample alongside a local engine checkout. Select the local build explicitly and keep machine-specific paths and dependency overrides out of the project.
+
+To check a film with a locally built [N4 CLI](https://github.com/gridaco/nothing/tree/main/n4), set `N4_BIN` to the executable's absolute path and run `"$N4_BIN" check .` from the film folder.
+
+If the sample needs an unreleased feature, keep it on a branch or in a draft pull request. Before merging, run the documented steps with the published release and no local overrides.
+
+If a sample exposes an engine bug, reduce it to a small case in the upstream project. If an upstream demonstration grows into a complete sample, develop it here and link back to the original.
 
 ## Example ownership
 

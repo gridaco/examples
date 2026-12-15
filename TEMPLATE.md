@@ -13,4 +13,8 @@ Describe what the example demonstrates.
 
 ## How to open or run
 
-List any required tools or versions and give the steps to open or run the project.
+List the tools and versions you tested, then give the steps to open or run the project.
+
+## How it works
+
+Explain the key design choices. Point to one thing readers can change and describe the result they should see.

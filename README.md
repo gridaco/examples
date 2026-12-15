@@ -1,6 +1,8 @@
 # Grida Examples
 
-Example projects for Grida FX, Film, and Canvas.
+Standalone projects you can open, study, and adapt with Grida FX, Film, and Canvas. Our goal is to pair each finished project with a walkthrough of the techniques and design choices behind it.
+
+To explore one technique at a time, see the [N4 films](https://github.com/gridaco/nothing/tree/main/n4/examples) and [NCF scenes](https://github.com/gridaco/nothing/tree/main/ncf/examples) in [Nothing](https://github.com/gridaco/nothing).
 
 Each top-level directory is one example, except for repository infrastructure such as `.github/`. Example folders use `<type>-<name>/`, where the name is lowercase kebab-case.
 

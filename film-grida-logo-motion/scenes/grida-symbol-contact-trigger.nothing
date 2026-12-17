@@ -1,0 +1,18 @@
+<scene width="1920" height="1080" frame-rate="24">
+  <group translate-x="0">
+    <animate attributeName="translate-x" fill="freeze">
+      <key frame="0" value="0" ease="linear"/>
+      <key frame="48" value="0.00000000" ease="spline" keySplines="0.3333333333 -0.000000000 0.6666666667 0.450980392"/>
+      <key frame="50" value="-20.18823529" ease="spline" keySplines="0.3333333333 0.117647059 0.6666666667 0.666666667"/>
+      <key frame="52" value="-114.40000000" ease="spline" keySplines="0.3333333333 0.333333333 0.6666666667 0.722222222"/>
+      <key frame="53" value="-161.50588235" ease="spline" keySplines="0.3333333333 0.388888889 0.6666666667 0.623188406"/>
+      <key frame="54" value="-195.15294118" ease="spline" keySplines="0.3333333333 0.289855072 0.6666666667 0.903225806"/>
+      <key frame="55" value="-238.89411765" ease="spline" keySplines="0.3333333333 0.629032258 0.6666666667 0.575757576"/>
+      <key frame="57" value="-252.35294118" ease="spline" keySplines="0.3333333333 0.242424242 0.6666666667 0.916666667"/>
+      <key frame="59" value="-275.90588235" ease="spline" keySplines="0.3333333333 0.583333333 0.6666666667 0.622641509"/>
+      <key frame="61" value="-279.27058824" ease="spline" keySplines="0.3333333333 0.283018868 0.6666666667 1.000000000"/>
+      <key frame="64" value="-286.00000000"/>
+    </animate>
+    <sequence href="grida-instrument-contact-trigger.nothing" begin="0f" dur="95f" source-start="0s"/>
+  </group>
+</scene>

@@ -1,0 +1,51 @@
+<scene width="1920" height="1080" frame-rate="24">
+  <!-- Carry the clipping edge in sync with the separate symbol track. -->
+  <group translate-x="0">
+    <animate attributeName="translate-x" fill="freeze">
+      <key frame="0" value="0.00000000" ease="spline" keySplines="0.3333333333 -0.000000000 0.6666666667 0.450980392"/>
+      <key frame="2" value="-20.18823529" ease="spline" keySplines="0.3333333333 0.117647059 0.6666666667 0.666666667"/>
+      <key frame="4" value="-114.40000000" ease="spline" keySplines="0.3333333333 0.333333333 0.6666666667 0.722222222"/>
+      <key frame="5" value="-161.50588235" ease="spline" keySplines="0.3333333333 0.388888889 0.6666666667 0.623188406"/>
+      <key frame="6" value="-195.15294118" ease="spline" keySplines="0.3333333333 0.289855072 0.6666666667 0.903225806"/>
+      <key frame="7" value="-238.89411765" ease="spline" keySplines="0.3333333333 0.629032258 0.6666666667 0.575757576"/>
+      <key frame="9" value="-252.35294118" ease="spline" keySplines="0.3333333333 0.242424242 0.6666666667 0.916666667"/>
+      <key frame="11" value="-275.90588235" ease="spline" keySplines="0.3333333333 0.583333333 0.6666666667 0.622641509"/>
+      <key frame="13" value="-279.27058824" ease="spline" keySplines="0.3333333333 0.283018868 0.6666666667 1.000000000"/>
+      <key frame="16" value="-286.00000000"/>
+    </animate>
+    <!-- Reveal at the settled text inset: x=854 in the final lockup, 57 px beyond the mark. -->
+    <group>
+      <mask type="geometry">
+        <shape><path d="M1140 0H2100V1080H1140Z"/></shape>
+      </mask>
+      <group translate-x="-572">
+        <animate attributeName="translate-x" fill="freeze">
+      <key frame="0" value="-572.00000000" ease="spline" keySplines="0.3333333333 0.000000000 0.6666666667 0.454545455"/>
+      <key frame="2" value="-531.62352941" ease="spline" keySplines="0.3333333333 0.121212121 0.6666666667 0.673640167"/>
+      <key frame="4" value="-349.92941176" ease="spline" keySplines="0.3333333333 0.338912134 0.6666666667 0.694444444"/>
+      <key frame="5" value="-262.44705882" ease="spline" keySplines="0.3333333333 0.361111111 0.6666666667 0.632653061"/>
+      <key frame="6" value="-188.42352941" ease="spline" keySplines="0.3333333333 0.299319728 0.6666666667 0.896551724"/>
+      <key frame="7" value="-97.57647059" ease="spline" keySplines="0.3333333333 0.620689655 0.6666666667 0.583333333"/>
+      <key frame="9" value="-67.29411765" ease="spline" keySplines="0.3333333333 0.250000000 0.6666666667 0.921568627"/>
+      <key frame="11" value="-16.82352941" ease="spline" keySplines="0.3333333333 0.588235294 0.6666666667 0.666666667"/>
+      <key frame="13" value="-10.09411765" ease="spline" keySplines="0.3333333333 0.333333333 0.6666666667 1.000000000"/>
+      <key frame="16" value="0.00000000"/>
+    </animate>
+        <shape opacity="0">
+          <animate attributeName="opacity" fill="freeze">
+      <key frame="0" value="0.00000000" ease="linear"/>
+      <key frame="4" value="0.00000000" ease="spline" keySplines="0.3333333333 0.000000000 0.6666666667 0.566666667"/>
+      <key frame="5" value="0.07000000" ease="spline" keySplines="0.3333333333 0.233333333 0.6666666667 0.539682540"/>
+      <key frame="6" value="0.20000000" ease="spline" keySplines="0.3333333333 0.206349206 0.6666666667 0.784530387"/>
+      <key frame="7" value="0.49000000" ease="spline" keySplines="0.3333333333 0.480662983 0.6666666667 0.640000000"/>
+      <key frame="9" value="0.75000000" ease="spline" keySplines="0.3333333333 0.312000000 0.6666666667 0.733333333"/>
+      <key frame="10" value="0.90000000" ease="spline" keySplines="0.3333333333 0.400000000 0.6666666667 1.000000000"/>
+      <key frame="11" value="1.00000000"/>
+    </animate>
+          <text x="1133" y="613" font-family="Helvetica Neue" font-weight="700" font-size="204.4">Grida</text>
+          <fill><paint><solid color="#FFFFFFFF"/></paint></fill>
+        </shape>
+      </group>
+    </group>
+  </group>
+</scene>

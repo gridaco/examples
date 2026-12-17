@@ -1,0 +1,3 @@
+<scene width="1920" height="1080" frame-rate="24">
+  <sequence href="scenes/grida-instrument-drawing.nothing" begin="0f" dur="1f" source-start="73/24s"/>
+</scene>

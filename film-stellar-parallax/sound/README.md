@@ -54,7 +54,9 @@ The 48 kHz wheels and music on A1 measure −28.2 LUFS integrated with a true pe
 
 The [narrator’s copy](../narrator.md) has just the spoken lines. The [production script](../narration.md) pairs them with the picture. Give the train the first ten seconds. Try to land “thumb” on frame 3684, when the hand covers Vega.
 
-For a single take, save 160 seconds of audio as `sound/voice.m4a`, including the opening silence. Add this row below the A1 clip in [the film](../composition.timeline).
+For a single take, save 160 seconds of audio as `sound/voice.m4a`, including the opening silence. With the [SDK workflow](../README.md#direct-a-take-with-the-sdk), set `VOICE = "sound/voice.m4a"` in [cut.py](../studio/cut.py) and run `python3 -m studio --write`. This times the same reading in both versions.
+
+For a direct edit in the player, add this row below the A1 clip in [the film](../composition.timeline).
 
 ```text
 [0,3840) A2 sound/voice.m4a

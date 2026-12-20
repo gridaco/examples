@@ -1,7 +1,7 @@
 #timeline 0.9
 composition fps 24/1 size 1920x1080
 marker three-stops at 0f "One row back"
-marker bend at 32f "Over the right elbow"
+marker bend at 32f "The weight of the elbow"
 marker aim range [48f,84f) "Past her shoulder"
 marker sleeve at 56f "The fold inside the elbow"
 marker forward at 66f "Past her ear"
@@ -21,6 +21,7 @@ marker squeeze range [394f,406f) "Both eyes nearly close"
 marker pause at 420f "One eye stays on Vega"
 marker unguarded at 439f "She catches herself"
 marker second-reach at 516f "The sleeve unfolds"
+marker unfold at 528f "Shoulder leads, elbow follows"
 marker move-in range [535f,576f) "Into the window"
 marker your-turn at 576f "Your turn"
 marker wink at 632f "Close one eye"

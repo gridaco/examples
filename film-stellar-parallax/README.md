@@ -19,27 +19,71 @@ The narrator’s copy contains just the words to say. The production script pair
 
 ## How to open or run
 
-Open this folder in the [N4 native player](https://github.com/gridaco/nothing/tree/main/n4) with `n4-player .`. Press play or drag the ruler to a frame below. The arrow keys step through the drawing. Saved edits reload at the current frame.
+Open this folder in the [native player](https://github.com/gridaco/nothing/tree/main/runtime) with `nothing-player .` or `n4-player .` on N4. Press play or drag the ruler to a frame below. The arrow keys step through the drawing. Saved edits reload at the current frame.
 
 The film plays with music, train sounds and English captions. There’s no recorded voice. [Read along](narrator.md) or [add your own recording](sound/README.md#record-your-own-reading) on **A2**. To hide the [captions](captions.nothing), add `track V5 off` immediately after the composition line in [composition.timeline](composition.timeline).
+
+To keep that choice across rebuilds, change `CAPTIONS` in [the SDK edit](studio/cut.py).
 
 The [wheels and score](sound/README.md) play on **A1**. Joseph Sardin’s [locomotive recording](sound/README.md#the-locomotive) plays on **A3**. The [sound across the lake](sound/README.md#across-the-lake) comes in on **A4** one second before the cut outside.
 
 ### Check the film
 
-Tested with the [published N4 0.9.8 runtime](https://www.npmjs.com/package/@nothing-sdk/n4/v/0.9.8) and a local release build of N4 on Apple silicon with Metal. Both produced identical PNGs at the review frames below. The captions and closing credit use Avenir Next on macOS. The diagram lettering is drawn by hand.
+Tested with the [published N4 0.9.9 runtime](https://www.npmjs.com/package/@nothing-sdk/n4/v/0.9.9) and the local Nothing build below on Apple silicon with Metal. The review covers 55 film frames, four excerpt frames and two cover frames. At 2505 the two builds differed in 72 pixels by at most two levels per colour channel. The other 60 pairs matched exactly. The captions and closing credit use Avenir Next on macOS. The diagram lettering is drawn by hand.
 
-With the runtime’s `n4` executable on your `PATH`, run these commands from the film folder. Each render writes to a new directory.
+With the runtime’s `n4` executable on your `PATH`, run these commands from the film folder. Each render writes to a new directory. With the local build, replace `n4` with `"$NOTHING_BIN"`.
 
 ```sh
 n4 check .
 n4 inspect .
 mkdir -p renders
-n4 render . --strict --frames 0,32,55,56,57,60,66,84,116,132,150,199,232,234,241,265,355,420,516,530,535,544,548,576,779,979,993,1056,1065,1066,1068,1078,1112,1512,1824,2505,2947,3288,3360,3684,3728,3768,3888,3996 --out renders/film
+n4 render . --strict --frames 0,32,55,56,57,60,66,84,116,132,150,199,232,234,241,265,355,420,516,528,530,535,544,548,576,779,979,993,1056,1065,1066,1068,1078,1112,1512,1824,2256,2348,2505,2564,2614,2698,2748,2916,2947,3010,3037,3288,3360,3684,3728,3768,3782,3888,3996 --out renders/film
 n4 check across-the-lake
 n4 render across-the-lake --strict --frames 0,324,528,636 --out renders/lake
 n4 check thumbnail.nothing
 n4 render thumbnail.nothing --strict --frames 0,32 --out renders/cover
+```
+
+### Direct a take with the SDK
+
+The player opens the saved scenes directly. Python is for directing a new take. For example, keep the hand on its original path while changing how much weight hangs from the elbow. Preview frames 32, 56 and 535 before saving.
+
+The authoring setup uses Python 3.13.2, the [libnothing Python authoring preview](https://github.com/gridaco/nothing/tree/e1974e376e019d066ee4bc989f7b1141d4573ae2/sdk/python) `0.9.10.dev35` and the [native CLI](https://github.com/gridaco/nothing/tree/e1974e376e019d066ee4bc989f7b1141d4573ae2/runtime) from the same Nothing checkout. The SDK requires Python 3.11 or newer. Set `NOTHING_ROOT` to that checkout and select the matching executable. Run these commands from this film folder.
+
+```sh
+export PYTHONPATH="$NOTHING_ROOT/sdk/python/src"
+export NOTHING_BIN="$NOTHING_ROOT/runtime/target/release/nothing"
+python3 -m studio --check
+python3 -m unittest studio.test_film
+mkdir -p renders
+python3 -m studio --preview renders/joints --frames 32,56,535 --guides --clean
+python3 -m studio --preview renders/reach --frames 32,56,535 --tuck .45 --drop .55 --roll-forward .68
+```
+
+Use `--guides` to see the centre of the shoulder, the bend of the elbow and the wrist while the camera approaches. These are artists’ landmarks on the three sleeve drawings. They follow the wool and appear only in previews. Compare the two lengths on screen, then check the silhouette with the guides off.
+
+The pose controls run from zero to one. Try more `--tuck` to bring the elbow towards her ribs, more `--drop` to lower it or more `--roll-forward` to turn the shoulder into the reach. Omit `--frames` to follow both attempts and the pullback. Previews leave the open film alone.
+
+Keep a take by setting the defaults on [Pose](studio/passenger.py), then running `python3 -m studio --write`. This validates the proposed film, excerpt and cover before replacing changed files. Keep the player on the frame you’re adjusting. Use `--check` to find edits that differ from the SDK before rebuilding. A rebuild replaces direct edits to the outputs in the table.
+
+| To direct | Edit | Saved outputs |
+| --- | --- | --- |
+| Timing, reach and cuffs | [Beats](studio/beats.py), [passenger](studio/passenger.py), [wool](studio/knit.py) and [projection](studio/camera.py) | `one-row-back`, `art/inside-hand`, `art/shoulder` |
+| Seat, glass and reflected gaze | [Reflection](studio/reflection.py) | `seat-back`, `glass`, `in-the-glass` |
+| Brush pressure and light holds | [Painted light](studio/light.py) | `art/vega`, `art/ice`, `art/gold`, `art/amber`, `art/sun`, `art/airglow`, `art/lamplight` |
+| Winks, thumbnail landing and five spans | [Ruler](studio/ruler.py) | `switch-eyes`, `lift`, `the-ruler` |
+| Annual motion and the half-angle | [Telescope](studio/telescope.py) and [angle](studio/angle.py) | `telescope`, `parallax` |
+| The last catch, shoulder settling and tea steam | [Return](studio/return_home.py) | `art/window-passenger`, `this-window`, `over-the-lake`, `one-last-time` |
+| Timing, music, reading and English captions | [Cut](studio/cut.py), [narrator’s copy](narrator.md) and [caption breaks](studio/subtitles.py) | Both `composition.timeline` files and `captions` |
+
+All other drawings are direct inputs. Paint the face in [lean.nothing](art/lean.nothing), pose the fingers in [right-hand.nothing](art/right-hand.nothing), and move the perspective cameras in [reach.nothing](art/reach.nothing) or [through-my-eyes.nothing](through-my-eyes.nothing). Rebuild after changing the camera or head keys so the cuff and collar follow. The [cover](thumbnail.nothing) uses the same passenger.
+
+For a version with switchable captions, export the picture with V5 hidden and make a timed text file from the same lines. In a player that loads sidecar subtitles, open the MP4 with the SRT beside it. The commands below leave the player's captions on. Use a fresh output name for each take.
+
+```sh
+mkdir -p exports
+python3 -m studio --export exports/vega.mp4 --clean
+python3 -m studio.subtitles > exports/vega.srt
 ```
 
 ### Follow the film
@@ -47,7 +91,7 @@ n4 render thumbnail.nothing --strict --frames 0,32 --out renders/cover
 | Frame | Time | Picture |
 | ---: | :--- | :--- |
 | 0 | 00:00 | [One row back](one-row-back.nothing) · We look over the passenger’s shoulder. The [cover](thumbnail.nothing) starts here. |
-| 32 | 00:01.33 | Her elbow lifts clear of the sill as she steadies her [right hand](art/right-hand.nothing). |
+| 32 | 00:01.33 | The elbow clears the sill as she steadies her [right hand](art/right-hand.nothing). |
 | 48 → 84 | 00:02 → 00:03.50 | At 56 the upper sleeve overlaps the forearm. Follow the thumbnail past her ear at 66. By 84 we see [through her eyes](through-my-eyes.nothing). |
 | 120 → 132 | 00:05 → 00:05.50 | Move from the left eye to the right. Vega peeks out on the right. |
 | 145 → 176 | 00:06.04 → 00:07.33 | The wrist dips. At 150 a wedge of sky opens between the fingers. |
@@ -57,7 +101,7 @@ n4 render thumbnail.nothing --strict --frames 0,32 --out renders/cover
 | 276 | 00:11.50 | The head turns back to the window as the right shoulder settles. |
 | 286 → 355 | 00:11.92 → 00:14.79 | The seat slips away. Find her [reflection in the pane](in-the-glass.nothing) beside Vega. |
 | 420 → 439 | 00:17.50 → 00:18.29 | One eye stays on Vega. Watch the [other eyebrow](art/reflected-passenger.nothing) and the corner of her mouth. |
-| 516 → 576 | 00:21.50 → 00:24 | Her hand comes up again. At 535 we move in for a second look. |
+| 516 → 576 | 00:21.50 → 00:24 | Her shoulder rolls forward. At 528 the elbow follows. At 535 we move in for a second look. |
 | 763 → 779 | 00:31.79 → 00:32.46 | Watch the two eyes trade a wink. The hand is 30 cm away. Move back at 835–851. |
 | 979 → 993 | 00:40.79 → 00:41.38 | Same trip, bigger shift. The hand is 20 cm away. Move back at 1034–1050. |
 | 1056 → 1172 | 00:44 → 00:48.83 | [Follow the nail](lift.nothing) as the [eyes](switch-eyes.nothing) turn overhead. At 1066 the hand passes into the diagram. |
@@ -72,7 +116,7 @@ n4 render thumbnail.nothing --strict --frames 0,32 --out renders/cover
 | 3360 | 02:20 | [This window](this-window.nothing) · Find the passenger and Vega again. |
 | 3461 | 02:24.21 | [25 light-years](light-years.nothing) · The drawing gives the distance. The captions tell us when the light left Vega. |
 | 3600 → 3768 | 02:30 → 02:37 | [One last time](one-last-time.nothing) · Pause at 3670. The thumb crosses the centre of Vega at 3684 and releases it at 3728. |
-| 3768 → 3801 | 02:37 → 02:38.38 | [The passenger](art/window-passenger.nothing) settles back. Watch her shoulder drop behind the seat. |
+| 3768 → 3801 | 02:37 → 02:38.38 | [The passenger](art/window-passenger.nothing) settles back. Watch her shoulder drop behind the seat and the steam lift off the cup. |
 | 3840 → 3888 | 02:40 → 02:42 | [One lit window](one-window.nothing) · Cut outside. Her window crosses the bridge while Vega stays in place. |
 | 3960 → 4023 | 02:45 → 02:47.63 | [Made with Grida](made-with-grida.nothing) · The credit fades in on the right hillside as the last carriage slips out of view. It fades out with Vega, leaving eight frames of black. |
 
@@ -97,6 +141,8 @@ The `aisle` and `right-view` controls change how much of the fingers we see as w
 Compare frames 32, 232 and 535. One outline runs from her back over the [shoulder and elbow](art/shoulder.nothing) to the cuff. `reach` folds her arm in as the hand drops. The `wrist-line` keys follow the projected position of the [hand](art/reach.nothing). With `at-the-cuff` set to 1, just the last fold of fabric overlaps the join.
 
 Step from 52 to 62, then from 535 to 550. The shoulder is closer to us than the wrist. As the camera advances, it fills more of the picture. In the sweater drawing, `past-the-elbow` carries the elbow across the frame. `over-the-shoulder` lifts the bend and brings the shoulder towards the collar. The warm edge of the upper sleeve sweeps in front of the shadow on the forearm. Both controls stay at zero in the [wide view](art/window-passenger.nothing).
+
+The [projection](studio/camera.py) samples the wrist through the perspective lens, transforms the result into the sweater drawing and keeps the keys needed for a subpixel join. The [registration tests](studio/test_film.py) check the frames between keys and the thumbnail at the three changes of view.
 
 In [the head drawing](art/lean.nothing), the top of the neck follows the skull and the base stays tucked into the sweater. Skin weights share the motion between those two points. The collar turns while her back rests against the seat.
 
@@ -142,6 +188,8 @@ In [the valley](art/viaduct-valley.nothing), the high pass drifts 94 pixels left
 ### From a moving star to a measurement
 
 Look at the trail in [the telescope](telescope.nothing). Three years pass in a few seconds. The trail combines a steady drift with an annual ellipse. The bracket picks out a year. As the drift comes out, the loops lie on top of each other. The marks illustrate the method. The path and background stars are schematic, and the apparent motion is magnified.
+
+Try setting `SUBTRACT` to `0.75` in [the telescope](studio/telescope.py) and previewing 2564, 2614 and 2698. The three loops still miss one another. Set it back to `1.0` to remove the steady drift completely.
 
 At frame 2712, [the measurement](parallax.nothing) takes over the gold radius. The star and the centre of the oval have the same positions in both scenes. The drawing opens out into a triangle. The angle is exaggerated so you can see the gold half next to the centre line. A 6 cm orbit then stays in view across the cut to the station. The writing on the sky gives the distance on that scale.
 

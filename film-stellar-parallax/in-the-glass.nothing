@@ -1,190 +1,226 @@
 <scene width="1920" height="1080" frame-rate="24">
-  <!-- Vega is still on the far side of the glass. The near rim, painted reflection and outside world travel at different speeds. -->
-  <group id="past-the-bevel" pivot-x="929" pivot-y="426">
+  <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="past-the-bevel" pivot-x="929" pivot-y="426">
     <animate attributeName="scale-x" fill="freeze">
-      <key frame="0" value="1" ease="hold"/>
-      <key frame="6" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
-      <key frame="64" value="1.49" ease="spline" keySplines="0.43 0 0.52 1"/>
-      <key frame="140" value="1.52" ease="spline" keySplines="0.43 0 0.52 1"/>
-      <key frame="202" value="1"/>
+      <key frame="0" value="1" ease="hold" />
+      <key frame="6" value="1" ease="spline" keySplines="0.43 0 0.52 1" />
+      <key frame="64" value="1.49" ease="spline" keySplines="0.43 0 0.52 1" />
+      <key frame="140" value="1.52" ease="spline" keySplines="0.43 0 0.52 1" />
+      <key frame="202" value="1" />
     </animate>
     <animate attributeName="scale-y" fill="freeze">
-      <key frame="0" value="1" ease="hold"/>
-      <key frame="6" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
-      <key frame="64" value="1.49" ease="spline" keySplines="0.43 0 0.52 1"/>
-      <key frame="140" value="1.52" ease="spline" keySplines="0.43 0 0.52 1"/>
-      <key frame="202" value="1"/>
+      <key frame="0" value="1" ease="hold" />
+      <key frame="6" value="1" ease="spline" keySplines="0.43 0 0.52 1" />
+      <key frame="64" value="1.49" ease="spline" keySplines="0.43 0 0.52 1" />
+      <key frame="140" value="1.52" ease="spline" keySplines="0.43 0 0.52 1" />
+      <key frame="202" value="1" />
     </animate>
-    <sequence href="glass.nothing" begin="0s" dur="208f" source-start="35/3s" translate-x="0" translate-y="0"/>
+    <sequence begin="0f" dur="208f" source-start="35/3s" href="glass.nothing" />
   </group>
-  <group id="dusk" opacity="0">
+  <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="0" id="dusk">
     <animate attributeName="opacity" fill="freeze">
-      <key frame="0" value="0" ease="hold"/>
-      <key frame="16" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
-      <key frame="63" value="1" ease="spline" keySplines="0.37 0 0.47 1"/>
-      <key frame="141" value="0.91" ease="spline" keySplines="0.37 0 0.47 1"/>
-      <key frame="190" value="0"/>
+      <key frame="0" value="0" ease="hold" />
+      <key frame="16" value="0" ease="spline" keySplines="0.37 0 0.47 1" />
+      <key frame="63" value="1" ease="spline" keySplines="0.37 0 0.47 1" />
+      <key frame="141" value="0.91" ease="spline" keySplines="0.37 0 0.47 1" />
+      <key frame="190" value="0" />
     </animate>
     <shape>
-      <path d="M-84 -34 L2014 -44 L2012 1176 L-74 1169Z"/>
-      <fill><paint><gradient type="linear" x1="864" y1="235" x2="1668" y2="910" gradientUnits="userSpaceOnUse">
-        <stop offset="0" stop-color="#14143915"/>
-        <stop offset="0.6" stop-color="#21164360"/>
-        <stop offset="1" stop-color="#0C0F2E66"/>
-      </gradient></paint></fill>
+      <path d="M-84 -34 L2014 -44 L2012 1176 L-74 1169Z" />
+      <fill>
+        <paint>
+          <gradient gradientUnits="userSpaceOnUse" x1="864" y1="235" x2="1668" y2="910" type="linear">
+            <stop offset="0" stop-color="#14143915" />
+            <stop offset="0.6" stop-color="#21164360" />
+            <stop offset="1" stop-color="#0C0F2E66" />
+          </gradient>
+        </paint>
+      </fill>
     </shape>
   </group>
-  <group id="by-the-ledge">
+  <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="by-the-ledge">
     <animate attributeName="translate-y" fill="freeze">
-      <key frame="0" value="0" ease="hold"/>
-      <key frame="12" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
-      <key frame="36" value="-63" ease="spline" keySplines="0.37 0 0.47 1"/>
-      <key frame="66" value="0" ease="hold"/>
-      <key frame="141" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
-      <key frame="169" value="-73" ease="spline" keySplines="0.37 0 0.47 1"/>
-      <key frame="199" value="0"/>
+      <key frame="0" value="0" ease="hold" />
+      <key frame="12" value="0" ease="spline" keySplines="0.37 0 0.47 1" />
+      <key frame="36" value="-63" ease="spline" keySplines="0.37 0 0.47 1" />
+      <key frame="66" value="0" ease="hold" />
+      <key frame="141" value="0" ease="spline" keySplines="0.37 0 0.47 1" />
+      <key frame="169" value="-73" ease="spline" keySplines="0.37 0 0.47 1" />
+      <key frame="199" value="0" />
     </animate>
-    <group id="reflected-portrait" translate-x="447" translate-y="198" scale-x="0.52" scale-y="0.52" opacity="0">
-      <animate attributeName="opacity" fill="freeze">
-        <key frame="0" value="0" ease="hold"/>
-        <key frame="15" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
-        <key frame="32" value="0.21" ease="spline" keySplines="0.37 0 0.47 1"/>
-        <key frame="59" value="0.64" ease="spline" keySplines="0.37 0 0.47 1"/>
-        <key frame="78" value="0.73" ease="spline" keySplines="0.37 0 0.47 1"/>
-        <key frame="99" value="0.69" ease="spline" keySplines="0.37 0 0.47 1"/>
-        <key frame="113" value="0.79" ease="spline" keySplines="0.37 0 0.47 1"/>
-        <key frame="136" value="0.73" ease="spline" keySplines="0.37 0 0.47 1"/>
-        <key frame="155" value="0.67" ease="spline" keySplines="0.37 0 0.47 1"/>
-        <key frame="177" value="0.27" ease="spline" keySplines="0.37 0 0.47 1"/>
-        <key frame="190" value="0" ease="hold"/>
-        <key frame="207" value="0"/>
-      </animate>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="0" id="reflected-portrait">
       <animate attributeName="translate-x" fill="freeze">
-        <key frame="0" value="447" ease="hold"/>
-        <key frame="6" value="447" ease="spline" keySplines="0.43 0 0.52 1"/>
-        <key frame="64" value="1039" ease="spline" keySplines="0.43 0 0.52 1"/>
-        <key frame="140" value="1058" ease="spline" keySplines="0.43 0 0.52 1"/>
-        <key frame="202" value="447"/>
+        <key frame="0" value="447" ease="hold" />
+        <key frame="6" value="447" ease="spline" keySplines="0.43 0 0.52 1" />
+        <key frame="64" value="1039" ease="spline" keySplines="0.43 0 0.52 1" />
+        <key frame="140" value="1058" ease="spline" keySplines="0.43 0 0.52 1" />
+        <key frame="202" value="447" />
       </animate>
       <animate attributeName="translate-y" fill="freeze">
-        <key frame="0" value="198" ease="hold"/>
-        <key frame="6" value="198" ease="spline" keySplines="0.43 0 0.52 1"/>
-        <key frame="64" value="54" ease="spline" keySplines="0.43 0 0.52 1"/>
-        <key frame="140" value="51" ease="spline" keySplines="0.43 0 0.52 1"/>
-        <key frame="202" value="198"/>
+        <key frame="0" value="198" ease="hold" />
+        <key frame="6" value="198" ease="spline" keySplines="0.43 0 0.52 1" />
+        <key frame="64" value="54" ease="spline" keySplines="0.43 0 0.52 1" />
+        <key frame="140" value="51" ease="spline" keySplines="0.43 0 0.52 1" />
+        <key frame="202" value="198" />
       </animate>
       <animate attributeName="scale-x" fill="freeze">
-        <key frame="0" value="0.52" ease="hold"/>
-        <key frame="6" value="0.52" ease="spline" keySplines="0.43 0 0.52 1"/>
-        <key frame="64" value="0.883" ease="spline" keySplines="0.43 0 0.52 1"/>
-        <key frame="140" value="0.897" ease="spline" keySplines="0.43 0 0.52 1"/>
-        <key frame="202" value="0.52"/>
+        <key frame="0" value="0.52" ease="hold" />
+        <key frame="6" value="0.52" ease="spline" keySplines="0.43 0 0.52 1" />
+        <key frame="64" value="0.883" ease="spline" keySplines="0.43 0 0.52 1" />
+        <key frame="140" value="0.897" ease="spline" keySplines="0.43 0 0.52 1" />
+        <key frame="202" value="0.52" />
       </animate>
       <animate attributeName="scale-y" fill="freeze">
-        <key frame="0" value="0.52" ease="hold"/>
-        <key frame="6" value="0.52" ease="spline" keySplines="0.43 0 0.52 1"/>
-        <key frame="64" value="0.883" ease="spline" keySplines="0.43 0 0.52 1"/>
-        <key frame="140" value="0.897" ease="spline" keySplines="0.43 0 0.52 1"/>
-        <key frame="202" value="0.52"/>
+        <key frame="0" value="0.52" ease="hold" />
+        <key frame="6" value="0.52" ease="spline" keySplines="0.43 0 0.52 1" />
+        <key frame="64" value="0.883" ease="spline" keySplines="0.43 0 0.52 1" />
+        <key frame="140" value="0.897" ease="spline" keySplines="0.43 0 0.52 1" />
+        <key frame="202" value="0.52" />
       </animate>
-      <group id="in-the-pane">
+      <animate attributeName="opacity" fill="freeze">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="15" value="0" ease="spline" keySplines="0.37 0 0.47 1" />
+        <key frame="32" value="0.21" ease="spline" keySplines="0.37 0 0.47 1" />
+        <key frame="59" value="0.64" ease="spline" keySplines="0.37 0 0.47 1" />
+        <key frame="78" value="0.73" ease="spline" keySplines="0.37 0 0.47 1" />
+        <key frame="99" value="0.69" ease="spline" keySplines="0.37 0 0.47 1" />
+        <key frame="113" value="0.79" ease="spline" keySplines="0.37 0 0.47 1" />
+        <key frame="136" value="0.73" ease="spline" keySplines="0.37 0 0.47 1" />
+        <key frame="155" value="0.67" ease="spline" keySplines="0.37 0 0.47 1" />
+        <key frame="177" value="0.27" ease="spline" keySplines="0.37 0 0.47 1" />
+        <key frame="190" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="in-the-pane">
         <mask type="alpha">
           <shape>
-            <path d="M-156 -145 L1475 -138 L1474 1512 L-198 1512Z"/>
-            <fill><paint><gradient type="linear" x1="309" y1="295" x2="617" y2="1196" gradientUnits="userSpaceOnUse">
-              <stop offset="0" stop-color="#FFFFFFE8"/>
-              <stop offset="0.27" stop-color="#FFFFFFFA"/>
-              <stop offset="0.52" stop-color="#FFFFFFA8"/>
-              <stop offset="0.86" stop-color="#FFFFFF3D"/>
-              <stop offset="0.956" stop-color="#FFFFFF0B"/>
-              <stop offset="1" stop-color="#FFFFFF00"/>
-            </gradient></paint></fill>
+            <path d="M-156 -145 L1475 -138 L1474 1512 L-198 1512Z" />
+            <fill>
+              <paint>
+                <gradient gradientUnits="userSpaceOnUse" x1="309" y1="295" x2="617" y2="1196" type="linear">
+                  <stop offset="0" stop-color="#FFFFFFE8" />
+                  <stop offset="0.27" stop-color="#FFFFFFFA" />
+                  <stop offset="0.52" stop-color="#FFFFFFA8" />
+                  <stop offset="0.86" stop-color="#FFFFFF3D" />
+                  <stop offset="0.956" stop-color="#FFFFFF0B" />
+                  <stop offset="1" stop-color="#FFFFFF00" />
+                </gradient>
+              </paint>
+            </fill>
           </shape>
         </mask>
-        <sequence href="art/reflected-passenger.nothing" begin="0s" dur="208f" source-start="0s" translate-x="0" translate-y="-96"/>
-        <group id="two-panes">
-          <!-- A faint second edge to the reflection, strongest close to the lamp. -->
+        <sequence begin="0f" dur="208f" source-start="0s" href="art/reflected-passenger.nothing" translate-x="0" translate-y="-96" />
+        <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="two-panes">
           <shape>
-            <path d="M386 191 Q511 27 781 68"/>
-            <stroke stroke-width="76" stroke-profile-widths="0.19 0.95 1 0.43">
-              <brush type="stretch" href="art/brushes/drag.png"/>
-              <paint><solid color="#DE8E7880"/></paint>
+            <path d="M386 191 Q511 27 781 68" />
+            <stroke stroke-width="76" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.19 0.95 1 0.43">
+              <trim start="0" end="1" />
+              <paint>
+                <solid color="#DE8E7880" />
+              </paint>
+              <brush href="art/brushes/drag.png" type="stretch" />
             </stroke>
           </shape>
           <shape>
-            <path d="M415 286 Q283 355 287 492 L294 588"/>
-            <stroke stroke-width="13" stroke-profile-widths="0.06 1 0.63 0.13">
-              <brush type="stretch" href="art/brushes/drag.png"/>
-              <paint><solid color="#FFD89F47"/></paint>
+            <path d="M415 286 Q283 355 287 492 L294 588" />
+            <stroke stroke-width="13" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.06 1 0.63 0.13">
+              <trim start="0" end="1" />
+              <paint>
+                <solid color="#FFD89F47" />
+              </paint>
+              <brush href="art/brushes/drag.png" type="stretch" />
             </stroke>
           </shape>
           <shape>
-            <path d="M101 91 Q178 388 22 755"/>
-            <stroke stroke-width="112" stroke-profile-widths="0.04 1 0.3">
-              <brush type="stretch" href="art/brushes/wash.png"/>
-              <paint><solid color="#E08A7122"/></paint>
+            <path d="M101 91 Q178 388 22 755" />
+            <stroke stroke-width="112" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.04 1 0.3">
+              <trim start="0" end="1" />
+              <paint>
+                <solid color="#E08A7122" />
+              </paint>
+              <brush href="art/brushes/wash.png" type="stretch" />
             </stroke>
           </shape>
           <shape>
-            <path d="M-35 682 L76 305"/>
-            <stroke stroke-width="4" stroke-profile-widths="0.07 0.85 1 0.33">
-              <brush type="stretch" href="art/brushes/drag.png"/>
-              <paint><solid color="#FEDDAD29"/></paint>
+            <path d="M-35 682 L76 305" />
+            <stroke stroke-width="4" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.07 0.85 1 0.33">
+              <trim start="0" end="1" />
+              <paint>
+                <solid color="#FEDDAD29" />
+              </paint>
+              <brush href="art/brushes/drag.png" type="stretch" />
             </stroke>
           </shape>
         </group>
       </group>
     </group>
   </group>
-  <group id="in-the-light" opacity="0">
+  <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="0" id="in-the-light">
     <animate attributeName="opacity" fill="freeze">
-      <key frame="0" value="0" ease="hold"/>
-      <key frame="9" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
-      <key frame="57" value="1" ease="spline" keySplines="0.37 0 0.47 1"/>
-      <key frame="146" value="0.97" ease="spline" keySplines="0.37 0 0.47 1"/>
-      <key frame="196" value="0"/>
+      <key frame="0" value="0" ease="hold" />
+      <key frame="9" value="0" ease="spline" keySplines="0.37 0 0.47 1" />
+      <key frame="57" value="1" ease="spline" keySplines="0.37 0 0.47 1" />
+      <key frame="146" value="0.97" ease="spline" keySplines="0.37 0 0.47 1" />
+      <key frame="196" value="0" />
     </animate>
     <shape>
-      <path d="M-20 -85 L2018 -95 L1972 1174 L-58 1191Z"/>
-      <fill><paint><gradient type="linear" x1="980" y1="295" x2="1274" y2="892" gradientUnits="userSpaceOnUse">
-        <stop offset="0" stop-color="#111C5009"/>
-        <stop offset="0.68" stop-color="#1A235819"/>
-        <stop offset="1" stop-color="#0F143F3C"/>
-      </gradient></paint></fill>
+      <path d="M-20 -85 L2018 -95 L1972 1174 L-58 1191Z" />
+      <fill>
+        <paint>
+          <gradient gradientUnits="userSpaceOnUse" x1="980" y1="295" x2="1274" y2="892" type="linear">
+            <stop offset="0" stop-color="#111C5009" />
+            <stop offset="0.68" stop-color="#1A235819" />
+            <stop offset="1" stop-color="#0F143F3C" />
+          </gradient>
+        </paint>
+      </fill>
     </shape>
     <shape>
-      <path d="M1301 1086 L1783 -166"/>
-      <stroke stroke-width="169" stroke-profile-widths="0.07 0.5 1 0.95">
-        <brush type="stretch" href="art/brushes/wash.png"/>
-        <paint><solid color="#8286C11A"/></paint>
+      <path d="M1301 1086 L1783 -166" />
+      <stroke stroke-width="169" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.07 0.5 1 0.95">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#8286C11A" />
+        </paint>
+        <brush href="art/brushes/wash.png" type="stretch" />
       </stroke>
     </shape>
     <shape>
-      <path d="M977 1184 L1440 -158"/>
-      <stroke stroke-width="48" stroke-profile-widths="0.08 0.71 1 0.08">
-        <brush type="stretch" href="art/brushes/drag.png"/>
-        <paint><solid color="#B3BDE90E"/></paint>
+      <path d="M977 1184 L1440 -158" />
+      <stroke stroke-width="48" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.08 0.71 1 0.08">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#B3BDE90E" />
+        </paint>
+        <brush href="art/brushes/drag.png" type="stretch" />
       </stroke>
     </shape>
     <shape>
-      <path d="M1165 1029 L1503 -29"/>
-      <stroke stroke-width="5" stroke-profile-widths="0.23 0.91 0.4 0.21">
-        <brush type="stretch" href="art/brushes/drag.png"/>
-        <paint><solid color="#D8E5FF19"/></paint>
+      <path d="M1165 1029 L1503 -29" />
+      <stroke stroke-width="5" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.23 0.91 0.4 0.21">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#D8E5FF19" />
+        </paint>
+        <brush href="art/brushes/drag.png" type="stretch" />
       </stroke>
     </shape>
     <shape>
-      <path d="M1195 964 L1456 79"/>
-      <stroke stroke-width="8" stroke-profile-widths="0.09 0.5 1 0.1">
-        <brush type="stretch" href="art/brushes/drag.png"/>
-        <paint><solid color="#AFB7D613"/></paint>
+      <path d="M1195 964 L1456 79" />
+      <stroke stroke-width="8" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.09 0.5 1 0.1">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#AFB7D613" />
+        </paint>
+        <brush href="art/brushes/drag.png" type="stretch" />
       </stroke>
     </shape>
     <shape>
-      <path d="M453 37 Q786 7 885 77"/>
-      <stroke stroke-width="105" stroke-profile-widths="0.15 1 0.76 0.14">
-        <brush type="stretch" href="art/brushes/scumble.png"/>
-        <paint><solid color="#FEC28041"/></paint>
+      <path d="M453 37 Q786 7 885 77" />
+      <stroke stroke-width="105" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.15 1 0.76 0.14">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#FEC28041" />
+        </paint>
+        <brush href="art/brushes/scumble.png" type="stretch" />
       </stroke>
     </shape>
   </group>

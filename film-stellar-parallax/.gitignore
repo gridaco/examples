@@ -8,3 +8,6 @@
 # Personal readings and temporary audio encodes
 /sound/voice.m4a
 /sound/*.new.opus
+
+# Local Python authoring
+/studio/__pycache__/

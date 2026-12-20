@@ -1,8 +1,11 @@
 <scene width="1920" height="1080" frame-rate="24">
-  <!-- The train has cleared the poles. Match Vega to the wide shot at (1308,337). -->
-  <sequence href="art/valley.nothing" begin="0s" dur="7s" source-start="35s" translate-x="-72.12" translate-y="-148.48" scale-x="1.06" scale-y="1.06"/>
-  <shape>
-    <rect width="1920" height="1080" anchor-u="0" anchor-v="0"/>
-    <fill><paint><solid color="#08133930"/></paint></fill>
+  <sequence begin="0f" dur="168f" source-start="35s" href="art/valley.nothing" translate-x="-72.12" translate-y="-148.48" scale-x="1.06" scale-y="1.06" />
+  <shape translate-x="0" translate-y="0">
+    <rect width="1920" height="1080" anchor-u="0" anchor-v="0" />
+    <fill>
+      <paint>
+        <solid color="#08133930" />
+      </paint>
+    </fill>
   </shape>
 </scene>

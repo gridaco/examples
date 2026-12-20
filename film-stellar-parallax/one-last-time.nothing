@@ -1,26 +1,25 @@
 <scene width="1920" height="1080" frame-rate="24">
-  <!-- Wait just shy of the light, cover it on the last word, then let it go. -->
-  <group id="a-quarter-century" translate-x="1570" translate-y="1310" scale-x="1.08" scale-y="1.08">
+  <group translate-x="1570" translate-y="1310" scale-x="1.08" scale-y="1.08" rotate="0" opacity="1" id="a-quarter-century">
     <animate attributeName="translate-x" fill="freeze">
-      <key frame="0" value="1570" ease="hold"/>
-      <key frame="18" value="1570" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="64" value="1372" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="75" value="1334" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="92" value="1305" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="111" value="1309" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="127" value="1310" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="159" value="1560"/>
+      <key frame="0" value="1570" ease="hold" />
+      <key frame="18" value="1570" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="64" value="1372" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="75" value="1334" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="92" value="1305" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="111" value="1309" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="127" value="1310" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="159" value="1560" />
     </animate>
     <animate attributeName="translate-y" fill="freeze">
-      <key frame="0" value="1310" ease="hold"/>
-      <key frame="18" value="1310" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="62" value="492" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="75" value="451" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="95" value="330" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="107" value="338" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="123" value="345" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="159" value="1280"/>
+      <key frame="0" value="1310" ease="hold" />
+      <key frame="18" value="1310" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="62" value="492" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="75" value="451" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="95" value="330" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="107" value="338" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="123" value="345" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="159" value="1280" />
     </animate>
-    <sequence href="art/inside-hand.nothing" begin="0s" dur="7s" source-start="46s" translate-x="-920" translate-y="-160"/>
+    <sequence begin="0f" dur="168f" source-start="46s" href="art/inside-hand.nothing" translate-x="-920" translate-y="-160" />
   </group>
 </scene>

@@ -1,120 +1,154 @@
 <scene width="200" height="200" frame-rate="24">
-  <group id="lamplight" translate-x="100" translate-y="100">
-    <!-- Lay the amber down along the shade. The hotter vertical stroke breaks on the paper. -->
-    <animate attributeName="opacity" repeatCount="6" fill="freeze">
-      <key frame="0" value="0.74" ease="hold"/>
-      <key frame="14" value="0.75" ease="hold"/>
-      <key frame="19" value="0.77" ease="hold"/>
-      <key frame="24" value="0.79" ease="hold"/>
-      <key frame="29" value="0.8" ease="hold"/>
-      <key frame="34" value="0.79" ease="hold"/>
-      <key frame="36" value="0.78" ease="hold"/>
-      <key frame="41" value="0.76" ease="hold"/>
-      <key frame="48" value="0.74" ease="hold"/>
-      <key frame="60" value="0.73" ease="hold"/>
-      <key frame="74" value="0.73" ease="hold"/>
-      <key frame="96" value="0.74"/>
+  <group translate-x="100" translate-y="100" scale-x="1" scale-y="1" rotate="0" opacity="1" id="lamplight">
+    <animate attributeName="opacity" fill="freeze" repeatCount="6">
+      <key frame="0" value="0.74" ease="hold" />
+      <key frame="14" value="0.75" ease="hold" />
+      <key frame="19" value="0.77" ease="hold" />
+      <key frame="24" value="0.79" ease="hold" />
+      <key frame="29" value="0.8" ease="hold" />
+      <key frame="34" value="0.79" ease="hold" />
+      <key frame="36" value="0.78" ease="hold" />
+      <key frame="41" value="0.76" ease="hold" />
+      <key frame="48" value="0.74" ease="hold" />
+      <key frame="60" value="0.73" ease="hold" />
+      <key frame="96" value="0.74" />
     </animate>
     <shape>
-      <path d="M-96 9 Q-10 -30 99 11"/>
-      <stroke stroke-width="168" stroke-profile-widths="0.44 0.97 1 0.48">
-        <brush type="stretch" href="brushes/scumble.png"/>
-        <paint><solid color="#DB623234"/></paint>
+      <path d="M-96 9 Q-10 -30 99 11" />
+      <stroke stroke-width="168" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.44 0.97 1 0.48">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#DB623234" />
+        </paint>
+        <brush href="brushes/scumble.png" type="stretch" />
       </stroke>
     </shape>
     <shape>
-      <path d="M-66 -71 Q16 -10 67 77"/>
-      <stroke stroke-width="144" stroke-profile-widths="0.44 0.97 1 0.48">
-        <brush type="stretch" href="brushes/scumble.png"/>
-        <paint><solid color="#ED753837"/></paint>
+      <path d="M-66 -71 Q16 -10 67 77" />
+      <stroke stroke-width="144" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.44 0.97 1 0.48">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#ED753837" />
+        </paint>
+        <brush href="brushes/scumble.png" type="stretch" />
       </stroke>
     </shape>
     <shape>
-      <path d="M70 -66 Q-13 8 -60 80"/>
-      <stroke stroke-width="149" stroke-profile-widths="0.44 0.97 1 0.48">
-        <brush type="stretch" href="brushes/scumble.png"/>
-        <paint><solid color="#FB90373D"/></paint>
+      <path d="M70 -66 Q-13 8 -60 80" />
+      <stroke stroke-width="149" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.44 0.97 1 0.48">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#FB90373D" />
+        </paint>
+        <brush href="brushes/scumble.png" type="stretch" />
       </stroke>
     </shape>
     <shape>
-      <path d="M-32 88 Q8 29 23 -79"/>
-      <stroke stroke-width="115" stroke-profile-widths="0.46 1 0.96 0.28">
-        <brush type="stretch" href="brushes/scumble.png"/>
-        <paint><solid color="#FF942568"/></paint>
+      <path d="M-32 88 Q8 29 23 -79" />
+      <stroke stroke-width="115" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.46 1 0.96 0.28">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#FF942568" />
+        </paint>
+        <brush href="brushes/scumble.png" type="stretch" />
       </stroke>
     </shape>
     <shape>
-      <path d="M-18 -67 Q6 -22 16 73"/>
-      <stroke stroke-width="119" stroke-profile-widths="0.44 0.97 1 0.48">
-        <brush type="stretch" href="brushes/scumble.png"/>
-        <paint><solid color="#FFB54358"/></paint>
+      <path d="M-18 -67 Q6 -22 16 73" />
+      <stroke stroke-width="119" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.44 0.97 1 0.48">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#FFB54358" />
+        </paint>
+        <brush href="brushes/scumble.png" type="stretch" />
       </stroke>
     </shape>
     <shape>
-      <path d="M-70 -16 Q-8 8 72 1"/>
-      <stroke stroke-width="101" stroke-profile-widths="0.44 0.97 1 0.48">
-        <brush type="stretch" href="brushes/scumble.png"/>
-        <paint><solid color="#FFB03D80"/></paint>
+      <path d="M-70 -16 Q-8 8 72 1" />
+      <stroke stroke-width="101" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.44 0.97 1 0.48">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#FFB03D80" />
+        </paint>
+        <brush href="brushes/scumble.png" type="stretch" />
       </stroke>
     </shape>
     <shape>
-      <path d="M44 47 Q3 9 -39 -53"/>
-      <stroke stroke-width="70" stroke-profile-widths="0.44 0.97 1 0.48">
-        <brush type="stretch" href="brushes/scumble.png"/>
-        <paint><solid color="#FFBC5363"/></paint>
+      <path d="M44 47 Q3 9 -39 -53" />
+      <stroke stroke-width="70" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.44 0.97 1 0.48">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#FFBC5363" />
+        </paint>
+        <brush href="brushes/scumble.png" type="stretch" />
       </stroke>
     </shape>
     <shape>
-      <path d="M-53 12 Q-13 -11 50 4"/>
-      <stroke stroke-width="72" stroke-profile-widths="0.42 0.89 1 0.41">
-        <brush type="stretch" href="brushes/scumble.png"/>
-        <paint><solid color="#FFD87880"/></paint>
+      <path d="M-53 12 Q-13 -11 50 4" />
+      <stroke stroke-width="72" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.42 0.89 1 0.41">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#FFD87880" />
+        </paint>
+        <brush href="brushes/scumble.png" type="stretch" />
       </stroke>
     </shape>
     <shape>
-      <path d="M-31 -7 Q2 -1 31 -7"/>
-      <stroke stroke-width="35" stroke-profile-widths="0.44 0.97 1 0.48">
-        <brush type="stretch" href="brushes/scumble.png"/>
-        <paint><solid color="#FFF09D91"/></paint>
+      <path d="M-31 -7 Q2 -1 31 -7" />
+      <stroke stroke-width="35" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.44 0.97 1 0.48">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#FFF09D91" />
+        </paint>
+        <brush href="brushes/scumble.png" type="stretch" />
       </stroke>
     </shape>
     <shape>
-      <path d="M6 -24 Q-2 -2 -3 31"/>
-      <stroke stroke-width="36" stroke-profile-widths="0.44 0.97 1 0.48">
-        <brush type="stretch" href="brushes/scumble.png"/>
-        <paint><solid color="#FFE59793"/></paint>
+      <path d="M6 -24 Q-2 -2 -3 31" />
+      <stroke stroke-width="36" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.44 0.97 1 0.48">
+        <trim start="0" end="1" />
+        <paint>
+          <solid color="#FFE59793" />
+        </paint>
+        <brush href="brushes/scumble.png" type="stretch" />
       </stroke>
     </shape>
-    <group id="under-the-shade">
-      <animate attributeName="opacity" repeatCount="6" fill="freeze">
-        <key frame="0" value="0" ease="hold"/>
-        <key frame="12" value="0.06" ease="hold"/>
-        <key frame="14" value="0.12" ease="hold"/>
-        <key frame="17" value="0.2" ease="hold"/>
-        <key frame="19" value="0.29" ease="hold"/>
-        <key frame="22" value="0.37" ease="hold"/>
-        <key frame="24" value="0.42" ease="hold"/>
-        <key frame="26" value="0.38" ease="hold"/>
-        <key frame="29" value="0.3" ease="hold"/>
-        <key frame="31" value="0.23" ease="hold"/>
-        <key frame="34" value="0.17" ease="hold"/>
-        <key frame="36" value="0.1" ease="hold"/>
-        <key frame="38" value="0.05" ease="hold"/>
-        <key frame="41" value="0" ease="hold"/>
-        <key frame="96" value="0"/>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="under-the-shade">
+      <animate attributeName="opacity" fill="freeze" repeatCount="6">
+        <key frame="0" value="0.0" ease="hold" />
+        <key frame="12" value="0.06" ease="hold" />
+        <key frame="14" value="0.12" ease="hold" />
+        <key frame="17" value="0.2" ease="hold" />
+        <key frame="19" value="0.29" ease="hold" />
+        <key frame="22" value="0.37" ease="hold" />
+        <key frame="24" value="0.42" ease="hold" />
+        <key frame="26" value="0.38" ease="hold" />
+        <key frame="29" value="0.3" ease="hold" />
+        <key frame="31" value="0.23" ease="hold" />
+        <key frame="34" value="0.17" ease="hold" />
+        <key frame="36" value="0.1" ease="hold" />
+        <key frame="38" value="0.05" ease="hold" />
+        <key frame="41" value="0.0" ease="hold" />
+        <key frame="96" value="0.0" />
       </animate>
       <shape>
-        <path d="M-24 6 Q1 2 25 5"/>
-        <stroke stroke-width="23" stroke-profile-widths="0.44 0.97 1 0.48">
-          <brush type="stretch" href="brushes/scumble.png"/>
-          <paint><solid color="#FFFBB484"/></paint>
+        <path d="M-24 6 Q1 2 25 5" />
+        <stroke stroke-width="23" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.44 0.97 1 0.48">
+          <trim start="0" end="1" />
+          <paint>
+            <solid color="#FFFBB484" />
+          </paint>
+          <brush href="brushes/scumble.png" type="stretch" />
         </stroke>
       </shape>
       <shape>
-        <path d="M-38 10 L-6 5 M7 4 L41 0"/>
-        <stroke stroke-width="7" stroke-profile-widths="0.11 0.8 1 0.05">
-          <brush type="stretch" href="brushes/drag.png"/>
-          <paint><solid color="#FFE18864"/></paint>
+        <path d="M-38 10 L-6 5 M7 4 L41 0" />
+        <stroke stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.11 0.8 1 0.05">
+          <trim start="0" end="1" />
+          <paint>
+            <solid color="#FFE18864" />
+          </paint>
+          <brush href="brushes/drag.png" type="stretch" />
         </stroke>
       </shape>
     </group>

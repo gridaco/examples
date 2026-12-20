@@ -1,237 +1,352 @@
 <scene width="1920" height="1080" frame-rate="24">
-  <!-- Local frame 0 is film frame 600. The diagram takes over at local 456, on the same pair of eyes. -->
-  <group id="two-eyes" translate-x="365" translate-y="410" rotate="-90" scale-x="0.54" scale-y="0.54" opacity="0">
+  <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="two-eyes">
+    <group translate-x="0" translate-y="-120.0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="left-eye">
+      <animate attributeName="rotate" fill="freeze">
+        <key frame="0" value="86" ease="hold" />
+        <key frame="456" value="86" ease="spline" keySplines="0.38 0 0.35 1" />
+        <key frame="514" value="10" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="left-open">
+        <shape>
+          <path d="M-65 -4 Q-19 -51 20 -39 Q47 -33 64 1 Q32 47 -18 35 Q-37 31 -65 -4Z" />
+          <fill>
+            <paint>
+              <solid color="#FFF3D3FF" />
+            </paint>
+          </fill>
+        </shape>
+        <shape>
+          <path d="M-64 -7 Q-8 -60 35 -33 Q53 -22 65 -1 M-32 -30L-43 -46 M-8 -39L-12 -59 M19 -37 L24 -54" />
+          <stroke stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF3D3FF" />
+            </paint>
+          </stroke>
+        </shape>
+        <shape>
+          <path d="M-58 9 Q-18 50 24 35 Q-24 56 -58 9" />
+          <fill>
+            <paint>
+              <solid color="#96CBF2FF" />
+            </paint>
+          </fill>
+        </shape>
+        <shape>
+          <path d="M-24 -6 C-21 -38 27 -34 28 -2 Q30 26 1 27 Q-27 25 -24 -6Z" />
+          <fill>
+            <paint>
+              <solid color="#96CBF2FF" />
+            </paint>
+          </fill>
+        </shape>
+        <shape translate-x="1" translate-y="0">
+          <circle r="15" />
+          <fill>
+            <paint>
+              <solid color="#0A1740FF" />
+            </paint>
+          </fill>
+        </shape>
+        <shape translate-x="7" translate-y="-6">
+          <circle r="5" />
+          <fill>
+            <paint>
+              <solid color="#FFF3D3FF" />
+            </paint>
+          </fill>
+        </shape>
+        <animate attributeName="opacity" fill="freeze">
+          <key frame="0" value="1" ease="hold" />
+          <key frame="167" value="0" ease="hold" />
+          <key frame="171" value="0" ease="hold" />
+          <key frame="243" value="0" ease="hold" />
+          <key frame="247" value="1" ease="hold" />
+          <key frame="383" value="0" ease="hold" />
+          <key frame="386" value="0" ease="hold" />
+          <key frame="442" value="0" ease="hold" />
+          <key frame="446" value="1" />
+        </animate>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="left-halfway">
+        <shape>
+          <path d="M-60 -3 Q-11 -25 23 -15 Q45 -12 61 -1 Q33 41 -14 29 Q-38 22 -60 -3Z" />
+          <fill>
+            <paint>
+              <solid color="#FFF3D3FF" />
+            </paint>
+          </fill>
+        </shape>
+        <shape>
+          <path d="M-24 -14 Q2 -21 25 -13 Q29 16 6 20 Q-22 22 -24 -14Z" />
+          <fill>
+            <paint>
+              <solid color="#96CBF2FF" />
+            </paint>
+          </fill>
+        </shape>
+        <shape>
+          <path d="M-14 -12 Q0 -17 15 -10 C25 19 -22 22 -14 -12Z" />
+          <fill>
+            <paint>
+              <solid color="#0A1740FF" />
+            </paint>
+          </fill>
+        </shape>
+        <shape>
+          <path d="M-59 -3 Q7 -33 61 -1 M-36 -11 L-47 -20 M-9 -17 L-14 -29 M22 -16 L25 -28" />
+          <stroke stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF3D3FF" />
+            </paint>
+          </stroke>
+        </shape>
+        <shape>
+          <path d="M3 -5 Q7 -13 11 -6 Q12 -1 7 0 Q2 0 3 -5Z" />
+          <fill>
+            <paint>
+              <solid color="#FFF3D3FF" />
+            </paint>
+          </fill>
+        </shape>
+        <animate attributeName="opacity" fill="freeze">
+          <key frame="0" value="0" ease="hold" />
+          <key frame="167" value="1" ease="hold" />
+          <key frame="171" value="0" ease="hold" />
+          <key frame="243" value="1" ease="hold" />
+          <key frame="247" value="0" ease="hold" />
+          <key frame="383" value="1" ease="hold" />
+          <key frame="386" value="0" ease="hold" />
+          <key frame="442" value="1" ease="hold" />
+          <key frame="446" value="0" />
+        </animate>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="left-shut">
+        <shape>
+          <path d="M-56 -8 Q0 51 57 -8 M-26 17 l-11 14 M-2 22 l-1 16 M28 16 l10 14" />
+          <stroke stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF3D3FF" />
+            </paint>
+          </stroke>
+        </shape>
+        <animate attributeName="opacity" fill="freeze">
+          <key frame="0" value="0" ease="hold" />
+          <key frame="167" value="0" ease="hold" />
+          <key frame="171" value="1" ease="hold" />
+          <key frame="243" value="0" ease="hold" />
+          <key frame="247" value="0" ease="hold" />
+          <key frame="383" value="0" ease="hold" />
+          <key frame="386" value="1" ease="hold" />
+          <key frame="442" value="0" ease="hold" />
+          <key frame="446" value="0" />
+        </animate>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="120.0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="right-eye">
+      <animate attributeName="rotate" fill="freeze">
+        <key frame="0" value="90" ease="hold" />
+        <key frame="456" value="90" ease="spline" keySplines="0.38 0 0.35 1" />
+        <key frame="514" value="5" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="right-open">
+        <shape>
+          <path d="M-65 -4 Q-19 -51 20 -39 Q47 -33 64 1 Q32 47 -18 35 Q-37 31 -65 -4Z" />
+          <fill>
+            <paint>
+              <solid color="#FFF3D3FF" />
+            </paint>
+          </fill>
+        </shape>
+        <shape>
+          <path d="M-64 -7 Q-8 -60 35 -33 Q53 -22 65 -1 M-32 -30L-43 -46 M-8 -39L-12 -59 M19 -37 L24 -54" />
+          <stroke stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF3D3FF" />
+            </paint>
+          </stroke>
+        </shape>
+        <shape>
+          <path d="M-58 9 Q-18 50 24 35 Q-24 56 -58 9" />
+          <fill>
+            <paint>
+              <solid color="#FFC362FF" />
+            </paint>
+          </fill>
+        </shape>
+        <shape>
+          <path d="M-24 -6 C-21 -38 27 -34 28 -2 Q30 26 1 27 Q-27 25 -24 -6Z" />
+          <fill>
+            <paint>
+              <solid color="#FFC362FF" />
+            </paint>
+          </fill>
+        </shape>
+        <shape translate-x="1" translate-y="0">
+          <circle r="15" />
+          <fill>
+            <paint>
+              <solid color="#0A1740FF" />
+            </paint>
+          </fill>
+        </shape>
+        <shape translate-x="7" translate-y="-6">
+          <circle r="5" />
+          <fill>
+            <paint>
+              <solid color="#FFF3D3FF" />
+            </paint>
+          </fill>
+        </shape>
+        <animate attributeName="opacity" fill="freeze">
+          <key frame="0" value="1" ease="hold" />
+          <key frame="28" value="0" ease="hold" />
+          <key frame="31" value="0" ease="hold" />
+          <key frame="171" value="0" ease="hold" />
+          <key frame="175" value="1" ease="hold" />
+          <key frame="239" value="0" ease="hold" />
+          <key frame="243" value="0" ease="hold" />
+          <key frame="386" value="0" ease="hold" />
+          <key frame="389" value="1" ease="hold" />
+          <key frame="438" value="0" ease="hold" />
+          <key frame="442" value="0" ease="hold" />
+          <key frame="493" value="0" ease="hold" />
+          <key frame="497" value="1" ease="hold" />
+          <key frame="561" value="0" ease="hold" />
+          <key frame="565" value="0" ease="hold" />
+          <key frame="818" value="0" ease="hold" />
+          <key frame="821" value="1" />
+        </animate>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="halfway">
+        <shape>
+          <path d="M-60 -3 Q-11 -25 23 -15 Q45 -12 61 -1 Q33 41 -14 29 Q-38 22 -60 -3Z" />
+          <fill>
+            <paint>
+              <solid color="#FFF3D3FF" />
+            </paint>
+          </fill>
+        </shape>
+        <shape>
+          <path d="M-24 -14 Q2 -21 25 -13 Q29 16 6 20 Q-22 22 -24 -14Z" />
+          <fill>
+            <paint>
+              <solid color="#FFC362FF" />
+            </paint>
+          </fill>
+        </shape>
+        <shape>
+          <path d="M-14 -12 Q0 -17 15 -10 C25 19 -22 22 -14 -12Z" />
+          <fill>
+            <paint>
+              <solid color="#0A1740FF" />
+            </paint>
+          </fill>
+        </shape>
+        <shape>
+          <path d="M-59 -3 Q7 -33 61 -1 M-36 -11 L-47 -20 M-9 -17 L-14 -29 M22 -16 L25 -28" />
+          <stroke stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF3D3FF" />
+            </paint>
+          </stroke>
+        </shape>
+        <shape>
+          <path d="M3 -5 Q7 -13 11 -6 Q12 -1 7 0 Q2 0 3 -5Z" />
+          <fill>
+            <paint>
+              <solid color="#FFF3D3FF" />
+            </paint>
+          </fill>
+        </shape>
+        <animate attributeName="opacity" fill="freeze">
+          <key frame="0" value="0" ease="hold" />
+          <key frame="28" value="1" ease="hold" />
+          <key frame="31" value="0" ease="hold" />
+          <key frame="171" value="1" ease="hold" />
+          <key frame="175" value="0" ease="hold" />
+          <key frame="239" value="1" ease="hold" />
+          <key frame="243" value="0" ease="hold" />
+          <key frame="386" value="1" ease="hold" />
+          <key frame="389" value="0" ease="hold" />
+          <key frame="438" value="1" ease="hold" />
+          <key frame="442" value="0" ease="hold" />
+          <key frame="493" value="1" ease="hold" />
+          <key frame="497" value="0" ease="hold" />
+          <key frame="561" value="1" ease="hold" />
+          <key frame="565" value="0" ease="hold" />
+          <key frame="818" value="1" ease="hold" />
+          <key frame="821" value="0" />
+        </animate>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="right-shut">
+        <shape>
+          <path d="M-56 -8 Q0 51 57 -8 M-26 17 l-11 14 M-2 22 l-1 16 M28 16 l10 14" />
+          <stroke stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF3D3FF" />
+            </paint>
+          </stroke>
+        </shape>
+        <animate attributeName="opacity" fill="freeze">
+          <key frame="0" value="0" ease="hold" />
+          <key frame="28" value="0" ease="hold" />
+          <key frame="31" value="1" ease="hold" />
+          <key frame="171" value="0" ease="hold" />
+          <key frame="175" value="0" ease="hold" />
+          <key frame="239" value="0" ease="hold" />
+          <key frame="243" value="1" ease="hold" />
+          <key frame="386" value="0" ease="hold" />
+          <key frame="389" value="0" ease="hold" />
+          <key frame="438" value="0" ease="hold" />
+          <key frame="442" value="1" ease="hold" />
+          <key frame="493" value="0" ease="hold" />
+          <key frame="497" value="0" ease="hold" />
+          <key frame="561" value="0" ease="hold" />
+          <key frame="565" value="1" ease="hold" />
+          <key frame="818" value="0" ease="hold" />
+          <key frame="821" value="0" />
+        </animate>
+      </group>
+    </group>
     <animate attributeName="opacity" fill="freeze">
-      <key frame="0" value="0" ease="hold"/>
-      <key frame="6" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="18" value="0.93" ease="hold"/>
-      <key frame="456" value="0.93" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="514" value="1" ease="hold"/>
-      <key frame="1375" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="1400" value="0"/>
+      <key frame="0" value="0" ease="hold" />
+      <key frame="6" value="0" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="18" value="0.93" ease="hold" />
+      <key frame="456" value="0.93" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="514" value="1" ease="hold" />
+      <key frame="1375" value="1" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="1400" value="0" />
     </animate>
     <animate attributeName="translate-x" fill="freeze">
-      <key frame="0" value="365" ease="hold"/>
-      <key frame="456" value="365" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="514" value="398"/>
+      <key frame="0" value="365" ease="hold" />
+      <key frame="456" value="365" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="514" value="398" />
     </animate>
     <animate attributeName="translate-y" fill="freeze">
-      <key frame="0" value="410" ease="hold"/>
-      <key frame="456" value="410" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="514" value="637"/>
+      <key frame="0" value="410" ease="hold" />
+      <key frame="456" value="410" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="514" value="637" />
     </animate>
     <animate attributeName="scale-x" fill="freeze">
-      <key frame="0" value="0.54" ease="hold"/>
-      <key frame="456" value="0.54" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="514" value="1"/>
+      <key frame="0" value="0.54" ease="hold" />
+      <key frame="456" value="0.54" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="514" value="1" />
     </animate>
     <animate attributeName="scale-y" fill="freeze">
-      <key frame="0" value="0.54" ease="hold"/>
-      <key frame="456" value="0.54" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="514" value="1"/>
+      <key frame="0" value="0.54" ease="hold" />
+      <key frame="456" value="0.54" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="514" value="1" />
     </animate>
     <animate attributeName="rotate" fill="freeze">
-      <key frame="0" value="-90" ease="hold"/>
-      <key frame="456" value="-90" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="514" value="-18"/>
+      <key frame="0" value="-90" ease="hold" />
+      <key frame="456" value="-90" ease="spline" keySplines="0.38 0 0.35 1" />
+      <key frame="514" value="-18" />
     </animate>
-    <!-- Trade the half-lidded pose at the midpoint of each camera move.
-         The outgoing lid settles as the other starts to lift. -->
-    <group id="left-eye" translate-x="0" translate-y="-120" rotate="86">
-      <animate attributeName="rotate" fill="freeze">
-        <key frame="0" value="86" ease="hold"/>
-        <key frame="456" value="86" ease="spline" keySplines="0.38 0 0.35 1"/>
-        <key frame="514" value="10"/>
-      </animate>
-      <group id="left-open" opacity="1">
-        <shape>
-          <path d="M-65 -4 Q-19 -51 20 -39 Q47 -33 64 1 Q32 47 -18 35 Q-37 31 -65 -4Z"/>
-          <fill><paint><solid color="#FFF3D3FF"/></paint></fill>
-        </shape>
-        <shape>
-          <path d="M-64 -7 Q-8 -60 35 -33 Q53 -22 65 -1 M-32 -30L-43 -46 M-8 -39L-12 -59 M19 -37 L24 -54"/>
-          <stroke stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
-        </shape>
-        <shape>
-          <path d="M-58 9 Q-18 50 24 35 Q-24 56 -58 9"/>
-          <fill><paint><solid color="#96CBF2FF"/></paint></fill>
-        </shape>
-        <shape>
-          <path d="M-24 -6 C-21 -38 27 -34 28 -2 Q30 26 1 27 Q-27 25 -24 -6Z"/>
-          <fill><paint><solid color="#96CBF2FF"/></paint></fill>
-        </shape>
-        <shape>
-          <circle r="15" offset-x="1" offset-y="0"/>
-          <fill><paint><solid color="#0A1740FF"/></paint></fill>
-        </shape>
-        <shape>
-          <circle r="5" offset-x="7" offset-y="-6"/>
-          <fill><paint><solid color="#FFF3D3FF"/></paint></fill>
-        </shape>
-        <animate attributeName="opacity" fill="freeze">
-          <key frame="0" value="1" ease="hold"/>
-          <key frame="167" value="0" ease="hold"/>
-          <key frame="247" value="1" ease="hold"/>
-          <key frame="383" value="0" ease="hold"/>
-          <key frame="446" value="1"/>
-        </animate>
-      </group>
-      <group id="left-halfway" opacity="0">
-        <shape>
-          <path d="M-60 -3 Q-11 -25 23 -15 Q45 -12 61 -1 Q33 41 -14 29 Q-38 22 -60 -3Z"/>
-          <fill><paint><solid color="#FFF3D3FF"/></paint></fill>
-        </shape>
-        <shape>
-          <path d="M-24 -14 Q2 -21 25 -13 Q29 16 6 20 Q-22 22 -24 -14Z"/>
-          <fill><paint><solid color="#96CBF2FF"/></paint></fill>
-        </shape>
-        <shape>
-          <path d="M-14 -12 Q0 -17 15 -10 C25 19 -22 22 -14 -12Z"/>
-          <fill><paint><solid color="#0A1740FF"/></paint></fill>
-        </shape>
-        <shape>
-          <path d="M-59 -3 Q7 -33 61 -1 M-36 -11 L-47 -20 M-9 -17 L-14 -29 M22 -16 L25 -28"/>
-          <stroke stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
-        </shape>
-        <shape>
-          <path d="M3 -5 Q7 -13 11 -6 Q12 -1 7 0 Q2 0 3 -5Z"/>
-          <fill><paint><solid color="#FFF3D3FF"/></paint></fill>
-        </shape>
-        <animate attributeName="opacity" fill="freeze">
-          <key frame="0" value="0" ease="hold"/>
-          <key frame="167" value="1" ease="hold"/>
-          <key frame="171" value="0" ease="hold"/>
-          <key frame="243" value="1" ease="hold"/>
-          <key frame="247" value="0" ease="hold"/>
-          <key frame="383" value="1" ease="hold"/>
-          <key frame="386" value="0" ease="hold"/>
-          <key frame="442" value="1" ease="hold"/>
-          <key frame="446" value="0"/>
-        </animate>
-      </group>
-      <group id="left-shut" opacity="0">
-        <shape>
-          <path d="M-56 -8 Q0 51 57 -8 M-26 17 l-11 14 M-2 22 l-1 16 M28 16 l10 14"/>
-          <stroke stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
-        </shape>
-        <animate attributeName="opacity" fill="freeze">
-          <key frame="0" value="0" ease="hold"/>
-          <key frame="171" value="1" ease="hold"/>
-          <key frame="243" value="0" ease="hold"/>
-          <key frame="386" value="1" ease="hold"/>
-          <key frame="442" value="0"/>
-        </animate>
-      </group>
-    </group>
-    <group id="right-eye" translate-x="0" translate-y="120" rotate="90">
-      <animate attributeName="rotate" fill="freeze">
-        <key frame="0" value="90" ease="hold"/>
-        <key frame="456" value="90" ease="spline" keySplines="0.38 0 0.35 1"/>
-        <key frame="514" value="5"/>
-      </animate>
-      <group id="right-open" opacity="1">
-        <shape>
-          <path d="M-65 -4 Q-19 -51 20 -39 Q47 -33 64 1 Q32 47 -18 35 Q-37 31 -65 -4Z"/>
-          <fill><paint><solid color="#FFF3D3FF"/></paint></fill>
-        </shape>
-        <shape>
-          <path d="M-64 -7 Q-8 -60 35 -33 Q53 -22 65 -1 M-32 -30L-43 -46 M-8 -39L-12 -59 M19 -37 L24 -54"/>
-          <stroke stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
-        </shape>
-        <shape>
-          <path d="M-58 9 Q-18 50 24 35 Q-24 56 -58 9"/>
-          <fill><paint><solid color="#FFC362FF"/></paint></fill>
-        </shape>
-        <shape>
-          <path d="M-24 -6 C-21 -38 27 -34 28 -2 Q30 26 1 27 Q-27 25 -24 -6Z"/>
-          <fill><paint><solid color="#FFC362FF"/></paint></fill>
-        </shape>
-        <shape>
-          <circle r="15" offset-x="1" offset-y="0"/>
-          <fill><paint><solid color="#0A1740FF"/></paint></fill>
-        </shape>
-        <shape>
-          <circle r="5" offset-x="7" offset-y="-6"/>
-          <fill><paint><solid color="#FFF3D3FF"/></paint></fill>
-        </shape>
-        <animate attributeName="opacity" fill="freeze">
-          <key frame="0" value="1" ease="hold"/>
-          <key frame="28" value="0" ease="hold"/>
-          <key frame="31" value="0" ease="hold"/>
-          <key frame="175" value="1" ease="hold"/>
-          <key frame="239" value="0" ease="hold"/>
-          <key frame="389" value="1" ease="hold"/>
-          <key frame="438" value="0" ease="hold"/>
-          <key frame="493" value="0" ease="hold"/>
-          <key frame="497" value="1" ease="hold"/>
-          <key frame="561" value="0" ease="hold"/>
-          <key frame="565" value="0" ease="hold"/>
-          <key frame="818" value="0" ease="hold"/>
-          <key frame="821" value="1"/>
-        </animate>
-      </group>
-      <group id="halfway" opacity="0">
-        <shape>
-          <path d="M-60 -3 Q-11 -25 23 -15 Q45 -12 61 -1 Q33 41 -14 29 Q-38 22 -60 -3Z"/>
-          <fill><paint><solid color="#FFF3D3FF"/></paint></fill>
-        </shape>
-        <shape>
-          <path d="M-24 -14 Q2 -21 25 -13 Q29 16 6 20 Q-22 22 -24 -14Z"/>
-          <fill><paint><solid color="#FFC362FF"/></paint></fill>
-        </shape>
-        <shape>
-          <path d="M-14 -12 Q0 -17 15 -10 C25 19 -22 22 -14 -12Z"/>
-          <fill><paint><solid color="#0A1740FF"/></paint></fill>
-        </shape>
-        <shape>
-          <path d="M-59 -3 Q7 -33 61 -1 M-36 -11 L-47 -20 M-9 -17 L-14 -29 M22 -16 L25 -28"/>
-          <stroke stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
-        </shape>
-        <shape>
-          <path d="M3 -5 Q7 -13 11 -6 Q12 -1 7 0 Q2 0 3 -5Z"/>
-          <fill><paint><solid color="#FFF3D3FF"/></paint></fill>
-        </shape>
-        <animate attributeName="opacity" fill="freeze">
-          <key frame="0" value="0" ease="hold"/>
-          <key frame="28" value="1" ease="hold"/>
-          <key frame="31" value="0" ease="hold"/>
-          <key frame="171" value="1" ease="hold"/>
-          <key frame="175" value="0" ease="hold"/>
-          <key frame="239" value="1" ease="hold"/>
-          <key frame="243" value="0" ease="hold"/>
-          <key frame="386" value="1" ease="hold"/>
-          <key frame="389" value="0" ease="hold"/>
-          <key frame="438" value="1" ease="hold"/>
-          <key frame="442" value="0" ease="hold"/>
-          <key frame="493" value="1" ease="hold"/>
-          <key frame="497" value="0" ease="hold"/>
-          <key frame="561" value="1" ease="hold"/>
-          <key frame="565" value="0" ease="hold"/>
-          <key frame="818" value="1" ease="hold"/>
-          <key frame="821" value="0"/>
-        </animate>
-      </group>
-      <group id="right-shut" opacity="0">
-        <shape>
-          <path d="M-56 -8 Q0 51 57 -8 M-26 17 l-11 14 M-2 22 l-1 16 M28 16 l10 14"/>
-          <stroke stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
-        </shape>
-        <animate attributeName="opacity" fill="freeze">
-          <key frame="0" value="0" ease="hold"/>
-          <key frame="28" value="0" ease="hold"/>
-          <key frame="31" value="1" ease="hold"/>
-          <key frame="171" value="0" ease="hold"/>
-          <key frame="243" value="1" ease="hold"/>
-          <key frame="386" value="0" ease="hold"/>
-          <key frame="442" value="1" ease="hold"/>
-          <key frame="493" value="0" ease="hold"/>
-          <key frame="497" value="0" ease="hold"/>
-          <key frame="561" value="0" ease="hold"/>
-          <key frame="565" value="1" ease="hold"/>
-          <key frame="818" value="0" ease="hold"/>
-          <key frame="821" value="0"/>
-        </animate>
-      </group>
-    </group>
   </group>
 </scene>

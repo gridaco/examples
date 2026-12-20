@@ -36,7 +36,7 @@
       <key frame="94" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
       <key frame="116" value="0"/>
     </animate>
-    <group id="keep-the-nail" translate-x="1110" translate-y="365" rotate="-17" scale-x="1.1205" scale-y="1.1205">
+    <group id="keep-the-nail" translate-x="1110" translate-y="365" rotate="0" scale-x="1.1205" scale-y="1.1205">
       <animate attributeName="translate-x" fill="freeze">
         <key frame="0" value="1110" ease="hold"/>
         <key frame="5" value="1110" ease="spline" keySplines="0.38 0 0.35 1"/>
@@ -49,8 +49,8 @@
         <key frame="58" value="266.18"/>
       </animate>
       <animate attributeName="rotate" fill="freeze">
-        <key frame="0" value="-17" ease="spline" keySplines="0.38 0 0.35 1"/>
-        <key frame="18" value="-9" ease="spline" keySplines="0.38 0 0.35 1"/>
+        <key frame="0" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+        <key frame="18" value="3" ease="spline" keySplines="0.38 0 0.35 1"/>
         <key frame="48" value="-19" ease="spline" keySplines="0.38 0 0.35 1"/>
         <key frame="60" value="-16"/>
       </animate>
@@ -66,21 +66,12 @@
         <key frame="52" value="0.249" ease="spline" keySplines="0.38 0 0.35 1"/>
         <key frame="60" value="0.2592"/>
       </animate>
-      <group id="sleeve" translate-x="0" translate-y="0" rotate="15" scale-x="1.3386880856760375" scale-y="1.3386880856760375">
-        <animate attributeName="opacity" fill="freeze">
-          <key frame="0" value="1" ease="hold"/>
-          <key frame="19" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="28" value="0"/>
-        </animate>
-        <sequence href="art/inside-hand.nothing" begin="0s" dur="1.25s" source-start="43.75s" translate-x="-920" translate-y="-160"/>
+      <!-- At frame 10 both views share the same grip and the cuff lining is still out of shot. -->
+      <group id="sleeve" scale-x="1.3386880856760375" scale-y="1.3386880856760375">
+        <sequence href="art/inside-hand.nothing" begin="0s" dur="10f" source-start="44s" translate-x="-920" translate-y="-160"/>
       </group>
-      <group id="sketch" translate-x="0" translate-y="0" rotate="3" scale-x="3.4722222222222223" scale-y="3.4722222222222223">
-        <animate attributeName="opacity" fill="freeze">
-          <key frame="0" value="0" ease="hold"/>
-          <key frame="8" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="17" value="1"/>
-        </animate>
-        <sequence href="art/thumb.nothing" begin="0s" dur="6s" source-start="0s" translate-x="-87" translate-y="-50"/>
+      <group id="sketch" rotate="3" scale-x="3.4722222222222223" scale-y="3.4722222222222223">
+        <sequence href="art/thumb.nothing" begin="10f" dur="106f" source-start="0s" translate-x="-87" translate-y="-50"/>
       </group>
       <group id="glint">
         <animate attributeName="opacity" fill="freeze">

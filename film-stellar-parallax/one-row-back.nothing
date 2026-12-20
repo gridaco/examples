@@ -1,7 +1,6 @@
 <scene width="1920" height="1080" frame-rate="24">
-  <!-- The seat and passenger pass out of sight before the hand fills the window. -->
+  <!-- The cuff overlaps the end of the sweater. Track its position in shoulder.nothing as the camera passes her. -->
   <group id="in-the-seat" translate-x="96" translate-y="95" scale-x="1.01" scale-y="1.01">
-    <sequence href="art/reach.nothing" begin="0s" dur="25s" source-start="0s" translate-x="0" translate-y="0"/>
     <group id="over-her-shoulder">
       <animate attributeName="translate-x" fill="freeze">
         <key frame="0" value="0" ease="hold"/>
@@ -9,6 +8,10 @@
         <key frame="84" value="-2330" ease="hold"/>
         <key frame="216" value="-2330" ease="spline" keySplines="0.43 0 0.52 1"/>
         <key frame="233" value="0" ease="hold"/>
+        <key frame="286" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="344" value="-1776" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="420" value="-1912" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="482" value="0" ease="hold"/>
         <key frame="540" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
         <key frame="576" value="-2330"/>
       </animate>
@@ -18,6 +21,10 @@
         <key frame="84" value="-620" ease="hold"/>
         <key frame="216" value="-620" ease="spline" keySplines="0.43 0 0.52 1"/>
         <key frame="233" value="0" ease="hold"/>
+        <key frame="286" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="344" value="-1070" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="420" value="-1165" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="482" value="0" ease="hold"/>
         <key frame="540" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
         <key frame="576" value="-620"/>
       </animate>
@@ -27,6 +34,10 @@
         <key frame="84" value="3.3" ease="hold"/>
         <key frame="216" value="3.3" ease="spline" keySplines="0.43 0 0.52 1"/>
         <key frame="233" value="1" ease="hold"/>
+        <key frame="286" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="344" value="3.78" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="420" value="4.03" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="482" value="1" ease="hold"/>
         <key frame="540" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
         <key frame="576" value="3.3"/>
       </animate>
@@ -36,11 +47,28 @@
         <key frame="84" value="3.3" ease="hold"/>
         <key frame="216" value="3.3" ease="spline" keySplines="0.43 0 0.52 1"/>
         <key frame="233" value="1" ease="hold"/>
+        <key frame="286" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="344" value="3.78" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="420" value="4.03" ease="spline" keySplines="0.43 0 0.52 1"/>
+        <key frame="482" value="1" ease="hold"/>
         <key frame="540" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
         <key frame="576" value="3.3"/>
       </animate>
-      <sequence href="art/lean.nothing" begin="0s" dur="25s" source-start="0s" translate-x="0" translate-y="0"/>
+      <sequence href="art/lean.nothing" begin="0s" dur="25s" source-start="0s" translate-x="0" translate-y="0">
+        <filter>
+          <blur sigma="0">
+            <animate attributeName="sigma" fill="freeze">
+              <key frame="0" value="0" ease="hold"/>
+              <key frame="297" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
+              <key frame="336" value="1.48" ease="hold"/>
+              <key frame="427" value="1.48" ease="spline" keySplines="0.37 0 0.47 1"/>
+              <key frame="470" value="0"/>
+            </animate>
+          </blur>
+        </filter>
+      </sequence>
       <sequence href="art/shoulder.nothing" begin="0s" dur="25s" source-start="0s" translate-x="0" translate-y="0"/>
     </group>
   </group>
+  <sequence href="art/reach.nothing" begin="0s" dur="25s" source-start="0s" translate-x="0" translate-y="0"/>
 </scene>

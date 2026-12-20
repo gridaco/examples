@@ -1,0 +1,49 @@
+<scene width="122" height="140" frame-rate="24">
+  <!-- One drawing for the right ear and its glass bead. The glass turns it round. -->
+  <group id="right-ear" translate-x="60" translate-y="67">
+    <shape>
+      <path d="M31 -12 C21 -53 -36 -59 -36 -19 Q-38 14 -1 36 Q24 50 27 20 L18 6Z"/>
+      <fill><paint><solid color="#E56543FF"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M17 -34 Q4 -35 -16 -30 Q-32 -25 -25 -8 Q-41 -5 -35 -27 Q-20 -61 17 -34Z"/>
+      <fill><paint><solid color="#FFB961FF"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M15 10 C-17 25 -27 -34 -8 -29 Q6 -29 18 -9 Q-3 -23 -7 -8 Q-5 -5 5 1Z"/>
+      <fill><paint><solid color="#9F3A47FF"/></paint></fill>
+    </shape>
+    <shape>
+      <path d="M-14 -12 L-1 10 L21 22"/>
+      <stroke stroke-width="12" stroke-profile-widths="0.47 1 0.89 0.16">
+        <brush type="stretch" href="brushes/drag.png"/>
+        <paint><solid color="#F58451FF"/></paint>
+      </stroke>
+    </shape>
+    <group id="stud" translate-x="8" translate-y="31">
+      <shape>
+        <ellipse offset-x="0" offset-y="0" rx="14.2" ry="14.2"/>
+        <fill><paint><solid color="#78353BFF"/></paint></fill>
+      </shape>
+      <shape>
+        <ellipse offset-x="0.4" offset-y="-2.5" rx="12.1" ry="12.5"/>
+        <fill><paint><solid color="#F49433FF"/></paint></fill>
+      </shape>
+      <shape>
+        <ellipse offset-x="2" offset-y="-3" rx="8.1" ry="8.8"/>
+        <fill><paint><solid color="#FFD778FF"/></paint></fill>
+      </shape>
+      <shape>
+        <ellipse offset-x="4" offset-y="-6.5" rx="4.3" ry="4.2"/>
+        <fill><paint><solid color="#FFF6BFFF"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M-8 -13 Q4 -18 9 -9"/>
+        <stroke stroke-width="5" stroke-profile-widths="0.12 1 0.67 0.05">
+          <brush type="stretch" href="brushes/filbert.png"/>
+          <paint><solid color="#FFDC72FF"/></paint>
+        </stroke>
+      </shape>
+    </group>
+  </group>
+</scene>

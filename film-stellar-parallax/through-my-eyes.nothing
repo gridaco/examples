@@ -50,8 +50,8 @@
           <key frame="145" value="1110" ease="spline" keySplines="0.38 0 0.35 1"/>
           <key frame="166" value="1417" ease="spline" keySplines="0.38 0 0.35 1"/>
           <key frame="176" value="1410" ease="hold"/>
-          <key frame="206" value="1410" ease="spline" keySplines="0.42 0 0.59 1"/>
-          <key frame="216" value="1358" ease="hold"/>
+          <key frame="206" value="1410" ease="spline" keySplines="0.33 0 0.72 0.74"/>
+          <key frame="216" value="1332" ease="hold"/>
           <key frame="575" value="1050" ease="spline" keySplines="0.38 0 0.35 1"/>
           <key frame="649" value="1108" ease="spline" keySplines="0.38 0 0.35 1"/>
           <key frame="691" value="1110" ease="hold"/>
@@ -60,14 +60,14 @@
         </animate>
         <animate attributeName="translate-y" fill="freeze">
           <key frame="0" value="640" ease="hold"/>
-          <key frame="84" value="638" ease="spline" keySplines="0.38 0 0.35 1"/>
+          <key frame="84" value="538" ease="spline" keySplines="0.38 0 0.35 1"/>
           <key frame="108" value="345" ease="spline" keySplines="0.38 0 0.35 1"/>
           <key frame="116" value="350" ease="hold"/>
           <key frame="145" value="350" ease="spline" keySplines="0.38 0 0.35 1"/>
           <key frame="155" value="369" ease="spline" keySplines="0.38 0 0.35 1"/>
           <key frame="174" value="350" ease="hold"/>
-          <key frame="206" value="350" ease="spline" keySplines="0.46 0 0.75 0.87"/>
-          <key frame="216" value="654" ease="hold"/>
+          <key frame="206" value="350" ease="spline" keySplines="0.4 0 0.65 0.76"/>
+          <key frame="216" value="607" ease="hold"/>
           <key frame="576" value="638" ease="spline" keySplines="0.38 0 0.35 1"/>
           <key frame="599" value="533" ease="spline" keySplines="0.38 0 0.35 1"/>
           <key frame="626" value="478" ease="spline" keySplines="0.38 0 0.35 1"/>
@@ -75,20 +75,6 @@
           <key frame="708" value="350" ease="hold"/>
           <key frame="956" value="350" ease="spline" keySplines="0.38 0 0.35 1"/>
           <key frame="979" value="365"/>
-        </animate>
-        <animate attributeName="rotate" fill="freeze">
-          <key frame="0" value="-6" ease="hold"/>
-          <key frame="84" value="-6" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="111" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="142" value="-0.5" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="159" value="4.5" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="175" value="3.5" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="205" value="3" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="216" value="6" ease="hold"/>
-          <key frame="575" value="-8" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="658" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="723" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="974" value="-2"/>
         </animate>
         <sequence href="art/inside-hand.nothing" begin="0s" dur="45s" source-start="0s" translate-x="-920" translate-y="-160"/>
       </group>

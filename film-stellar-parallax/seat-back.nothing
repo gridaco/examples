@@ -6,6 +6,10 @@
       <key frame="84" value="-1380" ease="hold"/>
       <key frame="216" value="-1380" ease="spline" keySplines="0.43 0 0.52 1"/>
       <key frame="235" value="0" ease="hold"/>
+      <key frame="286" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="344" value="-2120" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="420" value="-2420" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="482" value="0" ease="hold"/>
       <key frame="535" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
       <key frame="576" value="-1380"/>
     </animate>
@@ -15,6 +19,10 @@
       <key frame="84" value="-150" ease="hold"/>
       <key frame="216" value="-150" ease="spline" keySplines="0.43 0 0.52 1"/>
       <key frame="235" value="0" ease="hold"/>
+      <key frame="286" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="344" value="-572" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="420" value="-602" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="482" value="0" ease="hold"/>
       <key frame="535" value="0" ease="spline" keySplines="0.43 0 0.52 1"/>
       <key frame="576" value="-150"/>
     </animate>
@@ -24,6 +32,10 @@
       <key frame="84" value="2.05" ease="hold"/>
       <key frame="216" value="2.05" ease="spline" keySplines="0.43 0 0.52 1"/>
       <key frame="235" value="1" ease="hold"/>
+      <key frame="286" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="344" value="3.07" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="420" value="3.26" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="482" value="1" ease="hold"/>
       <key frame="535" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
       <key frame="576" value="2.05"/>
     </animate>
@@ -33,6 +45,10 @@
       <key frame="84" value="2.05" ease="hold"/>
       <key frame="216" value="2.05" ease="spline" keySplines="0.43 0 0.52 1"/>
       <key frame="235" value="1" ease="hold"/>
+      <key frame="286" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="344" value="3.07" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="420" value="3.26" ease="spline" keySplines="0.43 0 0.52 1"/>
+      <key frame="482" value="1" ease="hold"/>
       <key frame="535" value="1" ease="spline" keySplines="0.43 0 0.52 1"/>
       <key frame="576" value="2.05"/>
     </animate>

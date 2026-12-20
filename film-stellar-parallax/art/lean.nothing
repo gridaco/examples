@@ -1,498 +1,953 @@
 <scene width="1672" height="941" frame-rate="24">
-  <!-- The head turns just far enough to catch the eyelash. The hair covers the cheek on the way back. -->
-  <group id="leans-in" translate-x="324" translate-y="553">
-    <animate attributeName="rotate" fill="freeze">
-      <key frame="0" value="-2" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="40" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="67" value="3" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="83" value="2" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="210" value="2" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="233" value="-1" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="249" value="-1" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="286" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="417" value="-3" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="475" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="565" value="3"/>
-    </animate>
-    <animate attributeName="translate-x" fill="freeze">
-      <key frame="0" value="314" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="54" value="329" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="83" value="350" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="216" value="350" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="228" value="326" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="254" value="319" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="311" value="323" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="454" value="310" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="568" value="347"/>
-    </animate>
-    <group translate-x="-324" translate-y="-553">
-      <group id="nape">
+  <!-- The light touches her thumb, her eye follows it, then the corner of her mouth gives her away. -->
+  <action id="blink" dur="8f">
+    <play begin="18f"/>
+    <play begin="237f" rate="2/3"/>
+    <play begin="314f" rate="8/9"/>
+    <play begin="394f" rate="2/3"/>
+    <play begin="486f" rate="4/5"/>
+  </action>
+  <group id="leans-in">
+    <!-- Turn from looking through the glass to a profile in the aisle. Tilt is a separate movement about the base of her skull. -->
+    <morph id="nightfall" min="0" max="1"/>
+    <morph id="reflection" min="0" max="1">
+      <animate attributeName="weight" fill="freeze">
+        <key frame="0" value="0" ease="hold"/>
+        <key frame="284" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="332" value="1" ease="hold"/>
+        <key frame="428" value="1" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="478" value="0"/>
+      </animate>
+    </morph>
+    <morph id="turn" min="0" max="1">
+      <animate attributeName="weight" fill="freeze">
+        <key frame="0" value="0.12" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="10" value="0.11" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="25" value="0.03" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="36" value="0.02" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="54" value="0.11" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="80" value="0.06" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="216" value="0.12" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="224" value="0.58" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="233" value="1" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="250" value="0.99" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="257" value="0.96" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="261" value="0.81" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="268" value="0.16" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="280" value="0.05" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="292" value="0.08" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="316" value="0.12" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="345" value="0.05" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="374" value="0.06" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="390" value="0.11" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="411" value="0.17" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="423" value="0.12" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="438" value="0.13" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="457" value="0.11" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="480" value="0.54" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="497" value="0.83" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="511" value="0.82" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="525" value="0.58" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="539" value="0.12" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="575" value="0.16"/>
+      </animate>
+    </morph>
+    <morph id="tilt" min="-1" max="1">
+      <animate attributeName="weight" fill="freeze">
+        <key frame="0" value="-0.19" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="12" value="-0.17" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="33" value="-0.39" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="51" value="-0.28" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="70" value="-0.17" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="216" value="0.17" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="225" value="0.53" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="235" value="0.73" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="241" value="0.83" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="251" value="0.89" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="261" value="0.29" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="277" value="-0.39" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="295" value="-0.28" ease="hold"/>
+        <key frame="314" value="-0.28" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="338" value="-0.44" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="373" value="-0.4" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="386" value="-0.32" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="399" value="-0.19" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="413" value="-0.39" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="428" value="-0.32" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="437" value="-0.18" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="448" value="-0.25" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="462" value="-0.17" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="491" value="0.38" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="508" value="0.26" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="531" value="-0.13" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="544" value="-0.33" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="575" value="-0.23"/>
+      </animate>
+    </morph>
+    <morph id="lean" min="0" max="1">
+      <animate attributeName="weight" fill="freeze">
+        <key frame="0" value="0.06" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="24" value="0.27" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="55" value="0.51" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="84" value="0.82" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="216" value="0.68" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="230" value="0.28" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="241" value="0.21" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="252" value="0.1" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="275" value="0.16" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="324" value="0.01" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="370" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="385" value="0.01" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="413" value="0.13" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="428" value="0.12" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="441" value="0.08" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="460" value="0.03" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="490" value="0.25" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="513" value="0.39" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="548" value="0.57" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="575" value="0.84"/>
+      </animate>
+    </morph>
+    <morph id="eyelid" min="0" max="1">
+      <animate attributeName="weight" fill="freeze" action="blink">
+        <key frame="0" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="2" value="1" ease="hold"/>
+        <key frame="4" value="1" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="8" value="0"/>
+      </animate>
+    </morph>
+    <morph id="look-up" min="-1" max="1">
+      <animate attributeName="weight" fill="freeze">
+        <key frame="0" value="0.25" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="7" value="0.3" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="12" value="1" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="39" value="0.93" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="46" value="0.28" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="77" value="0.52" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="216" value="0.1" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="228" value="-0.65" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="235" value="-0.7" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="248" value="-0.53" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="253" value="0.69" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="265" value="0.99" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="303" value="1" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="475" value="0.95" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="479" value="-0.93" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="512" value="-0.6" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="516" value="0.86" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="543" value="0.7" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="570" value="0.84"/>
+      </animate>
+    </morph>
+    <morph id="grin" min="0" max="1">
+      <animate attributeName="weight" fill="freeze">
+        <key frame="0" value="0.05" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="34" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="220" value="0.01" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="228" value="0.11" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="237" value="0.73" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="244" value="1" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="254" value="0.91" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="274" value="0.33" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="302" value="0.1" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="452" value="0.06" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="504" value="0.4" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="555" value="0.05"/>
+      </animate>
+    </morph>
+    <morph id="brow" min="0" max="1">
+      <animate attributeName="weight" fill="freeze">
+        <key frame="0" value="0.4" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="36" value="0.18" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="216" value="0.12" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="230" value="0.19" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="237" value="0.68" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="244" value="0.45" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="252" value="0.63" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="261" value="0.96" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="273" value="0.36" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="297" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="464" value="0.12" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="485" value="0.58" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="515" value="0.4" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="539" value="0.23"/>
+      </animate>
+    </morph>
+    <morph id="fringe" min="-1" max="1">
+      <animate attributeName="weight" fill="freeze">
+        <key frame="0" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="18" value="0.24" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="36" value="-0.4" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="49" value="0.14" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="66" value="-0.17" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="216" value="0.23" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="224" value="-0.83" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="234" value="-0.13" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="243" value="0.77" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="251" value="0.15" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="261" value="-0.52" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="273" value="-0.77" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="285" value="0.33" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="309" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="319" value="0.3" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="340" value="-0.41" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="373" value="0.13" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="395" value="0.02" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="409" value="-0.5" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="424" value="0.46" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="440" value="0.72" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="454" value="-0.31" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="468" value="0.66" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="486" value="-0.62" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="501" value="0.5" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="513" value="0.13" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="535" value="-0.32" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="553" value="0.16" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="575" value="-0.46"/>
+      </animate>
+    </morph>
+    <morph id="passing-lamp" min="0" max="1">
+      <animate attributeName="weight" fill="freeze">
+        <key frame="0" value="0" ease="hold"/>
+        <key frame="206" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="253" value="1" ease="hold"/>
+        <key frame="363" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="418" value="1" ease="hold"/>
+        <key frame="499" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="556" value="1"/>
+      </animate>
+    </morph>
+    <morph id="face-reveal">
+      <drive morph="turn" weight-at="0 0.18 0.23 0.28 1" weight="0 0 0.85 1 1"/>
+    </morph>
+    <morph id="lips">
+      <drive morph="turn" weight-at="0 0.26 0.34 0.46 1" weight="0 0 0.84 1 1"/>
+    </morph>
+    <!-- The foot of the neck stays inside the wool. Only the top is carried around by the jaw. -->
+    <group id="collar-root">
+      <morph-target morph="lean" translate-x="16" translate-y="-7"/>
+      <morph-target morph="tilt" translate-x="4" translate-y="21"/>
+    </group>
+    <shape>
+      <path d="M260 700 L294 539 L315 408 L454 447 L416 526 Q400 602 454 669 L407 715Z">
+        <skin bones="collar-root skull" weights="1 0  0.65 0.35  0 1  0 1  0 1  0.7 0.3  1 0  1 0"/>
+      </path>
+      <fill><paint><gradient type="linear" x1="333" y1="503" x2="427" y2="604" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#491D3EFF"/>
+        <stop offset="0.65" stop-color="#913347FF"/>
+        <stop offset="1" stop-color="#BA4C41FF"/>
+      </gradient></paint></fill>
+    </shape>
+    <shape>
+      <path d="M342 499 L432 464 L415 531 Q398 550 350 591Z">
+        <skin bones="collar-root skull" weights="0 1  0 1  0.12 0.88  0.27 0.73  0.68 0.32"/>
+      </path>
+      <fill><paint><solid color="#471C3CFF"/></paint></fill>
+    </shape>
+    <group id="skull" pivot-x="345" pivot-y="491">
+      <morph-target morph="lean" translate-x="35" translate-y="-9"/>
+      <morph-target morph="tilt" rotate="24" translate-y="32" translate-x="-8"/>
+      <morph-target morph="turn" translate-x="14" translate-y="1"/>
+      <group id="features">
         <shape>
-          <path d="M352 547 L466 495 L478 559 C455 583 448 622 403 640 L340 619 Z">
-            <animate attributeName="d" fill="freeze">
-              <key frame="0" value="M352 547 L466 495 L478 559 C455 583 448 622 403 640 L340 619 Z" ease="hold"/>
-              <key frame="219" value="M352 547 L466 495 L478 559 C455 583 448 622 403 640 L340 619 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="230" value="M343 573 L461 527 L470 611 C449 631 440 660 404 673 L340 650 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="236" value="M339 578 L434 527 L451 609 C431 634 420 657 394 674 L331 647 Z" ease="hold"/>
-              <key frame="249" value="M339 578 L434 527 L451 609 C431 634 420 657 394 674 L331 647 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="261" value="M343 573 L461 527 L470 611 C449 631 440 660 404 673 L340 650 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="276" value="M352 547 L466 495 L478 559 C455 583 448 622 403 640 L340 619 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="345" value="M352 547 L466 495 L478 559 C455 583 448 622 403 640 L340 619 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="457" value="M352 547 L466 495 L478 559 C455 583 448 622 403 640 L340 619 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="576" value="M352 547 L466 495 L478 559 C455 583 448 622 403 640 L340 619 Z"/>
-            </animate>
+          <path d="M271 342 Q421 181 515 284 Q549 310 555 342 Q558 357 556 372 L554 386 L551 407 Q549 419 546 428 L541 441 Q539 447 535 453 Q530 462 527 465 Q523 471 517 476 Q506 488 496 493 Q483 502 455 512 Q432 521 417 520 Q375 523 312 492Z">
+            <morph-target morph="turn" at="0.5" d="M271 342 Q421 184 526 278 Q551 303 559 350 Q560 365 557 380 L557 388 L567 415 Q570 421 564 425 L554 431 Q553 446 555 455 Q555 460 551 463 Q551 472 546 476 Q540 486 538 496 Q530 521 503 523 Q475 525 451 520 Q379 507 313 483Z"/>
+            <morph-target morph="turn" d="M271 342 Q427 185 519 273 Q541 294 551 332 Q557 351 552 371 L551 384 L582 413 Q589 420 581 424 L557 431 Q552 442 559 451 Q562 457 557 462 Q561 471 554 476 Q546 482 547 494 Q552 522 521 528 Q493 532 468 522 Q397 505 321 468Z"/>
           </path>
-          <fill><paint><solid color="#CB633EFF"/></paint></fill>
+          <fill><paint><solid color="#D45943FF"/></paint></fill>
         </shape>
-      </group>
-      <group id="cheek-in-light">
-        <shape>
-          <path d="M337 376 Q477 292 552 384 Q573 463 539 520 Q509 575 466 579 Q409 587 368 555 Z">
-            <animate attributeName="d" fill="freeze">
-              <key frame="0" value="M337 376 Q477 292 552 384 Q573 463 539 520 Q509 575 466 579 Q409 587 368 555 Z" ease="hold"/>
-              <key frame="219" value="M337 376 Q477 292 552 384 Q573 463 539 520 Q509 575 466 579 Q409 587 368 555 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="230" value="M342 400 Q471 364 585 477 Q575 511 536 562 Q522 627 459 642 Q420 637 379 598 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="236" value="M342 395 Q479 368 591 439 Q588 492 546 562 Q515 616 460 640 Q423 638 370 585 Z" ease="hold"/>
-              <key frame="249" value="M342 395 Q479 368 591 439 Q588 492 546 562 Q515 616 460 640 Q423 638 370 585 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="261" value="M342 400 Q471 364 585 477 Q575 511 536 562 Q522 627 459 642 Q420 637 379 598 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="276" value="M337 376 Q477 292 552 384 Q573 463 539 520 Q509 575 466 579 Q409 587 368 555 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="345" value="M337 376 Q477 292 552 384 Q573 463 539 520 Q509 575 466 579 Q409 587 368 555 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="457" value="M337 376 Q477 292 552 384 Q573 463 539 520 Q509 575 466 579 Q409 587 368 555 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="576" value="M337 376 Q477 292 552 384 Q573 463 539 520 Q509 575 466 579 Q409 587 368 555 Z"/>
-            </animate>
-          </path>
-          <fill><paint><solid color="#F69C66FF"/></paint></fill>
-        </shape>
-        <shape>
-          <path d="M508 392 Q558 384 556 443 C556 499 523 559 467 579 Q492 562 508 392 Z">
-            <animate attributeName="d" fill="freeze">
-              <key frame="0" value="M508 392 Q558 384 556 443 C556 499 523 559 467 579 Q492 562 508 392 Z" ease="hold"/>
-              <key frame="219" value="M508 392 Q558 384 556 443 C556 499 523 559 467 579 Q492 562 508 392 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="230" value="M524 485 Q575 463 560 530 C520 581 529 624 459 642 Q483 624 524 485 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="236" value="M535 440 Q593 442 578 493 C558 556 511 637 460 640 Q487 608 535 440 Z" ease="hold"/>
-              <key frame="249" value="M535 440 Q593 442 578 493 C558 556 511 637 460 640 Q487 608 535 440 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="261" value="M524 485 Q575 463 560 530 C520 581 529 624 459 642 Q483 624 524 485 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="276" value="M508 392 Q558 384 556 443 C556 499 523 559 467 579 Q492 562 508 392 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="345" value="M508 392 Q558 384 556 443 C556 499 523 559 467 579 Q492 562 508 392 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="457" value="M508 392 Q558 384 556 443 C556 499 523 559 467 579 Q492 562 508 392 Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="576" value="M508 392 Q558 384 556 443 C556 499 523 559 467 579 Q492 562 508 392 Z"/>
-            </animate>
-          </path>
-          <fill><paint><solid color="#FFB772FF"/></paint></fill>
-        </shape>
-        <group id="turn-to-the-aisle" opacity="0">
-          <animate attributeName="opacity" fill="freeze">
-            <key frame="0" value="0" ease="hold"/>
-            <key frame="231" value="0" ease="hold"/>
-            <key frame="232" value="1" ease="hold"/>
-            <key frame="257" value="1" ease="hold"/>
-            <key frame="258" value="0"/>
-          </animate>
-          <shape>
-            <path d="M524 554 Q530 562 534 565 C542 572 529 578 523 578 L517 573Z">
-              <animate attributeName="d" fill="freeze">
-                <key frame="0" value="M524 554 Q530 562 534 565 C542 572 529 578 523 578 L517 573Z" ease="hold"/>
-                <key frame="232" value="M524 554 Q530 562 534 565 C542 572 529 578 523 578 L517 573Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-                <key frame="236" value="M524 551 Q540 568 553 576 C563 585 541 598 518 599 L506 583Z" ease="hold"/>
-                <key frame="249" value="M524 551 Q540 568 553 576 C563 585 541 598 518 599 L506 583Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-                <key frame="257" value="M524 554 Q530 562 534 565 C542 572 529 578 523 578 L517 573Z"/>
-              </animate>
-            </path>
-            <fill><paint><solid color="#EF8958FF"/></paint></fill>
-          </shape>
-          <shape>
-            <path d="M509 569 Q520 564 528 567">
-              <animate attributeName="d" fill="freeze">
-                <key frame="0" value="M509 569 Q520 564 528 567" ease="hold"/>
-                <key frame="232" value="M509 569 Q520 564 528 567" ease="spline" keySplines="0.38 0 0.35 1"/>
-                <key frame="236" value="M478 580 Q509 552 533 575" ease="hold"/>
-                <key frame="249" value="M478 580 Q509 552 533 575" ease="spline" keySplines="0.38 0 0.35 1"/>
-                <key frame="257" value="M509 569 Q520 564 528 567"/>
-              </animate>
-            </path>
-            <stroke stroke-width="54" stroke-profile-widths="0.12 1 0.95 0.18">
-              <brush type="stretch" href="brushes/wash.png"/>
-              <paint><solid color="#FF674B95"/></paint>
-            </stroke>
-          </shape>
-          <shape>
-            <path d="M552 520 Q557 513 562 513 L565 515">
-              <animate attributeName="d" fill="freeze">
-                <key frame="0" value="M552 520 Q557 513 562 513 L565 515" ease="hold"/>
-                <key frame="232" value="M552 520 Q557 513 562 513 L565 515" ease="spline" keySplines="0.38 0 0.35 1"/>
-                <key frame="236" value="M530 519 Q551 503 565 500 L571 505" ease="hold"/>
-                <key frame="249" value="M530 519 Q551 503 565 500 L571 505" ease="spline" keySplines="0.38 0 0.35 1"/>
-                <key frame="257" value="M552 520 Q557 513 562 513 L565 515"/>
-              </animate>
-            </path>
-            <stroke stroke-width="9" stroke-profile-widths="0.20 0.8 1 0.42">
-              <brush type="stretch" href="brushes/filbert.png"/>
-              <paint><solid color="#602C37FF"/></paint>
-            </stroke>
-          </shape>
-          <shape>
-            <path d="M520 551 C521 546 526 542 530 547 Q531 554 546 558 Q534 562 528 558 Q524 557 520 551Z">
-              <animate attributeName="d" fill="freeze">
-                <key frame="0" value="M520 551 C521 546 526 542 530 547 Q531 554 546 558 Q534 562 528 558 Q524 557 520 551Z" ease="hold"/>
-                <key frame="232" value="M520 551 C521 546 526 542 530 547 Q531 554 546 558 Q534 562 528 558 Q524 557 520 551Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-                <key frame="236" value="M513 559 C533 535 555 530 555 553 Q561 557 568 554 Q556 562 548 557 Q541 543 513 559Z" ease="hold"/>
-                <key frame="249" value="M513 559 C533 535 555 530 555 553 Q561 557 568 554 Q556 562 548 557 Q541 543 513 559Z" ease="spline" keySplines="0.38 0 0.35 1"/>
-                <key frame="257" value="M520 551 C521 546 526 542 530 547 Q531 554 546 558 Q534 562 528 558 Q524 557 520 551Z"/>
-              </animate>
-            </path>
-            <fill><paint><solid color="#121734FF"/></paint></fill>
-          </shape>
-          <shape>
-            <path d="M523 552 l-1 -2 M526 549 l-1 -2">
-              <animate attributeName="d" fill="freeze">
-                <key frame="0" value="M523 552 l-1 -2 M526 549 l-1 -2" ease="hold"/>
-                <key frame="232" value="M523 552 l-1 -2 M526 549 l-1 -2" ease="spline" keySplines="0.38 0 0.35 1"/>
-                <key frame="236" value="M519 555 l-5 -4 M524 551 l-4 -5" ease="hold"/>
-                <key frame="249" value="M519 555 l-5 -4 M524 551 l-4 -5" ease="spline" keySplines="0.38 0 0.35 1"/>
-                <key frame="257" value="M523 552 l-1 -2 M526 549 l-1 -2"/>
-              </animate>
-            </path>
-            <stroke stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#121734FF"/></paint></stroke>
-          </shape>
-          <group id="hint-of-a-smile" translate-x="516" translate-y="587">
-            <animate attributeName="translate-x" fill="freeze">
-              <key frame="0" value="516" ease="hold"/>
-              <key frame="232" value="516" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="236" value="498" ease="hold"/>
-              <key frame="249" value="498" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="257" value="516"/>
-            </animate>
-            <animate attributeName="translate-y" fill="freeze">
-              <key frame="0" value="587" ease="hold"/>
-              <key frame="232" value="587" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="236" value="595" ease="hold"/>
-              <key frame="249" value="595" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="257" value="587"/>
-            </animate>
-            <animate attributeName="scale-x" fill="freeze">
-              <key frame="0" value="0.36" ease="hold"/>
-              <key frame="232" value="0.36" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="236" value="1" ease="hold"/>
-              <key frame="249" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="257" value="0.36"/>
-            </animate>
-            <animate attributeName="scale-y" fill="freeze">
-              <key frame="0" value="0.58" ease="hold"/>
-              <key frame="232" value="0.58" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="236" value="1" ease="hold"/>
-              <key frame="249" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="257" value="0.58"/>
-            </animate>
+        <group id="the-cheek">
+          <mask type="geometry">
             <shape>
-              <path d="M1 0 Q-2 15 12 18"/>
-              <stroke stroke-width="7" stroke-profile-widths="0.44 1 0.75">
-                <brush type="stretch" href="brushes/filbert.png"/>
-                <paint><solid color="#843D3FFF"/></paint>
+              <path d="M271 342 Q421 181 515 284 Q549 310 555 342 Q558 357 556 372 L554 386 L551 407 Q549 419 546 428 L541 441 Q539 447 535 453 Q530 462 527 465 Q523 471 517 476 Q506 488 496 493 Q483 502 455 512 Q432 521 417 520 Q375 523 312 492Z">
+                <morph-target morph="turn" at="0.5" d="M271 342 Q421 184 526 278 Q551 303 559 350 Q560 365 557 380 L557 388 L567 415 Q570 421 564 425 L554 431 Q553 446 555 455 Q555 460 551 463 Q551 472 546 476 Q540 486 538 496 Q530 521 503 523 Q475 525 451 520 Q379 507 313 483Z"/>
+                <morph-target morph="turn" d="M271 342 Q427 185 519 273 Q541 294 551 332 Q557 351 552 371 L551 384 L582 413 Q589 420 581 424 L557 431 Q552 442 559 451 Q562 457 557 462 Q561 471 554 476 Q546 482 547 494 Q552 522 521 528 Q493 532 468 522 Q397 505 321 468Z"/>
+              </path>
+            </shape>
+          </mask>
+          <shape>
+            <path d="M267 167 L620 180 L601 579 L237 579 Z"/>
+            <fill><paint><gradient type="linear" x1="370" y1="493" x2="555" y2="339" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#9D3E4EFF"/>
+              <stop offset="0.51" stop-color="#E8704CFF"/>
+              <stop offset="1" stop-color="#FFAB65FF"/>
+            </gradient></paint></fill>
+          </shape>
+          <shape>
+            <path d="M558 245 Q549 370 520 431 L461 508 Q493 539 513 553 L622 568 L623 251Z">
+              <morph-target morph="turn" at="0.5" d="M543 248 Q527 360 495 422 L426 493 Q462 515 508 532 L622 568 L623 251Z"/>
+              <morph-target morph="turn" d="M523 259 Q505 356 476 411 L407 493 Q491 506 508 536 L622 568 L623 251Z"/>
+            </path>
+            <fill><paint><solid color="#FFBB70FF"/></paint></fill>
+          </shape>
+          <shape>
+            <path d="M504 479 L537 411 L555 324">
+              <morph-target morph="turn" d="M430 489 L522 386 L561 311"/>
+            </path>
+            <stroke stroke-width="67" stroke-profile-widths="0.47 1 0.89 0.16">
+              <brush type="stretch" href="brushes/wash.png"/>
+              <paint><solid color="#FFAC59FF"/></paint>
+            </stroke>
+          </shape>
+          <shape>
+            <path d="M533 262 L576 299 L545 395 L514 428 L516 364 L496 391 L484 345Z">
+              <morph-target morph="turn" d="M510 220 L537 283 L484 337 L459 389 L458 318 L424 381 L366 332Z"/>
+            </path>
+            <fill><paint><solid color="#BF4C40B8"/></paint></fill>
+          </shape>
+          <shape>
+            <path d="M537 395 L525 435 L468 502">
+              <morph-target morph="turn" d="M484 355 L431 423 L405 484"/>
+            </path>
+            <stroke stroke-width="45" stroke-profile-widths="0.47 1 0.89 0.16">
+              <brush type="stretch" href="brushes/drag.png"/>
+              <paint><solid color="#C34D42C3"/></paint>
+            </stroke>
+          </shape>
+          <shape>
+            <path d="M382 378 L473 411 L446 494 Q429 509 406 517 L315 515Z">
+              <morph-target morph="turn" d="M327 389 L394 414 L414 459 Q442 498 491 548 L321 508Z"/>
+            </path>
+            <fill><paint><solid color="#AB3E48B1"/></paint></fill>
+          </shape>
+          <shape>
+            <path d="M445 522 Q520 505 542 442">
+              <morph-target morph="turn" at="0.5" d="M445 519 Q522 538 538 499"/>
+              <morph-target morph="turn" d="M453 513 Q537 559 549 491"/>
+            </path>
+            <stroke stroke-width="20" stroke-profile-widths="0.47 1 0.89 0.16">
+              <brush type="stretch" href="brushes/filbert.png"/>
+              <paint><solid color="#D26347FF"/></paint>
+            </stroke>
+          </shape>
+          <group id="warming-up" translate-x="55" translate-y="14" pivot-x="480" pivot-y="434" scale-x="0.32">
+            <morph-target morph="turn" translate-x="0" translate-y="0" scale-x="1"/>
+            <morph-target morph="grin" translate-y="5" scale-y="1.11"/>
+            <shape>
+              <path d="M429 435 Q493 435 539 417"/>
+              <stroke stroke-width="66" stroke-profile-widths="0.07 0.8 1 0.44 0.05">
+                <brush type="stretch" href="brushes/scumble.png"/>
+                <paint><solid color="#F26045DE"/></paint>
               </stroke>
             </shape>
             <shape>
-              <circle r="2.3" offset-x="0" offset-y="0"/>
-              <fill><paint><solid color="#673346FF"/></paint></fill>
+              <path d="M455 425 L517 418"/>
+              <stroke stroke-width="34" stroke-profile-widths="0.15 1 0.5">
+                <brush type="stretch" href="brushes/drag.png"/>
+                <paint><solid color="#FF7150BE"/></paint>
+              </stroke>
+            </shape>
+            <shape>
+              <ellipse offset-x="488" offset-y="417" rx="3.3" ry="2.6"/>
+              <fill><paint><solid color="#933043FF"/></paint></fill>
+            </shape>
+            <shape>
+              <ellipse offset-x="478" offset-y="423" rx="2.1" ry="1.6"/>
+              <fill><paint><solid color="#A53D41FF"/></paint></fill>
+            </shape>
+          </group>
+          <group id="nose-plane" opacity="0">
+            <morph-target morph="face-reveal" opacity="1"/>
+            <shape>
+              <path d="M544 425 Q560 421 562 406 L580 429 L552 440Z">
+                <morph-target morph="turn" d="M535 426 Q564 428 581 414 L596 428 L555 434Z"/>
+              </path>
+              <fill><paint><solid color="#DB6040FF"/></paint></fill>
+            </shape>
+            <shape>
+              <path d="M541 405 L571 426">
+                <morph-target morph="turn" d="M549 388 L583 416"/>
+              </path>
+              <stroke stroke-width="14" stroke-profile-widths="0.2 1 0.7 0.04">
+                <brush type="stretch" href="brushes/filbert.png"/>
+                <paint><solid color="#FFE190FF"/></paint>
+              </stroke>
+            </shape>
+            <shape>
+              <path d="M543 432 Q550 430 555 434 L550 435Z">
+                <morph-target morph="turn" d="M541 428 Q544 426 550 430 L548 431Z"/>
+              </path>
+              <fill><paint><solid color="#943448FF"/></paint></fill>
+            </shape>
+          </group>
+          <group id="look" translate-x="43" translate-y="1" pivot-x="522" pivot-y="380" scale-x="0.06" opacity="0">
+            <morph-target morph="turn" at="0.18" translate-x="53" translate-y="1" scale-x="0.38" scale-y="0.7"/>
+            <morph-target morph="turn" at="0.24" translate-x="41" translate-y="1" scale-x="0.45" scale-y="0.8"/>
+            <morph-target morph="turn" at="0.33" translate-x="29" translate-y="1" scale-x="0.51" scale-y="0.84"/>
+            <morph-target morph="turn" at="0.39" translate-x="23" translate-y="1" scale-x="0.54" scale-y="0.84"/>
+            <morph-target morph="turn" at="0.62" translate-x="15" translate-y="1" scale-x="0.79" scale-y="0.97"/>
+            <morph-target morph="turn" translate-x="0" translate-y="0" scale-x="1" scale-y="1"/>
+            <morph-target morph="face-reveal" opacity="1"/>
+            <group id="eyebrow" pivot-x="517" pivot-y="345">
+              <morph-target morph="brow" translate-y="-10" rotate="8"/>
+              <morph-target morph="eyelid" translate-y="6"/>
+              <shape>
+                <path d="M494 347 C512 331 533 329 545 342 Q549 347 546 350 C524 337 511 344 494 347Z"/>
+                <fill><paint><solid color="#41192CFF"/></paint></fill>
+              </shape>
+              <shape>
+                <path d="M493 347 Q519 330 544 343"/>
+                <stroke stroke-width="8" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
+                  <brush type="stretch" href="brushes/drag.png"/>
+                  <paint><solid color="#3A1933FF"/></paint>
+                </stroke>
+              </shape>
+            </group>
+            <group id="lid-shadow">
+              <morph-target morph="eyelid" opacity="0.35"/>
+              <shape>
+                <path d="M490 377 Q511 350 545 363 L539 385 Q532 371 490 377Z"/>
+                <fill><paint><solid color="#91344783"/></paint></fill>
+              </shape>
+            </group>
+            <group id="pupil-window">
+              <mask type="geometry">
+                <shape>
+                  <path d="M501 380 Q522 359 540 379 Q536 394 517 389 Q510 387 501 380Z">
+                    <morph-target morph="eyelid" d="M501 380 Q516 393 540 383 Q535 387 517 387 Q510 386 501 380Z"/>
+                  </path>
+                </shape>
+              </mask>
+              <shape>
+                <path d="M482 349 L552 360 L546 411 L485 411Z"/>
+                <fill><paint><solid color="#FFE6AEFF"/></paint></fill>
+              </shape>
+              <group id="iris">
+                <morph-target morph="look-up" translate-y="-5" translate-x="1"/>
+                <morph-target morph="look-up" at="0.5" translate-y="-3.3" translate-x="3.1"/>
+                <shape>
+                  <ellipse offset-x="529" offset-y="379" rx="9.5" ry="12.4"/>
+                  <fill><paint><solid color="#11132EFF"/></paint></fill>
+                </shape>
+              </group>
+              <group id="glint">
+                <morph-target morph="look-up" translate-y="-2.1" translate-x="1.5"/>
+                <morph-target morph="look-up" at="0.5" translate-y="-1.8" translate-x="3"/>
+                <morph-target morph="eyelid" opacity="0"/>
+                <shape>
+                  <ellipse offset-x="532" offset-y="376.8" rx="2.2" ry="2.3"/>
+                  <fill><paint><solid color="#FFF6C9FF"/></paint></fill>
+                </shape>
+              </group>
+            </group>
+            <shape>
+              <path d="M501 380 Q512 367 522 367 Q534 366 548 377 Q543 381 538 381 Q523 365 501 380Z">
+                <morph-target morph="eyelid" d="M501 380 Q510 386 518 386 Q535 387 548 378 Q543 391 529 392 Q513 393 501 380Z"/>
+              </path>
+              <fill><paint><solid color="#160F29FF"/></paint></fill>
+            </shape>
+            <shape>
+              <path d="M494 377 Q520 367 539 376 L547 379">
+                <morph-target morph="eyelid" d="M494 377 Q516 394 540 385 L547 381"/>
+              </path>
+              <stroke stroke-width="7" stroke-profile-widths="0.2 1 0.7 0.04">
+                <brush type="stretch" href="brushes/filbert.png"/>
+                <paint><solid color="#170F28FF"/></paint>
+              </stroke>
+            </shape>
+            <group id="little-crease">
+              <morph-target morph="grin" translate-y="-4"/>
+              <shape>
+                <path d="M499 392 Q507 397 514 397"/>
+                <stroke stroke-width="4" stroke-profile-widths="0.12 1 0.67 0.05">
+                  <brush type="stretch" href="brushes/drag.png"/>
+                  <paint><solid color="#A73B3BFF"/></paint>
+                </stroke>
+              </shape>
+            </group>
+          </group>
+          <group id="mouth" translate-x="5" translate-y="-2" pivot-x="550" pivot-y="462" scale-x="0.02" opacity="0">
+            <morph-target morph="turn" at="0.29" translate-x="9" translate-y="-2" scale-x="0.4"/>
+            <morph-target morph="turn" at="0.5" translate-x="-1" translate-y="0" scale-x="0.63"/>
+            <morph-target morph="turn" translate-x="0" translate-y="0" scale-x="1"/>
+            <morph-target morph="lips" opacity="1"/>
+            <shape>
+              <path d="M534 463 L560 455 L559 465 Q549 466 534 463Z">
+                <morph-target morph="grin" d="M516 452 L561 453 L559 466 Q537 464 516 452Z"/>
+              </path>
+              <fill><paint><solid color="#A83938FF"/></paint></fill>
+            </shape>
+            <shape>
+              <path d="M536 462 Q549 459 563 460 L562 465 Q550 464 536 462Z">
+                <morph-target morph="grin" d="M516 451 Q535 460 562 457 L560 462 Q534 464 516 451Z"/>
+              </path>
+              <fill><paint><solid color="#48192FFF"/></paint></fill>
+            </shape>
+            <shape>
+              <path d="M535 462 Q545 459 567 461">
+                <morph-target morph="grin" d="M516 450 Q536 464 567 459"/>
+              </path>
+              <stroke stroke-width="6" stroke-profile-widths="0.4 1 0.67">
+                <brush type="stretch" href="brushes/filbert.png"/>
+                <paint><solid color="#42152DFF"/></paint>
+              </stroke>
+            </shape>
+            <shape>
+              <path d="M548 473 L559 470">
+                <morph-target morph="grin" d="M547 471 L555 471"/>
+              </path>
+              <stroke stroke-width="6" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
+                <brush type="stretch" href="brushes/drag.png"/>
+                <paint><solid color="#FFE1A4FF"/></paint>
+              </stroke>
+            </shape>
+          </group>
+          <group translate-x="1150" translate-y="0" opacity="0.22">
+            <morph-target morph="passing-lamp" translate-x="-200"/>
+            <shape>
+              <path d="M-93 22 L148 22 L-138 920 L-401 920Z"/>
+              <fill><paint><solid color="#FFDE7127"/></paint></fill>
+            </shape>
+            <shape>
+              <path d="M148 22 L-138 920"/>
+              <stroke stroke-width="75" stroke-profile-widths="0.8 0.91 1 0.63">
+                <brush type="stretch" href="brushes/drag.png"/>
+                <paint><solid color="#FFD77FFF"/></paint>
+              </stroke>
+            </shape>
+          </group>
+          <group id="far-side" opacity="0">
+            <morph-target morph="reflection" opacity="1"/>
+            <shape>
+              <path d="M166 151 L608 123 L666 684 L139 656Z"/>
+              <fill><paint><gradient type="linear" x1="493" y1="356" x2="561" y2="447" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#131335D6"/>
+                <stop offset="1" stop-color="#30183881"/>
+              </gradient></paint></fill>
+            </shape>
+            <shape>
+              <path d="M536 343 Q555 393 528 463"/>
+              <stroke stroke-width="34" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
+                <brush type="stretch" href="brushes/drag.png"/>
+                <paint><solid color="#B363609B"/></paint>
+              </stroke>
             </shape>
           </group>
         </group>
-        <group id="just-a-lash" opacity="0">
-          <animate attributeName="opacity" fill="freeze">
-            <key frame="0" value="0" ease="hold"/>
-            <key frame="227" value="0" ease="hold"/>
-            <key frame="228" value="1" ease="hold"/>
-            <key frame="232" value="0" ease="hold"/>
-            <key frame="257" value="0" ease="hold"/>
-            <key frame="258" value="1" ease="hold"/>
-            <key frame="265" value="0"/>
-          </animate>
+        <shape>
+          <path d="M531 307 Q561 339 555 385 Q552 401 549 417">
+              <morph-target morph="turn" at="0.5" d="M534 299 Q562 338 557 387 Q557 394 568 416"/>
+            <morph-target morph="turn" d="M529 284 Q555 331 552 384 Q557 392 582 416"/>
+          </path>
+          <stroke stroke-width="8" stroke-profile-widths="0.05 0.54 1 0.52 0.07">
+            <brush type="stretch" href="brushes/drag.png"/>
+            <paint><solid color="#FFD674FF"/></paint>
+          </stroke>
+        </shape>
+        <shape>
+          <path d="M518 476 Q488 502 451 513">
+            <morph-target morph="turn" at="0.5" d="M540 486 Q533 520 502 520"/>
+            <morph-target morph="turn" d="M548 482 Q550 521 519 525"/>
+          </path>
+          <stroke stroke-width="6" stroke-profile-widths="0.07 0.72 1 0.36">
+            <brush type="stretch" href="brushes/drag.png"/>
+            <paint><solid color="#FB9D67FF"/></paint>
+          </stroke>
+        </shape>
+      </group>
+      <group id="bob">
+        <shape>
+          <path d="M91 455 Q86 366 139 301 C211 182 305 156 389 172 Q474 178 507 249 C554 259 592 305 566 370 L547 347 Q553 408 530 440 L517 483 Q496 541 442 561 L389 582 Q329 586 287 601 Q206 619 144 584 L129 570 Q151 576 167 565 Q96 578 41 514 Q94 530 112 492 L83 497Z">
+            <morph-target morph="turn" at="0.5" d="M92 427 Q89 346 159 279 C236 183 319 146 408 172 Q473 181 504 240 C554 249 581 281 572 352 L544 322 Q533 362 459 384 L440 449 Q422 532 368 570 L335 598 Q298 586 267 593 Q204 608 161 589 L122 563 Q137 563 144 546 Q78 545 39 480 Q82 500 99 475 L70 473Z"/>
+            <morph-target morph="turn" d="M100 416 Q111 320 168 263 C239 174 319 135 408 173 Q477 184 494 238 C539 234 565 277 563 328 L528 300 Q514 314 432 366 L385 436 Q387 516 322 570 L281 604 Q258 595 233 588 Q161 595 132 564 L99 527 Q122 534 127 521 Q66 513 44 452 Q82 468 99 448 L74 447Z"/>
+          </path>
+          <fill><paint><solid color="#0C1029FF"/></paint></fill>
+        </shape>
+        <group id="glass-blue">
+          <mask type="geometry">
+            <shape>
+              <path d="M91 455 Q86 366 139 301 C211 182 305 156 389 172 Q474 178 507 249 C554 259 592 305 566 370 L547 347 Q553 408 530 440 L517 483 Q496 541 442 561 L389 582 Q329 586 287 601 Q206 619 144 584 L129 570 Q151 576 167 565 Q96 578 41 514 Q94 530 112 492 L83 497Z">
+                <morph-target morph="turn" at="0.5" d="M92 427 Q89 346 159 279 C236 183 319 146 408 172 Q473 181 504 240 C554 249 581 281 572 352 L544 322 Q533 362 459 384 L440 449 Q422 532 368 570 L335 598 Q298 586 267 593 Q204 608 161 589 L122 563 Q137 563 144 546 Q78 545 39 480 Q82 500 99 475 L70 473Z"/>
+                <morph-target morph="turn" d="M100 416 Q111 320 168 263 C239 174 319 135 408 173 Q477 184 494 238 C539 234 565 277 563 328 L528 300 Q514 314 432 366 L385 436 Q387 516 322 570 L281 604 Q258 595 233 588 Q161 595 132 564 L99 527 Q122 534 127 521 Q66 513 44 452 Q82 468 99 448 L74 447Z"/>
+              </path>
+            </shape>
+          </mask>
           <shape>
-            <path d="M528 539 Q526 557 544 560 Q520 566 518 547Z"/>
-            <fill><paint><solid color="#121734FF"/></paint></fill>
-          </shape>
-        </group>
-        <group id="gold-stud" translate-x="518" translate-y="523">
-          <animate attributeName="translate-x" fill="freeze">
-            <key frame="0" value="518" ease="hold"/>
-            <key frame="219" value="518" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="230" value="490" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="236" value="453" ease="hold"/>
-            <key frame="249" value="453" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="261" value="490" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="276" value="518" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="345" value="518" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="457" value="518" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="576" value="518"/>
-          </animate>
-          <animate attributeName="translate-y" fill="freeze">
-            <key frame="0" value="523" ease="hold"/>
-            <key frame="219" value="523" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="230" value="601" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="236" value="590" ease="hold"/>
-            <key frame="249" value="590" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="261" value="601" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="276" value="523" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="345" value="523" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="457" value="523" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="576" value="523"/>
-          </animate>
-          <animate attributeName="rotate" fill="freeze">
-            <key frame="0" value="-7" ease="hold"/>
-            <key frame="219" value="-7" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="230" value="8" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="236" value="13" ease="hold"/>
-            <key frame="249" value="13" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="261" value="8" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="276" value="-7" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="345" value="-7" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="457" value="-7" ease="spline" keySplines="0.38 0 0.35 1"/>
-            <key frame="576" value="-7"/>
-          </animate>
-          <shape>
-            <path d="M-20 3 Q-24 -42 -3 -66 C18 -90 39 -72 20 -48 L9 3Z"/>
-            <fill><paint><solid color="#DF7648FF"/></paint></fill>
+            <path d="M24 130 L620 120 L607 385 L408 541 L198 427 L113 575 L3 545Z"/>
+            <fill><paint><gradient type="linear" x1="295" y1="181" x2="351" y2="507" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#26234AFF"/>
+              <stop offset="0.4" stop-color="#1D234DFF"/>
+              <stop offset="1" stop-color="#0D112DFF"/>
+            </gradient></paint></fill>
           </shape>
           <shape>
-            <path d="M-8 -4 Q-12 -42 14 -62 Q41 -79 26 -51 L10 2Z"/>
-            <fill><paint><solid color="#F69C66FF"/></paint></fill>
+            <path d="M137 544 Q174 366 308 332 Q478 273 505 230 Q575 355 460 431 L273 548Z">
+              <morph-target morph="turn" d="M127 503 Q150 303 306 314 Q467 270 490 216 Q494 292 380 371 L258 526Z"/>
+            </path>
+            <fill><paint><solid color="#151939FF"/></paint></fill>
           </shape>
           <shape>
-            <path d="M10 -23 Q12 -32 26 -45"/>
-            <stroke stroke-width="7" stroke-profile-widths="0.45 1 0.72 0.08">
-              <brush type="stretch" href="brushes/filbert.png"/>
-              <paint><solid color="#CA623BFF"/></paint>
+            <path d="M541 293 Q564 376 461 435 L421 543 L604 414Z">
+              <morph-target morph="turn" d="M529 236 Q540 271 408 323 L387 413 L590 369Z"/>
+            </path>
+            <fill><paint><solid color="#121632FF"/></paint></fill>
+          </shape>
+          <shape>
+            <path d="M141 488 Q177 367 272 345 Q407 297 477 219">
+              <morph-target morph="turn" d="M135 427 Q158 330 279 310 Q406 270 478 216"/>
+            </path>
+            <stroke stroke-width="51" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
+              <brush type="stretch" href="brushes/drag.png"/>
+              <paint><solid color="#3D3975A1"/></paint>
             </stroke>
           </shape>
           <shape>
-            <circle r="11.3" offset-x="0" offset-y="0"/>
-            <fill><paint><solid color="#AE5720FF"/></paint></fill>
-          </shape>
-          <shape>
-            <circle r="5.8" offset-x="0" offset-y="-1"/>
-            <fill><paint><solid color="#FFC354FF"/></paint></fill>
-          </shape>
-          <shape>
-            <circle r="2.2" offset-x="1.5" offset-y="-3.2"/>
-            <fill><paint><solid color="#FFE197FF"/></paint></fill>
-          </shape>
-        </group>
-      </group>
-      <group id="bob" translate-x="333" translate-y="405">
-        <animate attributeName="translate-x" fill="freeze">
-          <key frame="0" value="333" ease="hold"/>
-          <key frame="219" value="333" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="230" value="351" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="236" value="337" ease="hold"/>
-          <key frame="249" value="337" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="261" value="351" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="276" value="333" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="345" value="333" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="457" value="333" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="576" value="333"/>
-        </animate>
-        <animate attributeName="translate-y" fill="freeze">
-          <key frame="0" value="405" ease="hold"/>
-          <key frame="219" value="405" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="230" value="426" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="236" value="401" ease="hold"/>
-          <key frame="249" value="401" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="261" value="426" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="276" value="405" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="345" value="405" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="457" value="405" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="576" value="405"/>
-        </animate>
-        <animate attributeName="rotate" fill="freeze">
-          <key frame="0" value="0" ease="hold"/>
-          <key frame="219" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="230" value="17" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="236" value="10" ease="hold"/>
-          <key frame="249" value="10" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="261" value="17" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="276" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="345" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="457" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
-          <key frame="576" value="0"/>
-        </animate>
-        <group translate-x="-333" translate-y="-405">
-          <shape>
-            <path d="M104 451 Q108 355 206 303 C286 167 452 172 477 269 Q581 273 583 362 Q580 418 536 444 C506 508 491 553 426 582 Q337 626 212 610 Q148 603 131 569 Q89 575 74 550 Q105 565 118 537 Q24 548 13 481 Q54 536 104 451Z"/>
-            <fill><paint><solid color="#121734FF"/></paint></fill>
-          </shape>
-          <shape>
-            <path d="M58 449 C27 365 127 307 204 281 Q252 253 309 229 C249 314 74 356 58 449Z"/>
-            <fill><paint><solid color="#121734FF"/></paint></fill>
-          </shape>
-          <shape>
-            <path d="M207 306 C297 172 415 157 474 251 Q441 197 366 229 C269 264 213 360 160 381 Q181 345 207 306Z"/>
-            <fill><paint><solid color="#121734FF"/></paint></fill>
-          </shape>
-          <shape>
-            <path d="M454 297 Q521 237 553 320 C582 362 589 405 515 452 Q477 489 444 494 Q537 426 524 352Z"/>
-            <fill><paint><solid color="#1A1F41FF"/></paint></fill>
-          </shape>
-          <shape>
-            <path d="M478 267 C552 265 649 327 584 407 C613 332 521 334 478 267Z"/>
-            <fill><paint><solid color="#1A1F41FF"/></paint></fill>
-          </shape>
-          <shape>
-            <path d="M106 444 Q190 377 240 375 C173 434 153 545 210 593 C132 565 198 471 106 444Z"/>
-            <fill><paint><solid color="#10142EFF"/></paint></fill>
-          </shape>
-          <shape>
-            <path d="M146 497 C312 182 576 334 262 523"/>
-            <stroke stroke-width="213" stroke-profile-widths="0.18 0.75 1 0.86 0.21">
+            <path d="M114 498 Q190 355 347 327">
+              <morph-target morph="turn" d="M100 482 Q164 336 306 301"/>
+            </path>
+            <stroke stroke-width="99" stroke-profile-widths="0.07 0.72 1 0.36">
               <brush type="stretch" href="brushes/wash.png"/>
-              <paint><solid color="#15172DF2"/></paint>
+              <paint><solid color="#262A5DC2"/></paint>
             </stroke>
           </shape>
           <shape>
-            <path d="M109 377 Q318 307 420 206 M51 502 Q91 521 146 445 M267 576 Q472 537 503 450"/>
-            <stroke stroke-width="64" stroke-profile-widths="0.45 1 0.72 0.08">
-              <brush type="stretch" href="brushes/drag.png"/>
-              <paint><solid color="#2C31566B"/></paint>
-            </stroke>
-          </shape>
-          <shape>
-            <path d="M209 474 C229 367 402 419 451 279"/>
-            <stroke stroke-width="19" stroke-profile-widths="0.08 1 0.57 0.13">
+            <path d="M133 564 C92 431 343 431 459 287">
+              <morph-target morph="turn" d="M110 529 C106 370 300 408 450 227"/>
+            </path>
+            <stroke stroke-width="101" stroke-profile-widths="0.47 1 0.89 0.16">
               <brush type="stretch" href="brushes/filbert.png"/>
-              <paint><solid color="#2A315ADA"/></paint>
+              <paint><solid color="#100F2BDD"/></paint>
             </stroke>
           </shape>
           <shape>
-            <path d="M216 448 C261 366 423 413 451 277 M382 414 Q419 400 436 367"/>
-            <stroke stroke-width="31" stroke-profile-widths="0.15 0.85 1 0.1">
+            <path d="M142 468 Q157 401 295 348">
+              <morph-target morph="turn" d="M123 433 Q164 333 265 330"/>
+            </path>
+            <stroke stroke-width="13" stroke-profile-widths="0.2 1 0.7 0.04">
               <brush type="stretch" href="brushes/drag.png"/>
-              <paint><solid color="#262D51DA"/></paint>
+              <paint><solid color="#59548F9D"/></paint>
             </stroke>
           </shape>
           <shape>
-            <path d="M177 572 Q125 523 183 448 M359 530 Q416 495 455 490 Q515 466 519 407"/>
-            <stroke stroke-width="13" stroke-profile-widths="0.15 0.9 0.78 0">
-              <brush type="stretch" href="brushes/filbert.png"/>
-              <paint><solid color="#282E52DE"/></paint>
-            </stroke>
-          </shape>
-          <shape>
-            <path d="M464 282 Q514 224 324 242"/>
-            <stroke stroke-width="67" stroke-profile-widths="0.36 0.9 0.92 0.12">
-              <brush type="stretch" href="brushes/filbert.png"/>
-              <paint><solid color="#12142BFF"/></paint>
-            </stroke>
-          </shape>
-          <shape>
-            <path d="M61 397 C105 307 206 326 290 258 Q369 201 441 227 C360 184 280 220 208 280 C171 309 96 299 61 397Z"/>
-            <fill><paint><solid color="#C66C2FFF"/></paint></fill>
-          </shape>
-          <shape>
-            <path d="M56 389 C91 305 172 324 216 287 Q319 205 386 211 Q446 205 474 251"/>
-            <stroke stroke-width="29" stroke-profile-widths="0.04 0.75 1 0.95 0.66 0.11">
-              <brush type="stretch" href="brushes/filbert.png"/>
-              <paint><solid color="#FFAA32FF"/></paint>
-            </stroke>
-          </shape>
-          <shape>
-            <path d="M51 399 C112 273 175 334 230 265 Q409 146 472 247 M218 246 C272 176 357 183 389 219 M158 384 Q251 267 333 240"/>
-            <stroke stroke-width="35" stroke-profile-widths="0.04 1 0.8 0.75 0.08">
+            <path d="M475 293 Q483 381 315 443">
+              <morph-target morph="turn" d="M444 255 Q412 321 277 393"/>
+            </path>
+            <stroke stroke-width="21" stroke-profile-widths="0.2 1 0.7 0.04">
               <brush type="stretch" href="brushes/drag.png"/>
-              <paint><solid color="#FFA42DFF"/></paint>
+              <paint><solid color="#403D735C"/></paint>
             </stroke>
           </shape>
           <shape>
-            <path d="M162 368 Q260 263 336 228 M206 278 Q255 222 342 194 M281 225 Q362 180 431 211"/>
-            <stroke stroke-width="21" stroke-profile-widths="0.45 1 0.72 0.08">
+            <path d="M468 521 Q410 561 282 576 L218 586">
+              <morph-target morph="turn" d="M371 442 Q313 561 241 549 L149 553"/>
+            </path>
+            <stroke stroke-width="26" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
               <brush type="stretch" href="brushes/drag.png"/>
-              <paint><solid color="#E98B2DFF"/></paint>
+              <paint><solid color="#282955FF"/></paint>
             </stroke>
           </shape>
           <shape>
-            <path d="M483 268 Q609 287 601 370"/>
-            <stroke stroke-width="14" stroke-profile-widths="0.13 1 0.56 0.06">
+            <path d="M141 552 Q193 595 264 553">
+              <morph-target morph="turn" d="M127 518 Q165 560 235 542"/>
+            </path>
+            <stroke stroke-width="14" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
+              <brush type="stretch" href="brushes/scumble.png"/>
+              <paint><solid color="#5144838C"/></paint>
+            </stroke>
+          </shape>
+          <shape>
+            <path d="M549 381 Q533 385 530 419 L504 479">
+              <morph-target morph="turn" d="M545 283 Q507 324 439 341 L386 434"/>
+            </path>
+            <stroke stroke-width="19" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
               <brush type="stretch" href="brushes/filbert.png"/>
-              <paint><solid color="#DC7935FF"/></paint>
+              <paint><solid color="#404476FF"/></paint>
             </stroke>
           </shape>
           <shape>
-            <path d="M477 267 Q530 285 578 309 Q603 323 603 384 M504 278 Q543 296 551 318"/>
-            <stroke stroke-width="17" stroke-profile-widths="0.45 1 0.72 0.08">
+            <path d="M531 265 Q580 320 555 367">
+              <morph-target morph="turn" d="M506 233 Q569 258 558 337"/>
+            </path>
+            <stroke stroke-width="13" stroke-profile-widths="0.47 1 0.89 0.16">
               <brush type="stretch" href="brushes/drag.png"/>
-              <paint><solid color="#FFA842E9"/></paint>
+              <paint><solid color="#A17B8AFF"/></paint>
             </stroke>
           </shape>
           <shape>
-            <path d="M13 483 Q55 507 111 431"/>
-            <stroke stroke-width="10" stroke-profile-widths="0.11 0.8 1 0">
-              <brush type="stretch" href="brushes/filbert.png"/>
-              <paint><solid color="#D97027FF"/></paint>
+            <path d="M436 445 Q328 523 211 520">
+              <morph-target morph="turn" d="M350 411 Q287 470 182 484"/>
+            </path>
+            <stroke stroke-width="49" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
+              <brush type="stretch" href="brushes/scumble.png"/>
+              <paint><solid color="#31366567"/></paint>
             </stroke>
           </shape>
           <shape>
-            <path d="M12 483 Q47 512 115 431"/>
-            <stroke stroke-width="16" stroke-profile-widths="0.45 1 0.72 0.08">
+            <path d="M461 333 Q477 395 366 468">
+              <morph-target morph="turn" d="M436 258 Q409 333 327 361"/>
+            </path>
+            <stroke stroke-width="60" stroke-profile-widths="0.2 1 0.7 0.04">
               <brush type="stretch" href="brushes/drag.png"/>
-              <paint><solid color="#FFB03CFF"/></paint>
+              <paint><solid color="#3436656D"/></paint>
             </stroke>
           </shape>
-          <group id="light-on-hair" opacity="0.14">
-            <mask type="geometry"><shape><path d="M104 451 Q108 355 206 303 C286 167 452 172 477 269 Q581 273 583 362 Q580 418 536 444 C506 508 491 553 426 582 Q337 626 212 610 Q148 603 131 569 Q89 575 74 550 Q105 565 118 537 Q24 548 13 481 Q54 536 104 451Z"/></shape></mask>
-            <group translate-x="1600" translate-y="0">
-              <animate attributeName="translate-x" fill="freeze">
-                <key frame="0" value="1600" ease="hold"/>
-                <key frame="210" value="1600" ease="linear"/>
-                <key frame="255" value="-600" ease="hold"/>
-                <key frame="371" value="1600" ease="linear"/>
-                <key frame="417" value="-610"/>
-              </animate>
-              <shape>
-                <path d="M-50 -250 L244 -250 L-185 1270 L-489 1270Z"/>
-                <fill><paint>
-                  <gradient type="linear" x1="-120" y1="0" x2="156" y2="78" gradientUnits="userSpaceOnUse">
-                    <stop offset="0" stop-color="#FFBF6600"/>
-                    <stop offset="0.32" stop-color="#FFBC65A8"/>
-                    <stop offset="1" stop-color="#FFC167E9"/>
-                  </gradient>
-                </paint></fill>
-              </shape>
-              <shape>
-                <path d="M238 -125 L-185 1240"/>
-                <stroke stroke-width="37" stroke-profile-widths="1 0.73 1 1">
-                  <brush type="stretch" href="brushes/drag.png"/>
-                  <paint><solid color="#FFE58BB3"/></paint>
-                </stroke>
-              </shape>
-            </group>
+          <shape>
+            <path d="M425 319 Q308 353 225 449">
+              <morph-target morph="turn" d="M408 246 Q300 322 207 349"/>
+            </path>
+            <stroke stroke-width="45" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
+              <brush type="stretch" href="brushes/wash.png"/>
+              <paint><solid color="#282756B8"/></paint>
+            </stroke>
+          </shape>
+          <shape>
+            <path d="M341 407 Q227 451 213 492">
+              <morph-target morph="turn" d="M307 356 Q202 392 198 451"/>
+            </path>
+            <stroke stroke-width="15" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
+              <brush type="stretch" href="brushes/drag.png"/>
+              <paint><solid color="#4649815F"/></paint>
+            </stroke>
+          </shape>
+          <group id="crown-light">
+            <morph-target morph="nightfall" opacity="0.22"/>
+            <!-- The carriage lamp grazes the crown. The dry edge breaks as the mass turns. -->
+            <shape>
+              <path d="M61 410 L57 133 L485 117 L513 272 Q450 172 331 206 C212 226 157 359 61 410Z">
+                <morph-target morph="turn" d="M66 398 L50 125 L461 127 L493 234 Q442 155 321 199 C206 225 164 360 66 398Z"/>
+              </path>
+              <fill><paint><solid color="#8A393DFF"/></paint></fill>
+            </shape>
+            <shape>
+              <path d="M67 391 C159 279 266 112 462 197">
+                <morph-target morph="turn" d="M61 382 C198 227 298 112 462 189"/>
+              </path>
+              <stroke stroke-width="58" stroke-profile-widths="0.22 1 0.73 0.88 0.18">
+                <brush type="stretch" href="brushes/drag.png"/>
+                <paint><solid color="#F89829FF"/></paint>
+              </stroke>
+            </shape>
+            <shape>
+              <path d="M86 386 Q223 179 304 184 L387 171">
+                <morph-target morph="turn" d="M91 381 Q219 216 310 174 L386 164"/>
+              </path>
+              <stroke stroke-width="35" stroke-profile-widths="0.07 0.72 1 0.36">
+                <brush type="stretch" href="brushes/scumble.png"/>
+                <paint><solid color="#FFD265FF"/></paint>
+              </stroke>
+            </shape>
+            <shape>
+              <path d="M172 352 Q268 215 366 196">
+                <morph-target morph="turn" d="M174 339 Q254 217 345 188"/>
+              </path>
+              <stroke stroke-width="31" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
+                <brush type="stretch" href="brushes/drag.png"/>
+                <paint><solid color="#E07E3686"/></paint>
+              </stroke>
+            </shape>
+            <shape>
+              <path d="M504 252 Q567 270 575 346">
+                <morph-target morph="turn" d="M492 239 Q553 241 565 326"/>
+              </path>
+              <stroke stroke-width="23" stroke-profile-widths="0.47 1 0.89 0.16">
+                <brush type="stretch" href="brushes/drag.png"/>
+                <paint><solid color="#EF7734FF"/></paint>
+              </stroke>
+            </shape>
           </group>
-          <group id="cowlick" translate-x="477" translate-y="268">
-            <animate attributeName="rotate" fill="freeze">
-              <key frame="0" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="62" value="-4" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="211" value="-4" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="230" value="-16" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="239" value="5" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="247" value="-3" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="279" value="4" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="308" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="493" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="547" value="-4" ease="spline" keySplines="0.38 0 0.35 1"/>
-              <key frame="575" value="2"/>
-            </animate>
-            <group translate-x="-477" translate-y="-268">
-              <shape>
-                <path d="M474 269 C556 222 482 158 438 179 C503 174 524 241 474 269Z"/>
-                <fill><paint><solid color="#121734FF"/></paint></fill>
-              </shape>
-              <shape>
-                <path d="M478 266 C550 223 493 161 436 181"/>
-                <stroke stroke-width="15" stroke-profile-widths="0.1 0.62 1 0.65 0.08">
-                  <brush type="stretch" href="brushes/drag.png"/>
-                  <paint><solid color="#F49C3EFF"/></paint>
-                </stroke>
-              </shape>
-            </group>
+          <group translate-x="1150" translate-y="0" opacity="0.12">
+            <morph-target morph="passing-lamp" translate-x="-200"/>
+            <shape>
+              <path d="M-93 22 L148 22 L-138 920 L-401 920Z"/>
+              <fill><paint><solid color="#FFCB783C"/></paint></fill>
+            </shape>
+            <shape>
+              <path d="M148 22 L-138 920"/>
+              <stroke stroke-width="43" stroke-profile-widths="0.8 0.91 1 0.63">
+                <brush type="stretch" href="brushes/drag.png"/>
+                <paint><solid color="#FFD77FFF"/></paint>
+              </stroke>
+            </shape>
           </group>
         </group>
+        <group id="lamp-on-the-fringe">
+          <morph-target morph="nightfall" opacity="0.28"/>
+          <shape>
+            <path d="M99 416 Q154 202 350 176 L401 172">
+              <morph-target morph="turn" d="M94 431 Q186 210 341 162 L409 174"/>
+            </path>
+            <stroke stroke-width="12" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
+              <brush type="stretch" href="brushes/drag.png"/>
+              <paint><solid color="#FFAE40FF"/></paint>
+            </stroke>
+          </shape>
+          <shape>
+            <path d="M447 184 Q480 193 506 243">
+              <morph-target morph="turn" d="M423 177 Q464 178 493 234"/>
+            </path>
+            <stroke stroke-width="9" stroke-profile-widths="0.47 1 0.89 0.16">
+              <brush type="stretch" href="brushes/filbert.png"/>
+              <paint><solid color="#F8942CFF"/></paint>
+            </stroke>
+          </shape>
+          <shape>
+            <path d="M525 255 Q578 281 575 339">
+              <morph-target morph="turn" d="M486 238 Q552 238 563 308"/>
+            </path>
+            <stroke stroke-width="9" stroke-profile-widths="0.47 1 0.89 0.16">
+              <brush type="stretch" href="brushes/drag.png"/>
+              <paint><solid color="#FFB540FF"/></paint>
+            </stroke>
+          </shape>
+        </group>
       </group>
+      <group id="ear" translate-x="501" translate-y="447" rotate="13" scale-x="0.72" scale-y="0.95">
+        <morph-target morph="turn" at="0.5" translate-x="438" translate-y="430" rotate="1" scale-x="0.88" scale-y="0.98"/>
+        <morph-target morph="turn" translate-x="370" translate-y="428" rotate="-7" scale-x="1" scale-y="1"/>
+        <sequence href="gold-stud.nothing" begin="0s" dur="60s" source-start="0s" translate-x="-60" translate-y="-67"/>
+        <group id="ear-in-shadow" opacity="0">
+          <morph-target morph="reflection" opacity="0.76"/>
+          <shape>
+            <path d="M31 -12 C21 -53 -36 -59 -36 -19 Q-38 14 -1 36 Q24 50 27 20 L18 6Z"/>
+            <fill><paint><solid color="#191635FF"/></paint></fill>
+          </shape>
+          <shape>
+            <ellipse offset-x="8" offset-y="31" rx="14.3" ry="14.3"/>
+            <fill><paint><solid color="#241737FF"/></paint></fill>
+          </shape>
+          <shape>
+            <path d="M-3 21 Q10 5 19 23"/>
+            <stroke stroke-width="5" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
+              <brush type="stretch" href="brushes/drag.png"/>
+              <paint><solid color="#A05D61FF"/></paint>
+            </stroke>
+          </shape>
+        </group>
+      </group>
+      <group id="parting" pivot-x="500" pivot-y="243">
+        <morph-target morph="fringe" rotate="5"/>
+        <shape>
+          <path d="M492 251 Q545 246 575 298 Q598 339 577 369 Q576 313 539 297 Q553 374 516 414 Q523 353 455 328Z">
+            <morph-target morph="turn" d="M477 243 Q535 211 567 265 Q585 292 579 329 Q563 279 524 281 Q510 312 459 339 Q481 310 424 326Z"/>
+          </path>
+          <fill><paint><solid color="#1A1A3BFF"/></paint></fill>
+        </shape>
+        <group id="copper">
+          <morph-target morph="nightfall" opacity="0.26"/>
+          <shape>
+            <path d="M505 255 Q590 273 581 355">
+              <morph-target morph="turn" d="M487 240 Q562 218 580 311"/>
+            </path>
+            <stroke stroke-width="21" stroke-profile-widths="0.47 1 0.89 0.16">
+              <brush type="stretch" href="brushes/drag.png"/>
+              <paint><solid color="#F8862BFF"/></paint>
+            </stroke>
+          </shape>
+          <shape>
+            <path d="M512 249 L557 269 Q584 290 584 326">
+              <morph-target morph="turn" d="M491 235 L536 235 Q575 253 580 308"/>
+            </path>
+            <stroke stroke-width="9" stroke-profile-widths="0.2 1 0.7 0.04">
+              <brush type="stretch" href="brushes/drag.png"/>
+              <paint><solid color="#FFCE57FF"/></paint>
+            </stroke>
+          </shape>
+        </group>
+      </group>
+      <group id="temple">
+        <shape>
+          <path d="M552 329 Q554 382 529 422 L520 462 L502 436 Q478 403 455 430 Q475 369 552 329Z">
+            <morph-target morph="turn" d="M475 291 Q411 340 411 396 L416 426 L397 401 Q363 352 314 422 Q357 331 475 291Z"/>
+          </path>
+          <fill><paint><solid color="#10142DFF"/></paint></fill>
+        </shape>
+        <shape>
+          <path d="M546 381 Q528 424 520 448">
+            <morph-target morph="turn" d="M425 343 Q409 374 416 419"/>
+          </path>
+          <stroke stroke-width="11" stroke-profile-widths="0.07 0.72 1 0.36">
+            <brush type="stretch" href="brushes/drag.png"/>
+            <paint><solid color="#424C78FF"/></paint>
+          </stroke>
+        </shape>
+      </group>
+      <group id="one-loose-lock" pivot-x="500" pivot-y="240">
+        <morph-target morph="fringe" rotate="12"/>
+        <shape>
+          <path d="M502 251 C551 188 506 161 477 164 C534 144 560 211 502 251Z">
+            <morph-target morph="turn" d="M476 237 C512 183 496 154 451 148 C510 134 538 191 476 237Z"/>
+          </path>
+          <fill><paint><solid color="#10122AFF"/></paint></fill>
+        </shape>
+        <group id="glowing-tip">
+          <morph-target morph="nightfall" opacity="0.28"/>
+          <shape>
+            <path d="M502 251 C555 193 518 152 477 164">
+              <morph-target morph="turn" d="M476 237 C525 172 484 139 451 148"/>
+            </path>
+            <stroke stroke-width="10" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
+              <brush type="stretch" href="brushes/filbert.png"/>
+              <paint><solid color="#FFAE40FF"/></paint>
+            </stroke>
+          </shape>
+        </group>
+      </group>
+      <group id="short-end" pivot-x="185" pivot-y="366">
+        <morph-target morph="fringe" rotate="7" scale-y="1.03"/>
+        <shape>
+          <path d="M203 329 C143 369 93 419 16 373 Q48 444 144 402 Q128 440 67 445 Q152 478 189 386Z">
+            <morph-target morph="turn" d="M210 315 C132 363 95 382 46 353 Q67 409 136 388 Q107 430 62 412 Q156 470 178 367Z"/>
+          </path>
+          <fill><paint><solid color="#10122CFF"/></paint></fill>
+        </shape>
+        <group id="short-ends">
+          <morph-target morph="nightfall" opacity="0.22"/>
+          <shape>
+            <path d="M197 339 Q116 427 22 379">
+              <morph-target morph="turn" d="M205 323 Q130 397 47 356"/>
+            </path>
+            <stroke stroke-width="19" stroke-profile-widths="0.05 0.75 1 0.18">
+              <brush type="stretch" href="brushes/drag.png"/>
+              <paint><solid color="#FB9C3DFF"/></paint>
+            </stroke>
+          </shape>
+        </group>
+        <shape>
+          <path d="M74 439 Q124 429 148 398">
+            <morph-target morph="turn" d="M71 414 Q112 427 149 381"/>
+          </path>
+          <stroke stroke-width="17" stroke-profile-widths="0.47 1 0.89 0.16">
+            <brush type="stretch" href="brushes/drag.png"/>
+            <paint><solid color="#474773FF"/></paint>
+          </stroke>
+        </shape>
+      </group>
+      <group id="nape">
+        <morph-target morph="nightfall" opacity="0.16"/>
+        <shape>
+          <path d="M54 516 Q76 538 127 534">
+            <morph-target morph="turn" d="M51 457 Q72 509 131 500"/>
+          </path>
+          <stroke stroke-width="12" stroke-profile-widths="0.2 1 0.7 0.04">
+            <brush type="stretch" href="brushes/drag.png"/>
+            <paint><solid color="#F3973FFF"/></paint>
+          </stroke>
+        </shape>
+      </group>
+      <shape>
+        <path d="M174 535 Q228 584 324 554 Q193 632 141 568 L169 569Z">
+          <morph-target morph="turn" d="M158 509 Q255 565 316 540 Q219 619 116 533 L146 541Z"/>
+        </path>
+        <fill><paint><solid color="#0D102AB3"/></paint></fill>
+      </shape>
+      <shape>
+        <path d="M118 546 Q160 604 296 569">
+          <morph-target morph="turn" d="M124 527 Q184 590 291 557"/>
+        </path>
+        <stroke stroke-width="15" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
+          <brush type="stretch" href="brushes/drag.png"/>
+          <paint><solid color="#333565AB"/></paint>
+        </stroke>
+      </shape>
+      <shape>
+        <path d="M146 555 Q168 576 214 574">
+          <morph-target morph="turn" d="M139 541 Q164 560 212 558"/>
+        </path>
+        <stroke stroke-width="9" stroke-profile-widths="0.13 0.74 1 0.3 0.05">
+          <brush type="stretch" href="brushes/drag.png"/>
+          <paint><solid color="#57508380"/></paint>
+        </stroke>
+      </shape>
     </group>
   </group>
 </scene>

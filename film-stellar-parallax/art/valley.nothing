@@ -144,7 +144,14 @@
       <circle r="2.7" offset-x="830" offset-y="263"/>
       <fill><paint><solid color="#FFF3C9BD"/></paint></fill>
     </shape>
-    <sequence href="vega.nothing" begin="0s" dur="45s" source-start="0s" translate-x="1230" translate-y="386"/>
+    <group id="hidden-by-her-thumb">
+      <animate attributeName="opacity" fill="freeze">
+        <key frame="0" value="1" ease="hold"/>
+        <key frame="1056" value="1" ease="spline" keySplines="0.37 0 0.47 1"/>
+        <key frame="1066" value="0"/>
+      </animate>
+      <sequence href="vega.nothing" begin="0s" dur="45s" source-start="0s" translate-x="1230" translate-y="386"/>
+    </group>
   </group>
   <group id="beyond-the-water" translate-x="0">
     <animate attributeName="translate-x" fill="freeze">

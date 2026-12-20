@@ -1,6 +1,6 @@
 <scene width="1920" height="1080" frame-rate="24">
   <!-- Wait just shy of the light, cover it on the last word, then let it go. -->
-  <group id="a-quarter-century" translate-x="1570" translate-y="1310" rotate="8" scale-x="1.08" scale-y="1.08">
+  <group id="a-quarter-century" translate-x="1570" translate-y="1310" scale-x="1.08" scale-y="1.08">
     <animate attributeName="translate-x" fill="freeze">
       <key frame="0" value="1570" ease="hold"/>
       <key frame="18" value="1570" ease="spline" keySplines="0.38 0 0.35 1"/>
@@ -20,16 +20,6 @@
       <key frame="107" value="338" ease="spline" keySplines="0.38 0 0.35 1"/>
       <key frame="123" value="345" ease="spline" keySplines="0.38 0 0.35 1"/>
       <key frame="159" value="1280"/>
-    </animate>
-    <animate attributeName="rotate" fill="freeze">
-      <key frame="0" value="8" ease="hold"/>
-      <key frame="16" value="8" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="50" value="-2" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="78" value="-4" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="99" value="-1" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="120" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="148" value="5" ease="spline" keySplines="0.38 0 0.35 1"/>
-      <key frame="161" value="11"/>
     </animate>
     <sequence href="art/inside-hand.nothing" begin="0s" dur="7s" source-start="46s" translate-x="-920" translate-y="-160"/>
   </group>

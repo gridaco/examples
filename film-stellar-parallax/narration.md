@@ -6,17 +6,21 @@ Read to the person in the next seat. The lines in quotes are spoken. Keep the me
 
 ### 00:00–00:10 · Three stops
 
-Start on the wheels. Pass her shoulder as she covers Vega. Track from eye to eye, catch the star twice, then fall back with the arm in time for her smile. Give her the full ten seconds before the first word.
+Start on the wheels. Look over her right shoulder. Her elbow lifts clear of the sill as her fingers fold in. Move past her cheek, then across to her left eye as she lines up the nail with Vega. Track from eye to eye. She catches it twice. Follow her elbow back toward her ribs as her fingers relax. Catch her smile. Give her the full ten seconds before the first word.
 
 ### 00:10–00:24 · A game
 
 > That star’s been following me for three stops.
 
+Follow her gaze up to the window. Let her reflection come into focus beside the star.
+
 > It’s called Vega.
 
-Wait for her to turn back to the window.
+Leave a beat for the passing pole. She tries closing one eye again. The other one almost goes with it.
 
 > That silly thing I’m doing with my thumb? It’s pretty much how we figured out how far away Vega is.
+
+Let her smile, then pull back as her hand comes up again.
 
 ### 00:24–00:40 · Your turn
 
@@ -34,11 +38,11 @@ At frame 763 the view slides sideways. Let someone actually switch eyes. The two
 
 > The closer I bring it, the bigger the jump.
 
-Move the hand from 30 cm to 20 cm. The same camera move produces a bigger jump. Return to the first reach for the drawing.
+Move the hand from 30 cm to 20 cm. The same camera move produces a bigger jump. Switch back to the left eye.
 
 > Now, take my thumb out of the picture.
 
-At 1056 follow the thumbnail into the diagram. Turn the eyes overhead and lose the thumb at 1172.
+At 1056 follow the thumbnail into the diagram. Match the grip at 1066 while the sleeve is still out of sight. Turn the eyes overhead. Use the original 30 cm reach for the drawing. Lose the thumb at 1172.
 
 > If I told you which way each eye was looking, could you put it back?
 

@@ -27,7 +27,7 @@ The [wheels and score](sound/README.md) play on **A1**. Joseph Sardin’s [locom
 
 ### Check the film
 
-Tested with the [N4 0.9.8 runtime](https://www.npmjs.com/package/@nothing-sdk/n4/v/0.9.8) on Apple silicon with Metal. The captions and closing credit use Avenir Next on macOS. The diagram lettering is drawn by hand.
+Tested with the [published N4 0.9.8 runtime](https://www.npmjs.com/package/@nothing-sdk/n4/v/0.9.8) and a local release build of N4 on Apple silicon with Metal. Both produced identical PNGs at the review frames below. The captions and closing credit use Avenir Next on macOS. The diagram lettering is drawn by hand.
 
 With the runtime’s `n4` executable on your `PATH`, run these commands from the film folder. Each render writes to a new directory.
 
@@ -35,9 +35,11 @@ With the runtime’s `n4` executable on your `PATH`, run these commands from the
 n4 check .
 n4 inspect .
 mkdir -p renders
-n4 render . --strict --frames 0,126,779,1512,1824,2505,2947,3288,3684,3888,3996 --out renders/film
+n4 render . --strict --frames 0,32,55,56,57,60,66,84,116,132,150,199,232,234,241,265,355,420,516,530,535,544,548,576,779,979,993,1056,1065,1066,1068,1078,1112,1512,1824,2505,2947,3288,3360,3684,3728,3768,3888,3996 --out renders/film
 n4 check across-the-lake
 n4 render across-the-lake --strict --frames 0,324,528,636 --out renders/lake
+n4 check thumbnail.nothing
+n4 render thumbnail.nothing --strict --frames 0,32 --out renders/cover
 ```
 
 ### Follow the film
@@ -45,17 +47,20 @@ n4 render across-the-lake --strict --frames 0,324,528,636 --out renders/lake
 | Frame | Time | Picture |
 | ---: | :--- | :--- |
 | 0 | 00:00 | [One row back](one-row-back.nothing) · We look over the passenger’s shoulder. The [cover](thumbnail.nothing) starts here. |
-| 48 → 84 | 00:02 → 00:03.50 | [Through my eyes](through-my-eyes.nothing) · Follow the thumbnail as we move past her shoulder. |
+| 32 | 00:01.33 | Her elbow lifts clear of the sill as she steadies her [right hand](art/right-hand.nothing). |
+| 48 → 84 | 00:02 → 00:03.50 | At 56 the upper sleeve overlaps the forearm. Follow the thumbnail past her ear at 66. By 84 we see [through her eyes](through-my-eyes.nothing). |
 | 120 → 132 | 00:05 → 00:05.50 | Move from the left eye to the right. Vega peeks out on the right. |
-| 145 → 176 | 00:06.04 → 00:07.33 | The wrist dips as she reaches for Vega again. |
+| 145 → 176 | 00:06.04 → 00:07.33 | The wrist dips. At 150 a wedge of sky opens between the fingers. |
 | 187 → 199 | 00:07.79 → 00:08.29 | Move back to the left eye. Vega appears on the left. |
-| 206 → 234 | 00:08.58 → 00:09.75 | Follow the falling arm back to the aisle and catch a smile. |
+| 206 → 234 | 00:08.58 → 00:09.75 | Back in the aisle, her elbow folds in against her ribs. At 232 her fingers open and she smiles. |
+| 237 → 254 | 00:09.88 → 00:10.58 | She tucks her chin into the collar. Her eyes look up before her head follows. |
 | 276 | 00:11.50 | The head turns back to the window as the right shoulder settles. |
-| 420 | 00:17.50 | Back to the light. The hand is in her lap. |
-| 535 → 576 | 00:22.29 → 00:24 | Move in for a second look. |
+| 286 → 355 | 00:11.92 → 00:14.79 | The seat slips away. Find her [reflection in the pane](in-the-glass.nothing) beside Vega. |
+| 420 → 439 | 00:17.50 → 00:18.29 | One eye stays on Vega. Watch the [other eyebrow](art/reflected-passenger.nothing) and the corner of her mouth. |
+| 516 → 576 | 00:21.50 → 00:24 | Her hand comes up again. At 535 we move in for a second look. |
 | 763 → 779 | 00:31.79 → 00:32.46 | Watch the two eyes trade a wink. The hand is 30 cm away. Move back at 835–851. |
 | 979 → 993 | 00:40.79 → 00:41.38 | Same trip, bigger shift. The hand is 20 cm away. Move back at 1034–1050. |
-| 1056 → 1172 | 00:44 → 00:48.83 | [Follow the nail](lift.nothing) as the [eyes](switch-eyes.nothing) turn overhead. The thumb disappears. |
+| 1056 → 1172 | 00:44 → 00:48.83 | [Follow the nail](lift.nothing) as the [eyes](switch-eyes.nothing) turn overhead. At 1066 the hand passes into the diagram. |
 | 1392 → 1512 | 00:58 → 01:03 | Three possible thumbs. One place where both lines meet. |
 | 1824 | 01:16 | [The ruler](the-ruler.nothing) · Five copies of the eye spacing reach the thumb. |
 | 2256 | 01:34 | Two places in Earth's orbit take the place of two eyes. |
@@ -81,11 +86,27 @@ The [timeline](composition.timeline) sets a 1920 × 1080 canvas at 24 frames per
 
 ### The window
 
-Follow [Vega](art/vega.nothing) at (1110, 350) on **V1**. The [landscape](outside.nothing) keeps moving as the train rolls on. During the approach, the [seat back](seat-back.nothing) on **V4** leaves the frame first. The passenger on **V3** and the [near window rim](glass.nothing) on **V2** follow. At 84 the perspective camera on **V3** takes over the hand, glass and reflected light. The layers meet on the same thumbnail. The timeline’s `in` values keep the drawings on the train’s clock.
+Follow [Vega](art/vega.nothing) at (1110, 350) on **V1**. The [landscape](outside.nothing) keeps moving as the train rolls on. During the approach, the [seat back](seat-back.nothing) on **V4** leaves the frame first. The passenger on **V3** and the [near window rim](glass.nothing) on **V2** follow.
 
-At 145–176, the passenger goes after the star. In [the hand](art/right-hand.nothing), the index finger starts to loosen, the thumb bends and the other knuckles follow. Shape keys carry the nail, creases and shadows with the skin. In [the close view](art/inside-hand.nothing), the [cuff](art/ribbed-cuff.nothing) and heavy sleeve turn on separate pivots. At rest the thumbnail is centred at (353, 134) in the hand drawing. The diagram uses that resting pose.
+The [camera over her shoulder](art/reach.nothing) starts 56 cm behind her eyes, off to her right. It moves forward, clears her cheek, then slides left. At 84 the [next camera](through-my-eyes.nothing) takes over at her left eye with the nail in the same place. The timeline’s `in` values keep the drawings on the train’s clock.
 
-Follow the gesture from frames 206 to 276. The [arm](art/reach.nothing) goes behind the [shoulder](art/shoulder.nothing). The [head](art/lean.nothing) tips down, the earring comes out from under the hair and a patch of passing light crosses the coat. The folded collar moves with the head. A strip of gathered wool underneath lets the shoulder drop independently.
+At 145–176, the passenger goes after the star. In [the hand](art/right-hand.nothing), the index finger starts to loosen, the thumb bends and the other knuckles follow. Shape keys carry the nail, creases and shadows with the skin. Try changing the `index` weight at frame 150 from `0.71` to `0` and watch the gap between the fingers.
+
+The `aisle` and `right-view` controls change how much of the fingers we see as we move around the hand. In [the close view](art/inside-hand.nothing), the [cuff](art/ribbed-cuff.nothing) turns at the wrist and the heavy sleeve follows the elbow. At rest the thumbnail is centred at (353, 134) in the hand drawing. The diagram uses that resting pose.
+
+Compare frames 32, 232 and 535. One outline runs from her back over the [shoulder and elbow](art/shoulder.nothing) to the cuff. `reach` folds her arm in as the hand drops. The `wrist-line` keys follow the projected position of the [hand](art/reach.nothing). With `at-the-cuff` set to 1, just the last fold of fabric overlaps the join.
+
+Step from 52 to 62, then from 535 to 550. The shoulder is closer to us than the wrist. As the camera advances, it fills more of the picture. In the sweater drawing, `past-the-elbow` carries the elbow across the frame. `over-the-shoulder` lifts the bend and brings the shoulder towards the collar. The warm edge of the upper sleeve sweeps in front of the shadow on the forearm. Both controls stay at zero in the [wide view](art/window-passenger.nothing).
+
+In [the head drawing](art/lean.nothing), the top of the neck follows the skull and the base stays tucked into the sweater. Skin weights share the motion between those two points. The collar turns while her back rests against the seat.
+
+### A face in the glass
+
+At frame 280, [the pane](in-the-glass.nothing) on **V2** continues the motion of the window. The camera moves past her ear on **V3** and shifts focus to her reflection. Compare the curl above her part and the two freckles at frames 234 and 355. Both portraits use [one drawing of her ear and gold stud](art/gold-stud.nothing). A fading mask lets the lake show through her sweater. The star stays on **V1**.
+
+The [three-quarter view](art/reflected-passenger.nothing) has its own clock. Subtract 280 from the film frame to find a key in this drawing. The `both-lids` action plays an ordinary blink. The `wink` control closes one eye. At film frame 400, `squint` nearly closes the other one too. By 420 she has it figured out.
+
+Try giving her a confident wink. In `squint`, change the weights at local frames 118 and 120 from `0.935` and `0.95` to `0.15` each. Play film frames 390–440. The other eye stays open, and the very same smile takes on a different meaning.
 
 ### A camera between the eyes
 
@@ -106,7 +127,7 @@ For the last catch, [the view across the lake](over-the-lake.nothing) puts the l
 
 ### Two eyes, then one Earth
 
-**Watch the wink.** [Two eyes](switch-eyes.nothing) appear on **V4** during the viewer’s turn. At frame 1056 the diagram picks up the very next frame of that drawing. The line between their centres turns through 72° while the eyes stay almost upright. On V3 the thumbnail stays in register as the wool sleeve fades and the hand shrinks into the diagram. The camera now looks down on the first jump.
+**Watch the wink.** [Two eyes](switch-eyes.nothing) appear on **V4** during the viewer’s turn. At frame 1056 the diagram picks up the very next frame of that drawing. The line between their centres turns through 72° while the eyes stay almost upright. On **V3** the grip and cuff line up with the little drawing at 1066, while the end of the sleeve is still below the frame. The camera now looks down on the first jump.
 
 **Find the ruler.** In [the-ruler.nothing](the-ruler.nothing), the eyes settle at (0, −120) and (0, 120) relative to the tilted drawing. The [thumb](art/thumb.nothing) sits at (1200, 0). Each gold span measures 240 units, exactly the spacing between the eyes. That makes five spans of 6 cm, or 30 cm from the midpoint.
 
@@ -126,7 +147,7 @@ At frame 2712, [the measurement](parallax.nothing) takes over the gold radius. T
 
 ### One lit window
 
-Watch from frame 3360. The [lake and its three moving banks](art/night-inlet.nothing) sit behind the [carriage](art/night-carriage.nothing). The [passenger](art/window-passenger.nothing) sits between the glass and the [near seats](art/near-upholstery.nothing). When she looks up, her earring follows her head and the loose lock of hair follows a few frames later. The tea steams in front of the village.
+Watch from frame 3360. The [lake and its three moving banks](art/night-inlet.nothing) sit behind the [carriage](art/night-carriage.nothing). The [passenger](art/window-passenger.nothing) sits between the glass and the [near seats](art/near-upholstery.nothing). Two saved NCF performances give the opening head and sweater a quieter movement here. `nightfall` softens the lamp on her hair and darkens the wool. When she looks up, the loose lock of hair follows a few frames later.
 
 Vega stays at (1308, 337) as the hand comes up. The cut back at 3768 picks up [the same window](this-window.nothing) at local frame 408. The glass, lights and trees have kept moving on their own clocks.
 
@@ -146,11 +167,13 @@ The orbit spans about [299 million kilometres](https://ssd.jpl.nasa.gov/astro_pa
 
 ## Artwork
 
-The opening is painted in NCF. The drawings trace three original illustrated poses made with OpenAI image generation. The raised arm, the halfway pose and the tucked smile share the same 1672 × 941 drawing field. The hand and cuff were traced at three times the size of the raised pose. A solid silhouette blocks the star. Tapered marks carry the warm light. The [valley](art/valley.nothing) uses broad washes.
+The passenger is painted with NCF paths and tapered brush marks. The folded fingers share one painted shape. Each finger changes its own part of the outline. The hand has a solid silhouette so even the brightest part of Vega can disappear behind it. The [valley](art/valley.nothing) uses broad washes.
 
-In [Marlies van der Wel’s *Charlotte’s Daydream*](https://vimeo.com/379228419#t=21s), watching from behind gives way to a brief view of the face as the light changes. That rhythm informed the cut back to the passenger.
+In [Marlies van der Wel’s *Charlotte’s Daydream*](https://vimeo.com/379228419#t=21s), watching from behind gives way to a brief view of the face as the light changes. That rhythm informed the return to the aisle. The hand around a glint in [Ordinary Folk’s *Minima: Manifesto*](https://www.ordinaryfolk.co/project/minima-manifesto) at 01:19 informed the spacing of the fingers. The [train window in *Only Yesterday*](https://www.ghibli.jp/gallery/omoide021.jpg) and [profile drawings in *The Tale of the Princess Kaguya*](https://www.ghibli.jp/works/kaguyahime/) were acting references.
 
-Two further studies made with OpenAI image generation informed the drawings. The carriage study supplied the pose and colours for the return to the window. The viaduct study suggested the low horizon and the strip of amber windows beneath the diagrams. In [the finished scene](night.nothing), frames 1056–3071, the sky, hills, train, bridge, reflections and trees are editable NCF drawings.
+Hand studies by [Moa810](https://hatoking.com/) and [Miyuli](https://www.miyuliart.com/) informed the finger shapes. The [WebXR generic hand](https://github.com/immersive-web/webxr-input-profiles/tree/main/packages/assets/profiles/generic-hand) served as a posing model to check the reach and the views from the aisle and both eyes. The model stays outside the film.
+
+Five earlier studies used OpenAI image generation. Three illustrated poses were traced for the first version of the opening. The passenger, arm and camera move have since been rebuilt around the same sightline to Vega. The other studies informed the colours and composition of the carriage and the low horizon beneath the diagrams. In [the viaduct scene](night.nothing), frames 1056–3071, the sky, hills, train, bridge, reflections and trees are editable NCF drawings.
 
 The illustrations were drawn for this film using those references. The closing credit uses [Grida’s official logo](https://grida.co/brand). The only raster images in the project are the four reusable brush tips below.
 

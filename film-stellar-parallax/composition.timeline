@@ -1,15 +1,26 @@
 #timeline 0.9
 composition fps 24/1 size 1920x1080
 marker three-stops at 0f "One row back"
+marker bend at 32f "Over the right elbow"
 marker aim range [48f,84f) "Past her shoulder"
+marker sleeve at 56f "The fold inside the elbow"
+marker forward at 66f "Past her ear"
 marker pov at 84f "Through my eyes"
 marker escape range [120f,133f) "Across to the right eye"
+marker loosen at 150f "A little daylight between the fingers"
 marker catch at 179f "Got it"
 marker escape-again range [187f,200f) "Back to the left eye"
 marker pull-back range [206f,234f) "Back to the aisle"
 marker smile at 234f "A private joke"
+marker blink range [237f,249f) "Chin into collar"
+marker look-up at 254f "Eyes first"
 marker settle at 276f "The shoulder settles"
-marker pause at 420f "Back to Vega"
+marker on-the-glass range [286f,344f) "Up to the glass"
+marker named at 355f "It’s called Vega"
+marker squeeze range [394f,406f) "Both eyes nearly close"
+marker pause at 420f "One eye stays on Vega"
+marker unguarded at 439f "She catches herself"
+marker second-reach at 516f "The sleeve unfolds"
 marker move-in range [535f,576f) "Into the window"
 marker your-turn at 576f "Your turn"
 marker wink at 632f "Close one eye"
@@ -19,6 +30,7 @@ marker closer range [979f,994f) "Closer to your nose"
 marker back range [1034f,1051f) "Same six centimetres"
 marker overhead at 1056f "From above"
 marker lift range [1056f,1116f) "Follow the thumbnail"
+marker cuff at 1066f "The hand becomes a diagram"
 marker hidden at 1172f "Where could it be?"
 marker one-eye at 1392f "One direction, three possibilities"
 marker both-eyes at 1512f "Only one fits"
@@ -53,9 +65,11 @@ marker goodnight range [3984f,4032f) "Vega stays a moment longer"
 [0,3840) A1 sound/ride.opus
 [0,1128) A3 sound/carriage.opus
 [84,216) V3 through-my-eyes.nothing in 84
-[216,576) V2 glass.nothing in 216
+[216,280) V2 glass.nothing in 216
 [216,576) V3 one-row-back.nothing in 216
 [216,576) V4 seat-back.nothing in 216
+[280,488) V2 in-the-glass.nothing
+[488,576) V2 glass.nothing in 488
 [576,1056) V3 through-my-eyes.nothing in 576
 [600,2016) V4 switch-eyes.nothing
 [1056,3072) V1 night.nothing

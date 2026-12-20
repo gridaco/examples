@@ -1,45 +1,51 @@
-<scene width="198" height="308" frame-rate="24">
-  <!-- The sightlines meet at the same thumbnail as in the train. Close the cuff where the diagram ends. -->
+<scene width="266" height="360" frame-rate="24">
+  <!-- The two rays meet on the nail. The same grip holds after the window drops out of view. -->
   <group id="thumb" translate-x="87" translate-y="50" rotate="-3" scale-x="0.288" scale-y="0.288">
     <group translate-x="-353" translate-y="-134">
       <sequence href="right-hand.nothing" begin="0s" dur="100s" source-start="55s" translate-x="0" translate-y="0"/>
-      <group id="fold" translate-x="332" translate-y="616" rotate="-17">
+      <group id="fold" translate-x="500" translate-y="635" rotate="-45">
         <group translate-x="-320" translate-y="-630">
-          <shape>
-            <path d="M64 866 C114 810 216 796 352 884 L424 981 Q246 983 64 866Z"/>
-            <fill><paint><solid color="#B45620FF"/></paint></fill>
-          </shape>
+          <group id="inside-the-cuff">
+            <shape>
+              <path d="M64 867 C118 832 256 814 352 886 L422 981 Q234 984 64 867Z"/>
+              <fill><paint><solid color="#AD4623FF"/></paint></fill>
+            </shape>
+            <shape>
+              <path d="M80 863 Q220 800 343 889 L397 964 L298 942 L152 916Z"/>
+              <fill><paint><solid color="#DF741EFF"/></paint></fill>
+            </shape>
+            <shape>
+              <path d="M105 882 Q274 974 399 973"/>
+              <stroke stroke-width="31" stroke-profile-widths="0.05 0.92 1 0.26">
+                <brush type="stretch" href="brushes/filbert.png"/>
+                <paint><solid color="#83263AFF"/></paint>
+              </stroke>
+            </shape>
+            <shape>
+              <path d="M95 875 Q212 866 318 909"/>
+              <stroke stroke-width="24" stroke-profile-widths="0.45 1 0.6 0.1">
+                <brush type="stretch" href="brushes/scumble.png"/>
+                <paint><solid color="#FCA934A9"/></paint>
+              </stroke>
+            </shape>
+          </group>
           <sequence href="ribbed-cuff.nothing" begin="0s" dur="100s" source-start="0s" translate-x="0" translate-y="0"/>
-          <shape>
-            <path d="M73 864 Q250 963 420 978"/>
-            <stroke stroke-width="21" stroke-profile-widths="0.15 1 0.88 0.14">
-              <brush type="stretch" href="brushes/filbert.png"/>
-              <paint><solid color="#913D29FF"/></paint>
-            </stroke>
-          </shape>
-          <shape>
-            <path d="M137 689 Q162 591 267 599 M202 606 Q141 718 106 837"/>
-            <stroke stroke-width="29" stroke-profile-widths="0.45 1 0.72 0.08">
-              <brush type="stretch" href="brushes/drag.png"/>
-              <paint><solid color="#FFE184FF"/></paint>
-            </stroke>
-          </shape>
         </group>
       </group>
-      <shape>
-        <path d="M211 523 C195 391 303 360 318 199 Q320 72 369 77"/>
-        <stroke stroke-width="19" stroke-profile-widths="0.12 0.89 0.53 1 0.18">
-          <brush type="stretch" href="brushes/filbert.png"/>
-          <paint><solid color="#FFCE7CFF"/></paint>
-        </stroke>
-      </shape>
-      <shape>
-        <path d="M333 164 L332 99 Q371 87 383 123"/>
-        <stroke stroke-width="17" stroke-profile-widths="0.45 1 0.72 0.08">
-          <brush type="stretch" href="brushes/drag.png"/>
-          <paint><solid color="#FFF0B8FF"/></paint>
-        </stroke>
-      </shape>
+      <!-- One high spot that survives at the size of the diagram. -->
+      <group id="catch-light">
+        <animate attributeName="opacity" fill="freeze">
+          <key frame="0" value="0" ease="spline" keySplines="0.37 0 0.47 1"/>
+          <key frame="18" value="1"/>
+        </animate>
+        <shape>
+          <path d="M326 145 L323 113 Q330 92 357 99"/>
+          <stroke stroke-width="17" stroke-profile-widths="0.14 0.93 1 0.17">
+            <brush type="stretch" href="brushes/drag.png"/>
+            <paint><solid color="#FFF5AFFF"/></paint>
+          </stroke>
+        </shape>
+      </group>
     </group>
   </group>
 </scene>

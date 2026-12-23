@@ -8,7 +8,7 @@
 
 You can develop a sample alongside a local engine checkout. Select the local build explicitly and keep machine-specific paths and dependency overrides out of the project.
 
-To check a film with a locally built [N4 CLI](https://github.com/gridaco/nothing/tree/main/n4), set `N4_BIN` to the executable's absolute path and run `"$N4_BIN" check .` from the film folder.
+To check a film with a locally built [Nothing CLI](https://github.com/gridaco/nothing/tree/main/runtime), set `NOTHING_BIN` to the executable's absolute path and run `"$NOTHING_BIN" check .` from the film folder.
 
 If the sample needs an unreleased feature, keep it on a branch or in a draft pull request. Before merging, run the documented steps with the published release and no local overrides.
 
@@ -21,7 +21,7 @@ The upstream maintainers author and maintain the examples for their project.
 | Example folders | Upstream maintainers |
 | --- | --- |
 | `fx-*/` | [FX](https://github.com/gridaco/fx) |
-| `film-*/` | [N4 in gridaco/nothing](https://github.com/gridaco/nothing) |
+| `film-*/` | [Nothing](https://github.com/gridaco/nothing) |
 | `canvas-*/` | [dotcanvas in gridaco/grida](https://github.com/gridaco/grida/tree/main/packages/dotcanvas) |
 
 Start from an upstream example when one exists. Link to its source in the example README so future updates can be traced. For a new example, coordinate with the upstream maintainers before opening a pull request. Ask them to review format-specific changes.
@@ -36,5 +36,5 @@ Copy [TEMPLATE.md](TEMPLATE.md) into the example folder as `README.md` and repla
 - `slug` matches the full folder name, including the type prefix.
 - `description` is a one-sentence summary.
 - `tags` is a list of lowercase keywords. Use `[]` when there are none.
-- `framework` names the primary tool or framework, such as `FX`, `N4`, or `dotcanvas`.
+- `framework` names the primary tool or framework, such as `FX`, `Nothing`, or `dotcanvas`.
 - `homepage` is the example's public URL. Use `null` when there is no public page.

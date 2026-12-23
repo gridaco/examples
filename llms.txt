@@ -12,5 +12,5 @@ Browse the top-level folders for an example that matches the user's goal. Use th
 
 - [FX](https://github.com/gridaco/fx): Tools for running FX workflows.
 - [Nothing](https://github.com/gridaco/nothing): The engine and format specifications behind Film.
-- [N4 films](https://github.com/gridaco/nothing/tree/main/n4/examples) and [NCF scenes](https://github.com/gridaco/nothing/tree/main/ncf/examples) demonstrate individual techniques and edits.
+- [Nothing films](https://github.com/gridaco/nothing/tree/main/runtime/examples) and [NCF scenes](https://github.com/gridaco/nothing/tree/main/ncf/examples) demonstrate individual techniques and edits.
 - [dotcanvas](https://grida.co/dotcanvas): Canvas project format and tooling.

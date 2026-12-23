@@ -17,3 +17,9 @@ Read the [skill doctrine](doctrine.md) before adding or revising a skill. Check 
 | --- | --- |
 | [NCF authoring](ncf-authoring/SKILL.md) | Editable scenes, timelines, reuse and native playback checks. |
 | [NCF feedback](ncf-feedback/SKILL.md) | Distinguishing local problems from defects and missing capabilities, then preparing upstream feedback. |
+
+## FX
+
+| Skill | Use it for |
+| --- | --- |
+| [FX assets](fx-assets/SKILL.md) | Generating images, clips, audio and other media as needed. FX is optional. |

@@ -3,7 +3,7 @@ name: Grida Logo Motion
 slug: film-grida-logo-motion
 description: Three drafting compasses draw the Grida symbol in white ink before the name slides into place.
 tags: [branding, typography, motion]
-framework: N4
+framework: Nothing
 homepage: null
 ---
 
@@ -15,17 +15,19 @@ The [film](composition.timeline) is silent and runs for 95 frames at 24 fps on a
 
 ## How to open or run
 
-Open this folder in Grida Film. The lettering uses Helvetica Neue Bold. Keep Helvetica Neue installed for the authored appearance. The symbol and drawing tools are paths. Tested with N4 0.9.8 on Apple silicon with Metal.
+Open this folder in Grida Film. The lettering uses Helvetica Neue Bold. Keep Helvetica Neue installed for the authored appearance. The symbol and drawing tools are paths. Tested with [Nothing 0.9.10](https://github.com/gridaco/nothing/releases/tag/v0.9.10) on Apple silicon with Metal. All 95 frames and the cover match 0.9.8 pixel for pixel.
 
-From the project folder, run these commands with `n4` on your path. N4 0.9.8 renders the timeline over black. The standalone cover retains transparency, so view it against a dark background. Choose a fresh output directory on another run.
+From the project folder on an Apple silicon Mac, install the released runtime with npm and run these commands. Nothing renders the timeline over black. The standalone cover retains transparency, so view it against a dark background. Choose a fresh output directory on another run.
 
 ```sh
-n4 check .
-n4 inspect .
-n4 check thumbnail.nothing
+npm install --prefix .local/nothing libnothing@0.9.10
+export NOTHING_BIN="$PWD/.local/nothing/node_modules/@nothing-sdk/runtime-darwin-arm64/native/nothing"
+"$NOTHING_BIN" check .
+"$NOTHING_BIN" inspect .
+"$NOTHING_BIN" check thumbnail.nothing
 mkdir -p renders
-n4 render . --strict --frames 0,12,24,36,48,55,64,94 --out renders/film
-n4 render thumbnail.nothing --strict --frames 0 --out renders/cover
+"$NOTHING_BIN" render . --strict --frames 0,12,24,36,48,55,64,94 --out renders/film
+"$NOTHING_BIN" render thumbnail.nothing --strict --frames 0 --out renders/cover
 ```
 
 ## How it works

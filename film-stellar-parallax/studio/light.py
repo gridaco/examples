@@ -11,6 +11,8 @@ from pathlib import Path
 import nothing as n
 from nothing.exposure import Sheet
 
+from .solar import corona, sun
+
 
 # Five exposures in half a second. Numbers in each performance count cels
 # from zero, and brightness is a percentage of the original pigment.
@@ -18,7 +20,6 @@ CADENCE = (2, 3, 2, 3, 2)
 BROAD = (0.44, 0.97, 1, 0.48)
 RIM = (0.45, 1, 0.72, 0.08)
 AIR = (0.26, 1, 0.85, 0.15)
-CORONA = (0.52, 1, 0.93, 0.52)
 
 
 class Pulse:
@@ -195,82 +196,6 @@ def airglow() -> n.Scene:
     return page
 
 
-def sun() -> n.Scene:
-    page = n.Scene(640, 640, fps=24)
-    star = page.group(name="sun", at=(320, 320))
-    pulse = Pulse(cels=40, repeat=27)
-
-    # Keep the sky visible through the outer strokes.
-    far = star.group(name="reflected-colour")
-    mark(far, "#DD675725", 412, "M-316 19 Q-31 -32 293 64", (.64, .94, 1, .68))
-    mark(far, "#D2715126", 372, "M69 -283 Q-109 -31 -42 300", (.72, .95, 1, .54))
-    mark(far, "#CE554520", 304, "M-221 156 C-111 -83 38 -126 249 -106", CORONA)
-    mark(far, "#B9605021", 293, "M228 -141 Q148 101 -93 232", CORONA)
-    mark(far, "#E7893F32", 298, "M-209 -125 Q-39 -65 168 170", CORONA)
-    mark(far, "#FA863127", 307, "M140 207 Q-44 13 -140 -203", CORONA)
-    mark(far, "#EA7A3717", 262, "M-172 203 Q-12 -4 175 -224", CORONA)
-    mark(far, "#FF8B393A", 256, "M-207 53 Q-56 -69 220 -65", CORONA)
-    mark(far, "#FC864438", 204, "M207 -88 Q20 88 -168 110", CORONA)
-
-    glow = star.group(name="light-on-paper")
-    pulse.wash(glow, {
-        0: 90, 4: 91, 6: 93, 8: 95, 10: 97, 12: 99, 14: 100, 16: 99,
-        18: 97, 20: 94, 22: 92, 25: 90, 28: 89, 35: 90,
-    })
-    mark(glow, "#EA725228", 149, "M-54 132 C-163 81 -158 -65 -30 -138", CORONA)
-    mark(glow, "#FF835324", 169, "M100 -123 C181 -38 135 111 17 146", CORONA)
-    mark(glow, "#F3924430", 136, "M-101 -35 Q-60 -104 94 -77", CORONA)
-    mark(glow, "#F38B3725", 141, "M104 18 Q92 107 -51 87", CORONA)
-    mark(glow, "#FFAF3453", 176, "M-145 57 Q-99 -61 111 -90", CORONA)
-    mark(glow, "#FF9C3442", 156, "M-84 121 Q60 78 112 -70", CORONA)
-    mark(glow, "#FFB94776", 148, "M-120 -41 Q-24 26 114 39", CORONA)
-    mark(glow, "#FFAA3460", 142, "M68 -117 Q-63 -22 -73 93", CORONA)
-    mark(glow, "#FFA13776", 91, "M48 83 Q99 14 46 -57", CORONA)
-    mark(glow, "#FFAC4073", 96, "M-43 -84 Q-108 -10 -33 56", CORONA)
-
-    haze = star.group(name="corona")
-    mark(haze, "#FFB534AA", 132, "M-80 -17 Q0 14 80 12", (.58, 1, .97, .58))
-    mark(haze, "#FFCF4A99", 144, "M35 -77 Q-14 -2 6 81", (.62, .93, 1, .78))
-    mark(haze, "#FFD269A0", 64, "M-62 23 Q-57 -44 10 -56", CORONA)
-    mark(haze, "#FFBB60B3", 54, "M79 -3 Q37 -73 -24 -45", CORONA)
-    mark(haze, "#FFBC57AD", 64, "M57 -7 Q53 63 -15 46", CORONA)
-    mark(haze, "#FFAD3DC5", 71, "M-68 -15 Q-48 53 16 45", CORONA)
-    mark(haze, "#FFDC7754", 11, "M-39 26 C-52 -2 -32 -48 11 -41", (.09, .81, 1, .31), "drag")
-    mark(haze, "#FFBD4959", 14, "M-14 44 C19 50 45 28 42 -12", (.38, 1, .62, .02), "drag")
-    mark(haze, "#FFD65DA0", 15, "M-28 -27 Q6 -56 33 -17", (.22, .87, .7, .1), "wash")
-    mark(haze, "#FFC45BA1", 13, "M33 -9 Q40 21 13 33", (.25, 1, .91, .21), "wash")
-
-    # Stagger the starts by four cels to carry the eye clockwise around the disc.
-    left = pulse.glint(star, "near-the-rim", 2, (5, 14, 24, 39, 60, 77, 82, 74, 57, 39, 26, 14, 6))
-    mark(left, "#FFE2758B", 16, "M-38 10 Q-43 -25 -11 -37", (.16, .86, 1, .29), "wash")
-    mark(left, "#FFF0B6A8", 6, "M-43 2 Q-44 -17 -29 -31 M-25 -35 Q-19 -40 -9 -41",
-         (.04, .91, .82, .16), "drag")
-    top = pulse.glint(star, "crown", 6, (5, 12, 23, 41, 62, 80, 84, 73, 56, 37, 21, 10, 4))
-    mark(top, "#FFCF6276", 17, "M-31 -33 Q3 -58 38 -24", (.15, .87, .74, .3), "wash")
-    mark(top, "#FFF5BBCE", 5, "M-27 -36 Q-15 -46 6 -43 M13 -42 Q21 -39 28 -34",
-         (.04, .81, .77, .21), "drag")
-    mark(top, "#FFE985A3", 4, "M-38 -35 Q-28 -46 -18 -47 M-8 -51 Q2 -52 14 -49",
-         (.1, .73, 1, .05), "filbert")
-    right = pulse.glint(star, "afterglow", 10, (5, 14, 25, 40, 54, 60, 57, 45, 32, 22, 16, 10, 6, 3))
-    mark(right, "#FFDF828F", 10, "M-3 -50 C21 -47 52 -32 47 11", (.09, .85, .76, .01), "drag")
-    mark(right, "#FFEC9FBF", 4, "M16 -48 Q37 -40 46 -19 M49 -12 L50 -4", (.06, .8, .42, .03), "drag")
-
-    disc = star.group(name="hot-centre")
-    disc.path(
-        "M-33 -5 C-31 -22 -18 -37 4 -34 C25 -33 34 -17 34 2 Q33 18 22 26 "
-        "Q11 36 -6 34 C-24 32 -38 16 -33 -5Z", fill="#FFD469FF",
-    )
-    mark(disc, "#FFD964F0", 10, "M-31 2 Q-27 -28 4 -34 Q28 -32 33 -1", (.05, .92, .87, 1, .08), "wash")
-    mark(disc, "#FFF59ADB", 36, "M-35 3 Q0 -24 32 -12", CORONA)
-    mark(disc, "#FFA343CC", 16, "M-28 15 Q-9 38 20 24", (.24, .73, 1, .11), "wash")
-    mark(disc, "#FFE996F9", 10, "M-31 -7 Q-25 -28 1 -31", (.23, 1, .8, .05), "filbert")
-    mark(disc, "#FFF9CDFF", 5, "M-26 -13 Q-20 -25 -6 -26", (.31, 1, .96, .66), "filbert")
-    mark(disc, "#FFF0A090", 31, "M-20 -2 Q-1 -25 27 -17", CORONA)
-    mark(disc, "#FFA142CC", 8, "M6 29 Q25 22 29 7", RIM, "drag")
-    mark(disc, "#FFF5B5FF", 6, "M-27 -13 Q-16 -30 -5 -27", RIM, "drag")
-    return page
-
-
 def lamplight() -> n.Scene:
     """On the glass the reflection is long, broken, and much slower to fade."""
     pane = n.Scene(2260, 1280, fps=24)
@@ -297,6 +222,6 @@ def lamplight() -> n.Scene:
 def build(root: Path) -> dict[str, bytes]:
     paintings = {
         "vega": vega, "gold": gold, "ice": ice, "amber": amber,
-        "airglow": airglow, "sun": sun, "lamplight": lamplight,
+        "airglow": airglow, "corona": corona, "sun": sun, "lamplight": lamplight,
     }
     return {f"art/{name}.nothing": paint().freeze().ncf() for name, paint in paintings.items()}

@@ -1,4 +1,4 @@
-"""Cut the ride once. The last 28 seconds also play as a standalone short."""
+"""Cut the ride once. The ending also plays as a standalone short."""
 
 from pathlib import Path
 
@@ -11,17 +11,21 @@ from .beats import BACK, CLOSE, NEAR
 # Set these for the two saved cuts, including any personal take on A2.
 CAPTIONS = True
 VOICE = None  # For a reading, use "sound/voice.m4a".
+LOGO = "grida-logo-motion"
 
 # Film frames, with the last frame of each range excluded.
 PANE = 280
 PANE_END = 488
 OVERHEAD = 1056
+TELESCOPE, LENS_READY = 2304, 36
 STATION = 3072
 WINDOW = 3360
 LAST_CATCH = 3600
 RETURN = 3768
 LAKE = 3840
-END = 4032
+LOGO_START = LAKE + 184  # First fully black frame of the Vega fade.
+MIX_END = 4032
+END = LOGO_START + 95  # Full Grida animation at its original 24 fps.
 
 
 def edit(*, captions: bool = CAPTIONS, voice: str | None = VOICE) -> Timeline:
@@ -46,9 +50,9 @@ def edit(*, captions: bool = CAPTIONS, voice: str | None = VOICE) -> Timeline:
     # Carry the blink into the overhead drawing and the orbit into the station.
     shot("V4", "switch-eyes", 600, 2016)
     shot("V1", "night", OVERHEAD, STATION)
-    shot("V2", "the-ruler", OVERHEAD, 2328, source=96)
+    shot("V2", "the-ruler", OVERHEAD, TELESCOPE + LENS_READY, source=96)
     shot("V3", "lift", OVERHEAD, 1172)
-    shot("V3", "telescope", 2304, 2736)
+    shot("V3", "telescope", TELESCOPE, 2736)
     shot("V4", "parallax", 2712, 3152)
     shot("V1", "down-the-line", STATION, WINDOW)
     shot("V3", "kilometres", 3242, 3343)
@@ -60,8 +64,8 @@ def edit(*, captions: bool = CAPTIONS, voice: str | None = VOICE) -> Timeline:
     shot("V2", "glass", LAST_CATCH, RETURN, source=CLOSE)
     shot("V3", "one-last-time", LAST_CATCH, RETURN)
     shot("V1", "this-window", RETURN, LAKE, source=RETURN - WINDOW)
-    shot("V1", "one-window", LAKE, END)
-    shot("V2", "made-with-grida", 3960, 4024)
+    shot("V1", "one-window", LAKE, LOGO_START)
+    film.place(LOGO, track="V1", start=LOGO_START, duration=END - LOGO_START)
 
     shot("V5", "captions", 0, LAKE)
     if not captions:
@@ -74,7 +78,8 @@ def edit(*, captions: bool = CAPTIONS, voice: str | None = VOICE) -> Timeline:
     film.place("sound/viaduct.opus", track="A3", start=3036, duration=WINDOW - 3036)
     film.place("sound/window.opus", track="A3", start=WINDOW, duration=LAKE - WINDOW)
     # Let us hear the lake one second before the cut.
-    film.place("sound/across.opus", track="A4", start=LAKE - 24, duration=END - LAKE + 24)
+    film.place("sound/across.opus", track="A4", start=LAKE - 24, duration=MIX_END - LAKE + 24)
+    film.place("sound/score.opus", track="A5", start=0, duration=MIX_END)
     _markers(film)
     return film
 
@@ -120,8 +125,9 @@ def _markers(film: Timeline) -> None:
     cue("one-eye", 1392, "One direction, three possibilities")
     cue("both-eyes", 1512, "Only one fits")
     cue("ruler", 1824, "Five spans to the thumb")
-    cue("orbit", 2256, "Six months apart")
-    cue("telescope", 2304, "Through the telescope")
+    cue("orbit", 2200, "Six months apart")
+    cue("two-bearings", 2250, "Two views of Vega")
+    cue("telescope", TELESCOPE, "Through the telescope")
     cue("drift", 2564, "Vega moves, too")
     cue("year", 2698, "One year repeats")
     cue("measure", 2748, "Vega’s parallax")
@@ -140,9 +146,9 @@ def _markers(film: Timeline) -> None:
     cue("home", RETURN, "Just the train")
     cue("lake", LAKE, "Across the lake")
     cue("window-light", 3888, "One lit window")
-    cue("credit", 3960, "Made with Grida", 4024)
     cue("behind", 3974, "Behind the hill")
-    cue("goodnight", 3984, "Vega stays a moment longer", END)
+    cue("goodnight", 3984, "Vega stays a moment longer", LOGO_START)
+    cue("credit", LOGO_START, "Grida", END)
 
 
 def build(root: Path, *, captions=CAPTIONS) -> dict[str, bytes]:

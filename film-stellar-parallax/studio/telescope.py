@@ -12,22 +12,25 @@ from nothing import paint
 from nothing.animation import Spline, seconds
 from nothing.recipes import vertex_progress
 
-from . import ruler
+from . import orbit as journey, ruler
+from .beats import MOVE
 from .camera import thin
+from .cut import LENS_READY
 from .ruler import ink
 
 
-# The first year is slow enough to learn the pattern. Pick up the pace twice.
-SEASONS = (44, 124, 196, 260)
+# Let the two observations register before tracing the intervening arc.
+SECOND_DATE, CONNECT, HALF_YEAR = 58, 124, 150
+SEASONS = (LENS_READY, 2*HALF_YEAR - CONNECT, 226, 278)
 YEARS = len(SEASONS) - 1
 ARCS = 8                      # cubics in one circuit
-DRIFT = 184                   # steady horizontal motion per year
+DRIFT = 128                   # steady horizontal motion per year
 MAJOR, MINOR = 68, 60         # apparent annual displacement either side of centre
 SUBTRACT = 1.0                # fraction of the drift taken out of the observation
 ENLARGE = 3                   # magnify the residual for the last pencil mark
-REMOVE, CLEAN, CLOSE = 278, 323, 363
+REMOVE, CLEAN, CLOSE = 286, 326, 363
 DURATION = 432
-CENTRE = (960, 455)
+CENTRE = ruler.LENS_CENTRE
 TRACE = (MAJOR * ENLARGE, MINOR * ENLARGE)
 RADIUS = TRACE[0]
 SETTLE = Spline(.42, 0, .52, 1)
@@ -80,13 +83,39 @@ def travel():
     Keep every anniversary and enough in-betweens to ease through the bends.
     The star slows as its annual and steady motions oppose one another.
     """
-    keys = [(0, 0)]
+    keys = [(0, 0), (LENS_READY, 0)]
     for year, (start, end) in enumerate(zip(SEASONS, SEASONS[1:])):
+        if year == 0:
+            start = CONNECT
         frames = end - start
         distance = vertex_progress([position(f / frames) for f in range(frames + 1)])
-        for f in thin(distance, 0, frames, tolerance=.0003):
-            keys.append((start + f, round((year + distance[f]) / YEARS, 7)))
+        bounds = [0, HALF_YEAR-start, frames] if year == 0 else [0, frames]
+        for a, b in zip(bounds, bounds[1:]):
+            for f in thin(distance, a, b, tolerance=.0003):
+                keys.append((start + f, round((year + distance[f]) / YEARS, 7)))
     return keys + [(SEASONS[-1], 1)]
+
+
+def compare(drawing):
+    """The blue and gold rings match the observers on the orbit."""
+    pair = drawing.group(name="six-month-comparison")
+    cue(pair.opacity, (LENS_READY-4, 0), (LENS_READY+5, 1), (CONNECT, 1), (HALF_YEAR, 0))
+    x1, x2 = position(0)[0], position(.5)[0]
+    for x, colour, name in [(x1, journey.FIRST, "blue-date"), (x2, journey.SECOND, "gold-date")]:
+        spot = pair.group(name=name, at=(x, 0))
+        if x == x2:
+            cue(spot.opacity, (SECOND_DATE-3, 0), (SECOND_DATE+5, 1))
+        spot.circle(at=(0, 0), r=22).stroke(colour, width=2.6)
+        ink(spot, "M0 -31 V-18 M0 18 V31 M-31 0 H-18 M18 0 H31", colour, 2.3)
+    old = pair.group(name="last-exposure", at=(x1, 0))
+    cue(old.opacity, (SECOND_DATE-2, 0), (SECOND_DATE+2, .56))
+    old.path("M0 -14 Q1 -1 11 0 Q1 1 0 14 Q-1 1 -11 0 Q-1 -1 0 -14Z", fill=journey.FIRST)
+    dates = pair.group(name="same-six-months", at=((x1+x2)/2, -53))
+    cue(dates.opacity, (SECOND_DATE+2, 0), (SECOND_DATE+14, 1), (CONNECT-12, 1), (CONNECT, 0))
+    a = (x1-x2)/2
+    ink(dates, f"M{-a} -7 v14 M{-a} 0 Q-6 -2 {a} 0 M{a} -7 v14", journey.SECOND, 2.8)
+    dates.sequence("art/six-months.nothing", at=(-94, -61), scale=(.59, .59),
+                   start=0, duration=DURATION)
 
 
 def observations(lens):
@@ -101,15 +130,21 @@ def observations(lens):
     trail = orbit.stroke("#FFD795EF", width=3.4, cap="round", join="round", end=0)
     keys = travel()
     trail.end.linear(keys, fill="freeze")
+    compare(drawing)
 
     for i, date in enumerate(SEASONS[:-1]):
         dot = orbit.at_vertex(i * ARCS).group(name=f"same-season-{i + 1}")
-        cue(dot.opacity, (date + 2, 0), (date + 9, .9), (REMOVE + 4, .9), (CLEAN - 1, 0))
+        start = CONNECT+8 if i == 0 else date+2
+        cue(dot.opacity, (start, 0), (start+7, .9), (REMOVE + 4, .9), (CLEAN - 1, 0))
         dot.circle(at=(0, 0), r=8.5).stroke("#FEC36CFF", width=2.3)
         dot.circle(at=(0, 0), r=3.6, fill="#FFE78BFF")
 
     tip = orbit.attach()
-    tip.along.linear(keys, fill="freeze")
+    # The first two exposures are taken six months apart. Complete the
+    # curve under the second exposure before following the moving tip.
+    second = dict(keys)[HALF_YEAR]
+    tip.along.linear([(0, 0), (SECOND_DATE-1, 0), (SECOND_DATE, second),
+                      *((t, k) for t, k in keys if t >= HALF_YEAR)], fill="freeze")
     star = tip.group(name="vega-through-the-glass")
     for scale in star.scale_x, star.scale_y:
         cue(scale, (12, 1.28), (46, .84), (251, .84), (265, .92), (324, .92), (362, 1.15))
@@ -119,21 +154,21 @@ def observations(lens):
 def proper_motion(lens):
     half = DRIFT * YEARS / 2
     arrow = lens.group(name="drift")
-    cue(arrow.opacity, (128, 0), (148, .76), (269, .88), (315, 0))
+    cue(arrow.opacity, (148, 0), (172, .76), (282, .88), (318, 0))
     cue(arrow.scale_x, (REMOVE, 1), (CLEAN - 1, max(.04, 1 - SUBTRACT)))
     cue(arrow.y, (REMOVE, 0), (CLEAN - 1, -26))
     shaft = ink(arrow, f"M{-half-1} 106 C{-half*.51} 102 {half*.565} 107 {half-1} 104",
                 "#9CD8FFFF", 3.25, end=0)
-    cue(shaft.end, (140, 0), (255, 1))
+    cue(shaft.end, (158, 0), (270, 1))
     head = arrow.group(at=(half, 0))
-    cue(head.opacity, (248, 0), (257, 1))
+    cue(head.opacity, (264, 0), (272, 1))
     ink(head, "M-16 94 L2 104 L-15 116", "#A1D6FFFF", 3.7)
     dry = brush(arrow, "drag", "#A1D3FC80", 8, f"M{-half-4} 110 Q-52 100 {half-26} 111",
                 (.17, 1, .63, .08), end=0)
-    cue(dry.end, (144, 0), (256, 1))
+    cue(dry.end, (162, 0), (271, 1))
 
     year = lens.group(name="one-year", at=(position(0)[0], -105))
-    cue(year.opacity, (104, 0), (123, 1), (264, 1), (289, 0))
+    cue(year.opacity, (SEASONS[1]-11, 0), (SEASONS[1]+5, 1), (SEASONS[-1]+4, 1), (303, 0))
     ink(year, f"M0 9 L0 -10 M0 0 Q{DRIFT/2-6} -3 {DRIFT} 0 M{DRIFT} -9 L{DRIFT} 10",
         "#FFCC72FF", 3.4)
     brush(year, "drag", "#ED943FBE", 5, f"M-1 4 Q{DRIFT/2+21} 1 {DRIFT-3} 5")
@@ -196,12 +231,40 @@ def far_lights(sky):
         light.circle(at=(0, 0), r=2.7, fill="#FFFFE9FF")
 
 
+def barrel(glass):
+    """View across the brass tube until the eyepiece turns to face us."""
+    back = glass.group(name="barrel")
+    cue(back.opacity, (20, 1), (LENS_READY-2, 0))
+    depth = 196
+    metal = paint.linear((0, -396), (0, 396), [
+        (0, "#845638FF"), (.07, "#40537BFF"), (.25, "#213965FF"),
+        (.63, "#091532FF"), (.90, "#121F41FF"), (1, "#365181FF"),
+    ])
+    cap = back.group(name="far-rim")
+    cue(cap.x, (9, -depth), (SEASONS[0], 0))
+    cue(cap.scale_x, (9, .29), (SEASONS[0], 1))
+    cap.circle(at=(0, 0), r=397, fill=metal).stroke("#101C37FF", width=12)
+    wall = back.group(name="brass")
+    cue(wall.scale_x, (9, 1), (SEASONS[0], .001))
+    wall.rect(at=(-depth/2, 0), width=depth, height=794, fill=metal)
+    for i, (colour, width) in enumerate([("#0E1738FF", 14), ("#B47A48FF", 7), ("#607CA1FF", 4)]):
+        ridge = back.group()
+        cue(ridge.x, (9, -depth + 24*i), (SEASONS[0], 0))
+        cue(ridge.scale_x, (9, .29), (SEASONS[0], 1))
+        ink(ridge, "M0 -397 A397 397 0 0 0 0 397", colour, width)
+        brush(ridge, "drag", "#FFD5A1C7", 9, "M-364 -155 Q-340 -253 -238 -317")
+
+
 def eyepiece(lens):
-    glass = lens.group(name="glass")
-    cue(glass.opacity, (8, 0), (28, 1), (402, 1), (428, 0))
-    for scale in glass.scale_x, glass.scale_y:
-        cue(scale, (13, .15), (SEASONS[0], 1))
-    sky = glass.group(name="fixed-sky")
+    mount = lens.group(name="eyepiece-mount")
+    cue(mount.opacity, (5, 0), (20, 1), (400, 1), (426, 0))
+    cue(mount.rotation, (9, -19), (SEASONS[0], 0))
+    for scale in mount.scale_x, mount.scale_y:
+        cue(scale, (5, .12), (SEASONS[0], 1))
+    barrel(mount)
+    glass = mount.group(name="glass")
+    cue(glass.scale_x, (9, .29), (SEASONS[0], 1))
+    sky = glass.group(name="glass-wash")
     sky.circle(at=(0, 0), r=388, fill=paint.radial((0, 0), 388, [
         (0, "#142960E8"), (.67, "#0F2259D1"), (.89, "#061137BE"), (1, "#040E2DFA")
     ]))
@@ -210,13 +273,19 @@ def eyepiece(lens):
     brush(sky, "drag", "#6797BD26", 83, "M-325 148 Q-167 54 231 -96 M-218 148 Q-1 37 287 -72")
     brush(sky, "wash", "#6C8FB52A", 52, "M-289 222 Q-99 158 184 -67")
     brush(sky, "filbert", "#3C5EA74D", 45, "M-161 291 Q90 234 265 75")
-    far_lights(sky)
+    # Move through the rim on the way out. The reference stars and the
+    # measured radius stay put until the new diagram has picked them up.
+    far_lights(glass)
+    rim = glass.group(name="brass-lip")
+    for layer in sky, rim:
+        for axis in layer.scale_x, layer.scale_y:
+            cue(axis, (393, 1), (430, 1.64))
 
     def arc(radius, start, end, tip, colour, width):
         def point(deg):
             return f"{radius*cos(radians(deg)):.3f} {radius*sin(radians(deg)):.3f}"
         d = f"M{point(start)} A{radius} {radius} 0 0 1 {point(end)}"
-        brush(sky, tip, colour, width, d)
+        brush(rim, tip, colour, width, d)
 
     # Cool spill under the brass lip. Catch the train light at upper left.
     arc(371, 122, 215, "wash", "#5098C088", 35)
@@ -224,7 +293,7 @@ def eyepiece(lens):
     arc(367, 284, 6, "drag", "#326CB863", 21)
     arc(378, 12, 116, "wash", "#2849939F", 32)
     for radius, width, colour in [(385, 13, "#06102CFF"), (393, 8, "#284370ED"), (398, 8, "#1B2F53FF")]:
-        sky.circle(at=(0, 0), r=radius).stroke(colour, width=width)
+        rim.circle(at=(0, 0), r=radius).stroke(colour, width=width)
     arc(401, 174, 290, "wash", "#B37040A1", 12)
     arc(395, 171, 262, "filbert", "#EBAB5CCE", 7)
     arc(392, 181, 271, "drag", "#E99B44F5", 6)
@@ -241,7 +310,7 @@ def eyepiece(lens):
 
 def legend(shot):
     caption = shot.group(name="movement-magnified", at=(1342, 772), scale=(.76, .76), rotation=-2)
-    cue(caption.opacity, (22, 0), (37, 1))
+    cue(caption.opacity, (22, 0), (37, 1), (393, 1), (407, 0))
     script = {
         "M": "M1 53 L8 -1 L22 39 L47 0 Q41 28 46 52",
         "o": "M19 19 C1 15 -5 57 13 52 C26 49 33 21 19 19",
@@ -272,12 +341,11 @@ def build(root: Path) -> dict[str, bytes]:
     shot = page.group(name="telescope")
     cue(shot.opacity, (407, 1), (431, 0))
     # Take over from the last point of the Earth drawing, before opening the lens.
-    angle = radians(ruler.TILT)
-    x = ruler.ORIGIN[0] + ruler.REACH * cos(angle)
-    y = ruler.ORIGIN[1] + ruler.REACH * sin(angle)
+    x, y = ruler.vega(ruler.LOOK)
+    y += ruler.COMPARISON_DROP
     lens = shot.group(name="the-eyepiece", at=(x, y))
-    cue(lens.x, (13, x), (SEASONS[0], CENTRE[0]))
-    cue(lens.y, (13, y), (SEASONS[0], CENTRE[1]))
+    ruler.key(lens.x, (0, x), (LENS_READY, CENTRE[0]), ease=MOVE)
+    ruler.key(lens.y, (0, y), (LENS_READY, CENTRE[1]), ease=MOVE)
     eyepiece(lens)
     proper_motion(lens)
     observations(lens)

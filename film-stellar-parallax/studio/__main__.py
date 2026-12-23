@@ -3,6 +3,7 @@
 import argparse
 import os
 from pathlib import Path
+import shutil
 import subprocess
 import tempfile
 
@@ -35,16 +36,18 @@ def stage(folder, drawings):
         path.write_bytes(data)
     for pattern in ("*.nothing", "art/*.nothing", "art/brushes/*.png", "sound/*"):
         for source in ROOT.glob(pattern):
-            link = folder / source.relative_to(ROOT)
-            if source.is_file() and not link.exists():
-                link.parent.mkdir(exist_ok=True, parents=True)
-                link.symlink_to(source)
+            copy = folder / source.relative_to(ROOT)
+            if source.is_file() and not copy.exists():
+                copy.parent.mkdir(exist_ok=True, parents=True)
+                shutil.copy2(source, copy)
+    shutil.copytree(ROOT / cut.LOGO, folder / cut.LOGO)
     for entry in (folder, folder / "across-the-lake", folder / "thumbnail.nothing"):
         Project.open(entry)
 
 
 def install(path, data):
     """Swap completed files in dependency order. Leave unchanged shots alone."""
+    path.parent.mkdir(exist_ok=True, parents=True)
     with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as f:
         f.write(data)
     pending = Path(f.name)

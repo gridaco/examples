@@ -1,0 +1,32 @@
+<scene width="325" height="80" frame-rate="24">
+    <group translate-x="5" translate-y="8">
+      <shape translate-x="0" translate-y="0">
+        <path d="M29 0 Q4 14 3 36 C1 62 27 60 32 41 C37 20 13 19 4 37"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="73" translate-y="-1" rotate="-1">
+        <path d="M3 21 L0 53 Q7 17 17 20 Q24 23 20 51 Q26 18 37 20 Q43 21 41 38 Q40 54 46 52"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="127" translate-y="1" rotate="1">
+        <path d="M19 19 C1 15 -5 57 13 52 C26 49 33 21 19 19"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="164" translate-y="0">
+        <path d="M4 19 L1 53 Q10 18 21 20 Q28 22 24 44 Q24 55 30 52"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="202" translate-y="1" rotate="-2">
+        <path d="M16 3 Q0 69 22 47 M0 23 L26 20"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="233" translate-y="-1" rotate="-1">
+        <path d="M9 -3 Q2 22 1 53 Q9 20 22 20 Q29 22 25 43 Q25 56 31 51"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="273" translate-y="1" rotate="1">
+        <path d="M26 23 C19 11 -6 27 12 35 C41 43 10 61 1 49"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFC362FF"/></paint></stroke>
+      </shape>
+    </group>
+</scene>

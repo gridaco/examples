@@ -1,6 +1,6 @@
 # How Do We Know How Far Away a Star Is?
 
-Production script · 02:48 · 24 fps · [Narrator’s copy](narrator.md)
+Production script · 02:51.63 · 24 fps · [Narrator’s copy](narrator.md)
 
 Read to the person in the next seat. The lines in quotes are spoken. Keep the measurements with the drawings and let the wheels fill the gaps.
 
@@ -78,11 +78,13 @@ Give the joke a beat. Let the Sun come up between the eyes.
 
 > By then, we’ll be on the other side of the Sun.
 
-Leave a faint Earth behind at the first viewpoint. The two positions are roughly **300 million km** apart. The orbit and the “6 months” arrow carry the change of scale.
+Hold a faint Earth at the first viewpoint. At frame 2132 the night side passes in front of the Sun. Let Earth reach the other side at 2200. The two positions are roughly **300 million km** apart. Bring back the blue sightline, then draw the gold one. Hold the triangle through the pause.
 
 ### 01:36–01:53 · Which bit is ours?
 
 > Through a telescope, Vega shifts a tiny bit against the stars much farther away.
+
+Follow the lines into the eyepiece. On “shifts” leave a blue mark where Vega was and show it again in gold. Keep the farther stars fixed. Give the viewer time to compare the two positions before drawing the trail.
 
 > But hang on. Vega’s moving too.
 
@@ -134,8 +136,12 @@ Land “thumb” at frame 3684, exactly 02:33.50. The light comes back at 3728. 
 
 At 3768, cut back to her seat. Her shoulder drops. A curl of steam lifts above the cup. Hold the view for three seconds. Let the wheels start to sound distant just before the cut.
 
-### 02:40–02:48 · One lit window
+### 02:40–02:47.67 · One lit window
 
-At 3840, cut across the lake, keeping Vega in place. Now her window is a single warm light crossing the bridge. At 3960, fade in “Made with” beside the small white Grida logo on the right hillside. The last carriage slips behind the hill at 3974. Let the sky go dark first, then fade the credit with Vega. Hold black for the last eight frames.
+At 3840, cut across the lake, keeping Vega in place. Now her window is a single warm light crossing the bridge. The last carriage slips behind the hill at 3974. Let the sky go dark first, then fade Vega.
+
+### 02:47.67–02:51.63 · Grida
+
+As Vega disappears at 4024, play the [logo animation](grida-logo-motion/composition.timeline) in silence at its original speed. The compasses draw the symbol, then the name slides into view. Hold the finished logo through frame 4118.
 
 [Measurement sources and scale calculation](README.md#where-the-numbers-come-from) · [Sound cues](sound/README.md)

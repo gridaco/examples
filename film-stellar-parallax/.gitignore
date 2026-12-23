@@ -11,3 +11,32 @@
 
 # Local Python authoring
 /studio/__pycache__/
+/.DS_Store
+
+# Written by tools/setup.sh from the direction in studio/
+/composition.timeline
+/across-the-lake/composition.timeline
+/captions.nothing
+/glass.nothing
+/in-the-glass.nothing
+/lift.nothing
+/one-last-time.nothing
+/one-row-back.nothing
+/over-the-lake.nothing
+/parallax.nothing
+/seat-back.nothing
+/switch-eyes.nothing
+/telescope.nothing
+/the-ruler.nothing
+/this-window.nothing
+/art/airglow.nothing
+/art/amber.nothing
+/art/corona.nothing
+/art/gold.nothing
+/art/ice.nothing
+/art/inside-hand.nothing
+/art/lamplight.nothing
+/art/shoulder.nothing
+/art/sun.nothing
+/art/vega.nothing
+/art/window-passenger.nothing

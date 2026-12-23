@@ -10,9 +10,10 @@ from pathlib import Path
 import nothing as n
 from nothing.animation import Spline, seconds
 
-from .beats import HOLD, SOFT
+from . import orbit as orbit_camera
+from .beats import HOLD, MOVE, SOFT
 from .camera import Curve, HAND_ORIGIN, TIP_SCALE
-from .cut import OVERHEAD
+from .cut import OVERHEAD, TELESCOPE, LENS_READY
 
 ORIGIN = (398, 637)
 TILT = -18
@@ -24,6 +25,17 @@ NAIL = (-87, -50)            # Registration in art/thumb
 THUMB_SIZE, THUMB_ANGLE = .9, 5
 
 BLUE, GOLD, PAPER, INK = "#96CBF2FF", "#FFC362FF", "#FFF3D3FF", "#0A1740FF"
+LENS_CENTRE = (960, 455)
+LOOK = TELESCOPE - 960
+COMPARISON_DROP = 60  # Screen pixels after the foreground Earth clears the captions
+
+
+def vega(frame):
+    """Vega in the drawing, before the shot's pan and zoom."""
+    dx, dy = orbit_camera.View(frame).star_offset
+    a = radians(TILT)
+    return (ORIGIN[0] + (REACH+dx)*cos(a) - dy*sin(a),
+            ORIGIN[1] + (REACH+dx)*sin(a) + dy*cos(a))
 
 
 def key(prop, *poses, ease=SOFT):
@@ -145,7 +157,7 @@ def lift():
 
 def sight_lines(drawing):
     lines = drawing.group(name="sight-lines")
-    fade(lines, (984, 1), (1013, 0), (1230, 0), (1260, 1))
+    fade(lines, (984, 1), (1013, 0))
     # The first line can keep going forever. Let the second overshoot
     # the nail slightly, then both settle at the same intersection.
     contact = .8
@@ -243,36 +255,37 @@ def measure(drawing):
     ink(result, "M-10 77 Q97 68 196 80 M-3 84 L55 82", "#F49C43FF", 2.5)
 
 
+def sky_letters(group):
+    fade(group, (1062, 0), (1082, 1), (LOOK-12, 1), (LOOK+3, 0))
+
+
 def orbit(drawing):
     sky = drawing.group(name="opposite-views")
     fade(sky, (1015, 0), (1042, 1))
-    sky.circle(at=(0, 0), r=R).stroke("#ADC5EE94", width=2.5)
-    sun = sky.group(name="sun")
-    size(sun, (1015, .05), (1046, 1.07), (1063, 1))
-    centre = sun.group(name="closer-orbit", rotation=-TILT, scale=(.85, .85))
-    centre.sequence("art/sun.nothing", at=(-320, -320), start=0, duration=2400)
-
-    start, finish = 1104, 1224
-    trail = sky.group(name="halfway-round")
-    c = .55228475 * R
-    arc = ink(trail, f"M0 {-R} C{-c} {-R} {-R} {-c} {-R} 0 C{-R} {c} {-c} {R} 0 {R}",
-              "#FFF0A8FF", 3, end=0)
-    key(arc.end, (start, 0), (finish, 1), ease="linear")
-    sky.circle(at=(0, -R), r=36, fill=INK)
-    past = sky.group(name="first-view")
-    key(past.opacity, (start - 8, 0, "linear"), (start, .93), (start + 24, .6))
-    past.sequence("art/earth.nothing", at=(-48, -R - 48), start=0, duration=2400)
-    earth = sky.group(name="six-month-journey")
-    earth.sequence("art/airglow.nothing", at=(-124, -R - 124), start=0, duration=2400)
-    key(earth.rotation, (start, 0), (finish, -180), ease="linear")
-    star = sky.group(name="the-same-point", at=(REACH, 0), rotation=-TILT, scale=(1.28, 1.28))
-    star.sequence("art/vega.nothing", at=(-72, -72), start=0, duration=2400)
+    target = sky.group(name="the-same-point", at=(REACH, 0))
+    star = target.group(name="distant-vega", rotation=-TILT)
+    orbit_camera.animate(sky, R, TILT, star, vega(orbit_camera.LEAVE), REACH)
+    light = star.group(scale=(1.28, 1.28))
+    fade(light, (LOOK, 1), (LOOK+12, 0))
+    light.sequence("art/vega.nothing", at=(-72, -72), start=0, duration=2400)
+    name = star.group(name="vega-lettering")
+    sky_letters(name)
+    name.sequence("art/vega-name.nothing", at=(-75, -171), start=0, duration=2400)
 
 
 def the_ruler():
     page = n.Scene(1920, 1080, fps=24)
     shot = page.group(name="hand-to-orbit")
-    key(shot.opacity, (1344, 1), (1368, 0))
+    # Fly along the two bearings. Both drawings keep Vega on the same pixel.
+    zoom = 2.35
+    for axis in shot.scale_x, shot.scale_y:
+        key(axis, (LOOK, 1), (LOOK+LENS_READY, zoom), ease=MOVE)
+    # Settle the whole diagram, including its lettering, on the pullback.
+    x, y = vega(LOOK)
+    key(shot.x, (LOOK, 0), (LOOK+LENS_READY, LENS_CENTRE[0]-zoom*x), ease=MOVE)
+    key(shot.y, (orbit_camera.PULLBACK, 0), (orbit_camera.LAND, COMPARISON_DROP, HOLD),
+        (LOOK, COMPARISON_DROP), (LOOK+LENS_READY, LENS_CENTRE[1]-zoom*y), ease=MOVE)
+    key(shot.opacity, (LOOK+12, 1), (LOOK+LENS_READY, 0))
     drawing = shot.group(name="the-drawing", at=ORIGIN, rotation=TILT)
     sight_lines(drawing)
     hand = drawing.group(name="find-the-thumb")
@@ -280,7 +293,7 @@ def the_ruler():
     measure(hand)
     orbit(drawing)
     labels = shot.group(name="sky-writing")
-    fade(labels, (1094, 0), (1108, 1))
+    sky_letters(labels)
     labels.sequence("art/labels.nothing", start=0, duration=2400)
     return page
 

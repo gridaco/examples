@@ -1,0 +1,26 @@
+<scene width="200" height="136" frame-rate="24">
+  <group id="name-of-the-star">
+    <group translate-x="12" translate-y="18" rotate="-5" scale-x="1.05" scale-y="1.05">
+      <shape translate-x="0" translate-y="0">
+        <path d="M0 0 L11 54 Q24 28 42 -3"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="50" translate-y="1" rotate="-2">
+        <path d="M5 39 Q34 31 23 20 C15 13 -2 33 4 46 Q9 59 28 45"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="86" translate-y="-1" rotate="-1">
+        <path d="M28 26 C18 5 -6 40 6 51 Q16 59 29 25 L24 63 C22 84 -5 77 2 67 Q6 61 33 50"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
+      </shape>
+      <shape translate-x="125" translate-y="1" rotate="1">
+        <path d="M27 26 C18 5 -6 42 6 51 Q17 58 28 21 Q22 53 32 53"/>
+        <stroke stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
+      </shape>
+    </group>
+    <shape>
+      <path d="M78 108 l-1 15"/>
+      <stroke stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><paint><solid color="#FFF3D3FF"/></paint></stroke>
+    </shape>
+  </group>
+</scene>

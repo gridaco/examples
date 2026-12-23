@@ -5,7 +5,7 @@ Earth's orbit in plan. The gold wedge marks half the opening. The
 handwritten 0.13″ is Vega's measured parallax, independent of page layout.
 """
 
-from math import atan2, cos, sin, tan
+from math import atan2, cos, radians, sin, tan
 from pathlib import Path
 
 import nothing as n
@@ -13,6 +13,7 @@ import nothing as n
 from . import telescope
 from .beats import HOLD, SOFT
 from .camera import Curve
+from .orbit import ease, sampled_track, semiaxes
 from .ruler import BLUE, GOLD, ink, key, size
 
 
@@ -85,6 +86,32 @@ def scale_note(shot):
         ink(caption.group(at=(x, y), rotation=tilt), path, BLUE, 5.6)
 
 
+def unfold(plan):
+    """Raise the orbit from nearly edge-on, keeping both dates visible."""
+    first = 100
+    key(plan.opacity, (first, 0), (119, 1))
+    ring = plan.group(name="orbital-plane")
+    ring.circle(at=(0, 0), r=RADIUS).stroke("#A1D9FFAF", width=3)
+    # Both positions clear the disc, even at the steepest tilt. Keep
+    # the translucent solar wash behind both blue silhouettes.
+    plan.sequence("art/sun.nothing", start=0, duration=456, at=(-320, -320))
+    far = plan.group(name="first-winter")
+    near = plan.group(name="opposite-side", rotation=180)
+
+    angles = [radians(79) * (1 - ease(f, first, LAND)) for f in range(first, LAND + 1)]
+    depths = [.27 * sin(a) for a in angles]
+    heights, widths = zip(*(semiaxes(1, a, z) for a, z in zip(angles, depths)))
+    sampled_track(ring.scale_x, first, widths, .001)
+    sampled_track(ring.scale_y, first, heights, .001)
+    sampled_track(ring.y, first, [RADIUS*y*z for y, z in zip(heights, depths)], .1)
+    for earth, side in [(far, -1), (near, 1)]:
+        positions = [RADIUS*y*(z+side) for y, z in zip(heights, depths)]
+        sampled_track(earth.y, first, positions, .1)
+        for axis in earth.scale_x, earth.scale_y:
+            sampled_track(axis, first, [1.18/(1-side*z) for z in depths], .001)
+        earth.sequence("art/airglow.nothing", start=0, duration=456, at=(-124, -124))
+
+
 def orbit(shot):
     centre = shot.group(name="keep-the-centre", at=(CENTRE, HORIZON))
     key(centre.x, *SUN_X)
@@ -92,20 +119,15 @@ def orbit(shot):
     size(centre, (FOLD, 1), (MODEL, MODEL_SCALE))
 
     trace = centre.group(name="a-year")
-    reveal(trace, 6, 24, 84, 130)
+    reveal(trace, 6, 24, 84, 114)
+    key(trace.scale_y, (OPEN + 10, 1), (114, .07))
     rx, ry = TRACE
     trace.ellipse(at=(0, 0), rx=rx, ry=ry).stroke("#BBE2FFD9", width=3)
     radius = ink(trace, f"M0 0 L{rx} 0", GOLD, 5, end=1)
-    key(radius.end, (69, 1), (117, 0))
+    key(radius.end, (69, 1), (108, 0))
     trace.circle(at=(0, 0), r=6, fill=GOLD)
 
-    plan = centre.group(name="a-different-orbit")
-    key(plan.opacity, (110, 0), (141, 1))
-    plan.sequence("art/sun.nothing", start=0, duration=456, at=(-320, -320))
-    plan.circle(at=(0, 0), r=RADIUS).stroke("#A1D9FFAF", width=3)
-    for name, dy, angle in [("first-winter", -RADIUS, 0), ("opposite-side", RADIUS, 180)]:
-        earth = plan.group(name=name, at=(0, dy), rotation=angle, scale=(1.18, 1.18))
-        earth.sequence("art/airglow.nothing", start=0, duration=456, at=(-124, -124))
+    unfold(centre.group(name="a-different-orbit"))
 
     ruler = centre.group(name="return-the-ruler")
     key(ruler.opacity, (208, 0), (230, 1))
@@ -126,8 +148,8 @@ def wedge(star_x):
 
 def sightlines(shot):
     rays = shot.group(name="two-lines")
-    reveal(rays, 126, 144, 308, 336)
-    for dy, colour, start in [(-RADIUS, "#9DD6FFFF", 129), (RADIUS, "#FFF0C7FF", 150)]:
+    reveal(rays, LAND, LAND + 12, 308, 336)
+    for dy, colour, start in [(-RADIUS, "#9DD6FFFF", LAND), (RADIUS, "#FFF0C7FF", LAND + 11)]:
         ray = rays.line((SUN, HORIZON + dy), (VEGA, HORIZON))
         key(ray.x1, *SUN_X)
         key(ray.y1, (FOLD, HORIZON + dy), (MODEL, MODEL_Y + dy * MODEL_SCALE))

@@ -1,0 +1,17 @@
+# Local tools, previews and exports
+/.local/
+/renders/
+/exports/
+/*.mp4
+/*.mov
+__pycache__/
+.DS_Store
+
+# Earlier mixes, masters and scripts kept on this machine
+/archive/
+
+# Written by tools/setup.sh from the drawings in tools/
+/scenes/
+/art/
+/composition.timeline
+/thumbnail.nothing

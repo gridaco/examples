@@ -1,0 +1,59 @@
+#timeline 0.9
+composition fps 24/1 size 1920x1080
+marker window at 0f "One row back"
+marker around range [29f,92f) "Past her shoulder"
+marker hidden at 107f "Found it"
+marker first-shift range [120f,133f) "Open the other eye"
+marker reflection at 206f "In the pane"
+marker decision at 306f "A thought"
+marker wink range [333f,355f) "One eye on Vega"
+marker invitation at 392f "Your turn"
+marker aim at 523f "Close one eye"
+marker hold range [584f,643f) "Hold still"
+marker far-eye range [643f,659f) "At thirty centimetres"
+marker near-eye range [859f,873f) "At twenty centimetres"
+marker release at 936f "Keep the nail"
+marker first-ray at 1052f "How far along the line"
+marker ruler at 1498f "Six centimetres"
+marker sun at 1896f "Bank around Earth"
+marker orbit at 1936f "Six months"
+marker transit at 2073f "Earth against the Sun"
+marker lens at 2296f "Looking at Vega"
+marker parallax at 2704f "Keep the part that repeats"
+marker distance at 3064f "Across the viaduct"
+marker home at 3352f "The passenger"
+marker arrival at 3676f "Twenty-five years"
+marker cup range [3760f,3832f) "A reflection on the sill"
+marker one-window at 3832f "The second car"
+marker signature at 4016f "Grida"
+[0,206) V1 dusk.nothing
+[0,206) V2 reach.nothing
+[0,4024) A1 sound/train.opus
+[0,4024) A5 sound/score.opus
+[206,306) V1 reflections.nothing
+[206,306) V2 in-the-pane.nothing
+[306,392) V1 wink
+[392,936) V1 observations.nothing
+[392,936) V2 second-reach.nothing
+[480,1896) V4 switch-eyes.nothing
+[936,1896) V1 night.nothing
+[936,1896) V2 the-ruler.nothing in 96
+[936,1052) V3 lift.nothing
+[1896,1936) V1 night.nothing in 960
+[1896,1936) V2 entry.nothing
+[1936,2296) V1 orbit/film
+[2296,2332) V1 night.nothing in 1248
+[2296,2332) V2 exit.nothing
+[2296,2332) V3 telescope.nothing
+[2332,3064) V1 night.nothing in 1284
+[2332,2728) V3 telescope.nothing in 36
+[2704,3144) V4 parallax.nothing
+[3064,3352) V1 down-the-line.nothing
+[3234,3335) V3 kilometres.nothing
+[3352,3592) V1 this-window.nothing
+[3417,3539) V3 light-years.nothing
+[3592,3760) V1 over-water.nothing
+[3592,3760) V2 last-time.nothing
+[3760,3832) V1 the-cup.nothing
+[3832,4016) V1 one-window.nothing
+[4016,4111) V1 grida-logo-motion

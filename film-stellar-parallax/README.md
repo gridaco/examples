@@ -13,11 +13,17 @@ Close one eye. Hide a star behind your thumb. Switch eyes. How did the star get 
 
 From a night train window, a passenger follows that little jump all the way to a measurement of the distance to Vega.
 
+[Build the illustrated cut](passenger-04/README.md#from-source) · 2 minutes 51.29 seconds
+
+[Passenger 04C](passenger-04/README.md) follows the passenger from a wink at the window to a close pass by the Sun. Watch her hand turn into a diagram, then look for Vega in the coffee as she lowers her hand. This cut includes the music, train sounds and English captions. The drawings, sound and build instructions are in **passenger-04/**.
+
+## Original cut
+
 [Narrator’s copy](narrator.md) · [Timed production script](narration.md) · 2 minutes 51.63 seconds
 
 The narrator’s copy contains just the words to say. The production script pairs those lines with the drawings, measurements and pauses. In the ruler scene, listen for the five notes as the bracket walks up the page. Give them room before “In this case, about thirty centimetres.”
 
-## How to open or run
+### How to open or run
 
 The timelines, captions and 23 of the scenes are written by [Python scripts](studio/) and kept out of Git. Build them once after cloning. You need Python 3.11 or newer and Node 24 or newer. From this folder on an Apple silicon Mac, install the released tools and run [setup](tools/setup.sh).
 

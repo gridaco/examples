@@ -1,0 +1,183 @@
+<scene width="1920" height="1080" frame-rate="24">
+  <!-- Hold the distance above the light while the passenger puts it in years. -->
+  <group id="from-vega" opacity="0">
+    <animate attributeName="opacity" fill="freeze">
+      <key frame="0" value="0" ease="hold"/>
+      <key frame="2" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+      <key frame="12" value="1" ease="hold"/>
+      <key frame="100" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+      <key frame="121" value="0"/>
+    </animate>
+    <group id="light-years" translate-x="1107" translate-y="211" rotate="-3" scale-x="0.92" scale-y="0.92">
+      <group translate-x="0" translate-y="0" rotate="-2">
+        <shape>
+          <path d="M3 14 C16 -8 43 -2 32 17 Q28 26 1 52 Q15 49 36 53"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="3" value="0" ease="linear"/>
+                <key frame="10" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFEAACFF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="44.5" translate-y="-1.5" rotate="1">
+        <shape>
+          <path d="M39 1 L12 3 L7 25 C23 13 40 23 32 40 Q24 56 1 51"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="5" value="0" ease="linear"/>
+                <key frame="12" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFEAACFF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="112.5" translate-y="1" rotate="2">
+        <shape>
+          <path d="M9 -2 Q-3 57 13 52"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="9" value="0" ease="linear"/>
+                <key frame="16" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFEAACFF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="134" translate-y="0" rotate="-1">
+        <shape>
+          <path d="M6 19 L2 52 M9 4 l0 1"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="11" value="0" ease="linear"/>
+                <key frame="18" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFEAACFF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="151.5" translate-y="-1.5" rotate="-2">
+        <shape>
+          <path d="M28 26 C18 5 -6 40 6 51 Q16 59 29 25 L24 63 C22 84 -5 77 2 67 Q6 61 33 50"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="13" value="0" ease="linear"/>
+                <key frame="20" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFEAACFF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="191" translate-y="0.5" rotate="1">
+        <shape>
+          <path d="M9 -3 Q2 22 1 53 Q9 20 22 20 Q29 22 25 43 Q25 56 31 51"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="15" value="0" ease="linear"/>
+                <key frame="22" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFEAACFF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="229.5" translate-y="1">
+        <shape>
+          <path d="M16 3 Q0 69 22 47 M0 23 L26 20"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="17" value="0" ease="linear"/>
+                <key frame="24" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFEAACFF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="261" translate-y="0" rotate="2">
+        <shape>
+          <path d="M2 34 Q12 32 24 32"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="19" value="0" ease="linear"/>
+                <key frame="26" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFEAACFF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="290.5" translate-y="-1.5" rotate="-1">
+        <shape>
+          <path d="M3 20 C0 54 13 61 29 22 C24 58 15 75 -1 74 Q-6 74 -7 67"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="21" value="0" ease="linear"/>
+                <key frame="28" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFEAACFF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="329" translate-y="0.5" rotate="-2">
+        <shape>
+          <path d="M5 39 Q34 31 23 20 C15 13 -2 33 4 46 Q9 59 28 45"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="23" value="0" ease="linear"/>
+                <key frame="30" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFEAACFF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="364.5" translate-y="1" rotate="1">
+        <shape>
+          <path d="M27 26 C18 5 -6 42 6 51 Q17 58 28 21 Q22 53 32 53"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="25" value="0" ease="linear"/>
+                <key frame="32" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFEAACFF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="403" translate-y="0">
+        <shape>
+          <path d="M5 20 L1 53 C6 36 13 13 25 22"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="27" value="0" ease="linear"/>
+                <key frame="34" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFEAACFF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="433.5" translate-y="-1.5" rotate="2">
+        <shape>
+          <path d="M26 23 C19 11 -6 27 12 35 C41 43 10 61 1 49"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="29" value="0" ease="linear"/>
+                <key frame="36" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFEAACFF"/></paint></stroke>
+        </shape>
+      </group>
+    </group>
+  </group>
+</scene>

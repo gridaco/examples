@@ -1,0 +1,2322 @@
+<scene width="256" height="256" frame-rate="24">
+  <group translate-x="128" translate-y="128" scale-x="1" scale-y="1" rotate="0" opacity="1" id="dry-brush">
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-0">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="1" ease="hold" />
+        <key frame="2" value="0" ease="hold" />
+        <key frame="48" value="1" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-8.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-15.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-2.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-9.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-16.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-3.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-10.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-17.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-4.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-1">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="2" value="1" ease="hold" />
+        <key frame="5" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-9.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-16.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-3.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-10.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-17.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-4.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-11.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-18.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-5.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-2">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="5" value="1" ease="hold" />
+        <key frame="7" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-10.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-17.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-4.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-11.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-18.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-5.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-12.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-19.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-6.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-3">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="7" value="1" ease="hold" />
+        <key frame="10" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-11.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-18.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-5.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-12.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-19.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-6.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-13.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-7.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-4">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="10" value="1" ease="hold" />
+        <key frame="12" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-12.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-19.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-6.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-13.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-7.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-14.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-1.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-8.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-5">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="12" value="1" ease="hold" />
+        <key frame="14" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-13.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-7.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-14.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-1.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-8.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-15.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-2.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-9.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-6">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="14" value="1" ease="hold" />
+        <key frame="17" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-14.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-1.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-8.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-15.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-2.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-9.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-16.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-3.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-10.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-7">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="17" value="1" ease="hold" />
+        <key frame="19" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-15.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-2.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-9.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-16.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-3.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-10.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-17.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-4.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-11.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-8">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="19" value="1" ease="hold" />
+        <key frame="22" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-16.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-3.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-10.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-17.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-4.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-11.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-18.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-5.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-12.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-9">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="22" value="1" ease="hold" />
+        <key frame="24" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-17.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-4.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-11.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-18.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-5.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-12.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-19.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-6.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-13.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-10">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="24" value="1" ease="hold" />
+        <key frame="26" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-18.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-5.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-12.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-19.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-6.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-13.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-7.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-14.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-11">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="26" value="1" ease="hold" />
+        <key frame="29" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-19.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-6.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-13.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-7.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-14.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-1.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-8.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-15.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-12">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="29" value="1" ease="hold" />
+        <key frame="31" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-7.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-14.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-1.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-8.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-15.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-2.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-9.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-16.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-13">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="31" value="1" ease="hold" />
+        <key frame="34" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-1.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-8.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-15.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-2.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-9.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-16.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-3.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-10.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-17.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-14">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="34" value="1" ease="hold" />
+        <key frame="36" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-2.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-9.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-16.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-3.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-10.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-17.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-4.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-11.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-18.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-15">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="36" value="1" ease="hold" />
+        <key frame="38" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-3.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-10.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-17.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-4.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-11.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-18.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-5.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-12.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-19.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-16">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="38" value="1" ease="hold" />
+        <key frame="41" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-4.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-11.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-18.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-5.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-12.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-19.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-6.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-13.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-17">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="41" value="1" ease="hold" />
+        <key frame="43" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-5.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-12.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-19.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-6.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-13.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-7.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-14.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-1.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-18">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="43" value="1" ease="hold" />
+        <key frame="46" value="0" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-6.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-13.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-7.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-14.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-1.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-8.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-15.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-2.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="pigment-19">
+      <animate attributeName="opacity" fill="freeze" repeatCount="50">
+        <key frame="0" value="0" ease="hold" />
+        <key frame="46" value="1" ease="hold" />
+        <key frame="48" value="0" />
+      </animate>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-66" opacity="1">
+        <shape>
+          <path d="M-59 4 C-33 68 28 62 55 1" />
+          <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFB553EC" />
+            </paint>
+            <brush href="brushes/sol-loaded-7.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="209" opacity="1">
+        <shape>
+          <path d="M-35 -22 C-40 47 32 61 57 9" />
+          <stroke stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFCD8BE3" />
+            </paint>
+            <brush href="brushes/sol-loaded-14.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-30" opacity="1">
+        <shape>
+          <path d="M-35 9 C-24 50 47 54 43 -24" />
+          <stroke stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFFFEBFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-1.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="121" opacity="1">
+        <shape>
+          <path d="M-54 -5 C-43 60 -4 38 38 24" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF9DFFF" />
+            </paint>
+            <brush href="brushes/sol-loaded-8.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="35" opacity="1">
+        <shape>
+          <path d="M-48 -8 C-40 47 5 62 72 12" />
+          <stroke stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFF2C5F4" />
+            </paint>
+            <brush href="brushes/sol-rake-15.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="5" opacity="1">
+        <shape>
+          <path d="M-61 -6 C-39 68 16 79 79 -8" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE599F8" />
+            </paint>
+            <brush href="brushes/sol-rake-2.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="60" opacity="1">
+        <shape>
+          <path d="M-79 -26 C-72 63 21 86 75 20" />
+          <stroke stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBD65A9" />
+            </paint>
+            <brush href="brushes/sol-rake-9.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="169" opacity="1">
+        <shape>
+          <path d="M-69 -22 C-56 61 31 85 76 6" />
+          <stroke stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFE39CFF" />
+            </paint>
+            <brush href="brushes/sol-rake-16.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-42" opacity="1">
+        <shape>
+          <path d="M-84 16 C-32 90 55 66 73 -21" />
+          <stroke stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+            <trim start="0" end="1" />
+            <paint>
+              <solid color="#FFBE7795" />
+            </paint>
+            <brush href="brushes/sol-rake-3.png" type="stretch" />
+          </stroke>
+        </shape>
+      </group>
+    </group>
+  </group>
+</scene>

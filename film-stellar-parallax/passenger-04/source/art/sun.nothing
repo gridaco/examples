@@ -1,0 +1,200 @@
+<scene width="640" height="640" frame-rate="24">
+  <group translate-x="320" translate-y="320" scale-x="1" scale-y="1" rotate="0" opacity="1" id="sun">
+    <shape translate-x="0" translate-y="0">
+      <rect width="400" height="400" anchor-u="0.5" anchor-v="0.5" />
+      <fill>
+        <paint>
+          <image href="brushes/sol-dust.png" preserveAspectRatio="xMidYMid slice" />
+        </paint>
+      </fill>
+    </shape>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="-31" opacity="1">
+      <shape>
+        <path d="M-94 -10 C-69 81 34 96 103 -3" />
+        <stroke stroke-width="69" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+          <trim start="0" end="1" />
+          <paint>
+            <solid color="#FB4B2499" />
+          </paint>
+          <brush href="brushes/scumble.png" type="stretch" />
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="170" opacity="1">
+      <shape>
+        <path d="M-93 -10 C-76 78 64 93 91 -25" />
+        <stroke stroke-width="65" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+          <trim start="0" end="1" />
+          <paint>
+            <solid color="#FC4A1CA8" />
+          </paint>
+          <brush href="brushes/scumble.png" type="stretch" />
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="7" opacity="1">
+      <shape>
+        <path d="M-65 -27 C-68 59 -5 74 62 -1" />
+        <stroke stroke-width="29" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+          <trim start="0" end="1" />
+          <paint>
+            <solid color="#FF6D2DC8" />
+          </paint>
+          <brush href="brushes/wash.png" type="stretch" />
+        </stroke>
+      </shape>
+    </group>
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="98" opacity="1">
+      <shape>
+        <path d="M-66 -21 C-69 47 -6 79 70 7" />
+        <stroke stroke-width="28" stroke-linecap="butt" stroke-linejoin="miter" stroke-profile-widths="0.16 0.93 1 0.82 0.22">
+          <trim start="0" end="1" />
+          <paint>
+            <solid color="#FF8C34C9" />
+          </paint>
+          <brush href="brushes/wash.png" type="stretch" />
+        </stroke>
+      </shape>
+    </group>
+    <sequence begin="0f" dur="2400f" source-start="0s" href="corona.nothing" translate-x="-128" translate-y="-128" opacity="0.75" blend-mode="screen">
+      <filter>
+        <blur sigma="5" />
+      </filter>
+    </sequence>
+    <sequence begin="0f" dur="2400f" source-start="0s" href="corona.nothing" translate-x="-128" translate-y="-128" />
+    <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="photosphere">
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="impression-0">
+        <animate attributeName="opacity" fill="freeze" repeatCount="50">
+          <key frame="0" value="1" ease="hold" />
+          <key frame="2" value="0" ease="hold" />
+          <key frame="5" value="0" ease="hold" />
+          <key frame="7" value="0" ease="hold" />
+          <key frame="10" value="0" ease="hold" />
+          <key frame="12" value="0" ease="hold" />
+          <key frame="14" value="0" ease="hold" />
+          <key frame="17" value="1" ease="hold" />
+          <key frame="19" value="0" ease="hold" />
+          <key frame="22" value="0" ease="hold" />
+          <key frame="24" value="0" ease="hold" />
+          <key frame="26" value="1" ease="hold" />
+          <key frame="29" value="0" ease="hold" />
+          <key frame="31" value="0" ease="hold" />
+          <key frame="34" value="1" ease="hold" />
+          <key frame="36" value="0" ease="hold" />
+          <key frame="38" value="0" ease="hold" />
+          <key frame="41" value="0" ease="hold" />
+          <key frame="43" value="1" ease="hold" />
+          <key frame="46" value="0" ease="hold" />
+          <key frame="48" value="1" />
+        </animate>
+        <shape translate-x="0" translate-y="0">
+          <rect width="120" height="120" anchor-u="0.5" anchor-v="0.5" />
+          <fill>
+            <paint>
+              <image href="brushes/sol-0.png" preserveAspectRatio="xMidYMid slice" />
+            </paint>
+          </fill>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="impression-1">
+        <animate attributeName="opacity" fill="freeze" repeatCount="50">
+          <key frame="0" value="0" ease="hold" />
+          <key frame="2" value="0" ease="hold" />
+          <key frame="5" value="1" ease="hold" />
+          <key frame="7" value="0" ease="hold" />
+          <key frame="10" value="1" ease="hold" />
+          <key frame="12" value="0" ease="hold" />
+          <key frame="14" value="0" ease="hold" />
+          <key frame="17" value="0" ease="hold" />
+          <key frame="19" value="1" ease="hold" />
+          <key frame="22" value="0" ease="hold" />
+          <key frame="24" value="0" ease="hold" />
+          <key frame="26" value="0" ease="hold" />
+          <key frame="29" value="0" ease="hold" />
+          <key frame="31" value="1" ease="hold" />
+          <key frame="34" value="0" ease="hold" />
+          <key frame="36" value="0" ease="hold" />
+          <key frame="38" value="1" ease="hold" />
+          <key frame="41" value="0" ease="hold" />
+          <key frame="43" value="0" ease="hold" />
+          <key frame="46" value="0" ease="hold" />
+          <key frame="48" value="0" />
+        </animate>
+        <shape translate-x="0" translate-y="0">
+          <rect width="120" height="120" anchor-u="0.5" anchor-v="0.5" />
+          <fill>
+            <paint>
+              <image href="brushes/sol-1.png" preserveAspectRatio="xMidYMid slice" />
+            </paint>
+          </fill>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="impression-2">
+        <animate attributeName="opacity" fill="freeze" repeatCount="50">
+          <key frame="0" value="0" ease="hold" />
+          <key frame="2" value="1" ease="hold" />
+          <key frame="5" value="0" ease="hold" />
+          <key frame="7" value="0" ease="hold" />
+          <key frame="10" value="0" ease="hold" />
+          <key frame="12" value="1" ease="hold" />
+          <key frame="14" value="0" ease="hold" />
+          <key frame="17" value="0" ease="hold" />
+          <key frame="19" value="0" ease="hold" />
+          <key frame="22" value="0" ease="hold" />
+          <key frame="24" value="1" ease="hold" />
+          <key frame="26" value="0" ease="hold" />
+          <key frame="29" value="0" ease="hold" />
+          <key frame="31" value="0" ease="hold" />
+          <key frame="34" value="0" ease="hold" />
+          <key frame="36" value="0" ease="hold" />
+          <key frame="38" value="0" ease="hold" />
+          <key frame="41" value="1" ease="hold" />
+          <key frame="43" value="0" ease="hold" />
+          <key frame="46" value="1" ease="hold" />
+          <key frame="48" value="0" />
+        </animate>
+        <shape translate-x="0" translate-y="0">
+          <rect width="120" height="120" anchor-u="0.5" anchor-v="0.5" />
+          <fill>
+            <paint>
+              <image href="brushes/sol-2.png" preserveAspectRatio="xMidYMid slice" />
+            </paint>
+          </fill>
+        </shape>
+      </group>
+      <group translate-x="0" translate-y="0" scale-x="1" scale-y="1" rotate="0" opacity="1" id="impression-3">
+        <animate attributeName="opacity" fill="freeze" repeatCount="50">
+          <key frame="0" value="0" ease="hold" />
+          <key frame="2" value="0" ease="hold" />
+          <key frame="5" value="0" ease="hold" />
+          <key frame="7" value="1" ease="hold" />
+          <key frame="10" value="0" ease="hold" />
+          <key frame="12" value="0" ease="hold" />
+          <key frame="14" value="1" ease="hold" />
+          <key frame="17" value="0" ease="hold" />
+          <key frame="19" value="0" ease="hold" />
+          <key frame="22" value="1" ease="hold" />
+          <key frame="24" value="0" ease="hold" />
+          <key frame="26" value="0" ease="hold" />
+          <key frame="29" value="1" ease="hold" />
+          <key frame="31" value="0" ease="hold" />
+          <key frame="34" value="0" ease="hold" />
+          <key frame="36" value="1" ease="hold" />
+          <key frame="38" value="0" ease="hold" />
+          <key frame="41" value="0" ease="hold" />
+          <key frame="43" value="0" ease="hold" />
+          <key frame="46" value="0" ease="hold" />
+          <key frame="48" value="0" />
+        </animate>
+        <shape translate-x="0" translate-y="0">
+          <rect width="120" height="120" anchor-u="0.5" anchor-v="0.5" />
+          <fill>
+            <paint>
+              <image href="brushes/sol-3.png" preserveAspectRatio="xMidYMid slice" />
+            </paint>
+          </fill>
+        </shape>
+      </group>
+    </group>
+  </group>
+</scene>

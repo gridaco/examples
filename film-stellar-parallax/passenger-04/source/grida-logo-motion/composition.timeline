@@ -1,0 +1,5 @@
+#timeline 0.9
+composition fps 24/1 size 1920x1080
+
+[0,95) V1 scenes/grida-symbol-contact-trigger.nothing
+[48,95) V2 scenes/grida-wordmark-helvetica-clipped.nothing

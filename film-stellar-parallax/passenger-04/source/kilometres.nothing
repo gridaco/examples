@@ -1,0 +1,89 @@
+<scene width="1920" height="1080" frame-rate="24">
+  <group id="on-this-drawing" translate-x="237" translate-y="243" rotate="-4" scale-x="1.35" scale-y="1.35">
+    <animate attributeName="opacity" fill="freeze">
+      <key frame="0" value="0" ease="hold"/>
+      <key frame="3" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+      <key frame="15" value="1" ease="hold"/>
+      <key frame="79" value="1" ease="spline" keySplines="0.38 0 0.35 1"/>
+      <key frame="100" value="0"/>
+    </animate>
+    <group id="kilometres" translate-x="0" translate-y="0">
+      <group translate-x="0" translate-y="0" rotate="-2">
+        <shape>
+          <path d="M2 25 C16 10 34 39 49 22 M0 39 C17 24 29 53 47 36"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="5" value="0" ease="linear"/>
+                <key frame="12" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFE1A1FF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="76" translate-y="0.5">
+        <shape>
+          <path d="M29 55 Q30 28 35 2 L2 37 Q16 36 42 36"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="9" value="0" ease="linear"/>
+                <key frame="16" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFE1A1FF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="123.5" translate-y="1" rotate="2">
+        <shape>
+          <path d="M11 5 C-3 16 36 29 34 40 C29 59 -4 55 5 39 C12 27 39 21 33 7 Q28 -4 11 5Z"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="11" value="0" ease="linear"/>
+                <key frame="18" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFE1A1FF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="190.5" translate-y="-1.5" rotate="-2">
+        <shape>
+          <path d="M11 -4 L4 53 M30 18 L7 36 L28 53"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="15" value="0" ease="linear"/>
+                <key frame="22" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFE1A1FF"/></paint></stroke>
+        </shape>
+      </group>
+      <group translate-x="228" translate-y="0.5" rotate="1">
+        <shape>
+          <path d="M4 20 L1 52 C10 23 26 3 22 50 C28 25 43 3 43 36 Q42 54 51 49"/>
+          <stroke stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+              <animate attributeName="end" fill="freeze">
+                <key frame="0" value="0" ease="hold"/>
+                <key frame="17" value="0" ease="linear"/>
+                <key frame="24" value="1"/>
+              </animate>
+            </trim>
+            <paint><solid color="#FFE1A1FF"/></paint></stroke>
+        </shape>
+      </group>
+    </group>
+    <shape>
+      <path d="M42 72 Q198 62 276 70 M54 79 L132 76"/>
+      <stroke stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><trim start="0" end="0">
+          <animate attributeName="end" fill="freeze">
+            <key frame="0" value="0" ease="hold"/>
+            <key frame="25" value="0" ease="spline" keySplines="0.38 0 0.35 1"/>
+            <key frame="43" value="1"/>
+          </animate>
+        </trim>
+        <paint><solid color="#FFC362FF"/></paint></stroke>
+    </shape>
+  </group>
+</scene>

@@ -1,0 +1,7 @@
+#timeline 0.9
+composition fps 24/1 size 1920x1080
+marker focus at 10f "Find Vega"
+marker wink range [27f,49f) "Keep the far eye open"
+marker catchlight at 39f "Vega in the iris"
+marker smile at 60f "Let the smile settle"
+[0,86) V1 ../a-thought.nothing

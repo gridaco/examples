@@ -1,0 +1,199 @@
+1
+00:00:01,083 --> 00:00:04,625
+That star’s been following me for three stops.
+
+2
+00:00:06,167 --> 00:00:08,000
+It’s called Vega.
+
+3
+00:00:10,583 --> 00:00:13,792
+That silly thing I’m doing with my thumb?
+
+4
+00:00:14,792 --> 00:00:17,125
+It’s pretty much how we figured out
+
+5
+00:00:17,125 --> 00:00:18,917
+how far away Vega is.
+
+6
+00:00:19,083 --> 00:00:21,792
+Try it. Pick a spot across the room.
+
+7
+00:00:21,792 --> 00:00:23,333
+Close one eye.
+
+8
+00:00:23,333 --> 00:00:25,542
+Hide that spot behind your thumb.
+
+9
+00:00:25,542 --> 00:00:26,625
+Hold still.
+
+10
+00:00:26,625 --> 00:00:28,500
+Now switch eyes.
+
+11
+00:00:31,333 --> 00:00:33,333
+See how my thumb jumped?
+
+12
+00:00:34,417 --> 00:00:37,917
+The closer I bring it, the bigger the jump.
+
+13
+00:00:38,667 --> 00:00:42,417
+Now, take my thumb out of the picture.
+
+14
+00:00:42,875 --> 00:00:46,333
+If I told you which way each eye was looking,
+
+15
+00:00:46,333 --> 00:00:49,167
+could you put it back?
+
+16
+00:00:49,167 --> 00:00:51,667
+From this eye, it could be here.
+
+17
+00:00:51,667 --> 00:00:52,958
+Or here.
+
+18
+00:00:52,958 --> 00:00:55,000
+Anywhere along that line.
+
+19
+00:00:57,167 --> 00:00:58,292
+Oh.
+
+20
+00:00:58,292 --> 00:01:01,000
+Only one place works for both.
+
+21
+00:01:01,000 --> 00:01:03,292
+So how far away is my thumb?
+
+22
+00:01:03,292 --> 00:01:06,500
+Well, I can measure the gap between my eyes.
+
+23
+00:01:06,500 --> 00:01:07,625
+There’s my ruler.
+
+24
+00:01:10,167 --> 00:01:13,500
+In this case, about thirty centimetres.
+
+25
+00:01:13,958 --> 00:01:16,583
+Trouble is, when I switch eyes,
+
+26
+00:01:16,583 --> 00:01:18,750
+Vega hardly moves.
+
+27
+00:01:18,750 --> 00:01:21,292
+I’d need a much wider head.
+
+28
+00:01:21,917 --> 00:01:25,625
+Or… I could look again in six months.
+
+29
+00:01:30,875 --> 00:01:34,250
+By then, we’ll be on the other side of the Sun.
+
+30
+00:01:35,708 --> 00:01:38,583
+Through a telescope, Vega shifts a tiny bit
+
+31
+00:01:38,583 --> 00:01:41,333
+against the stars much farther away.
+
+32
+00:01:41,333 --> 00:01:44,292
+But hang on. Vega’s moving too.
+
+33
+00:01:44,292 --> 00:01:46,125
+So we keep looking.
+
+34
+00:01:46,125 --> 00:01:48,458
+Vega drifts along.
+
+35
+00:01:48,458 --> 00:01:50,833
+The part that repeats every year?
+
+36
+00:01:50,833 --> 00:01:52,375
+That’s us.
+
+37
+00:01:52,833 --> 00:01:56,167
+That little shift is called parallax.
+
+38
+00:01:56,167 --> 00:01:58,792
+And we’ve got our ruler, too.
+
+39
+00:01:58,792 --> 00:02:01,708
+The width of Earth’s orbit.
+
+40
+00:02:01,708 --> 00:02:03,417
+The smaller the shift,
+
+41
+00:02:03,417 --> 00:02:05,375
+the farther those lines have to go
+
+42
+00:02:05,375 --> 00:02:07,000
+before they meet.
+
+43
+00:02:07,958 --> 00:02:11,792
+If that whole orbit fit between my eyes,
+
+44
+00:02:11,792 --> 00:02:13,708
+where would we put Vega?
+
+45
+00:02:15,458 --> 00:02:18,458
+Nearly fifty kilometres down the line.
+
+46
+00:02:19,917 --> 00:02:23,208
+So how far away is Vega, really?
+
+47
+00:02:23,708 --> 00:02:26,125
+Well, that light coming through the window
+
+48
+00:02:26,125 --> 00:02:27,667
+right now…
+
+49
+00:02:27,667 --> 00:02:31,083
+It left Vega about twenty-five years ago.
+
+50
+00:02:31,792 --> 00:02:34,292
+And it just hit my thumb.

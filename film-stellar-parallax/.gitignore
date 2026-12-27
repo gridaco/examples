@@ -6,6 +6,7 @@
 /*.mov
 
 # Personal readings and temporary audio encodes
+/narrator-recording.md
 /sound/voice.m4a
 /sound/*.new.opus
 

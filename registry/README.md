@@ -1,6 +1,6 @@
 # Grida Examples registry
 
-The [website](../www/README.md) serves the [catalog](../www/public/registry/v1/index.json), [JSON Schema](../www/public/registry/v1/schema.json) and [consumer guide](../llms.txt). The registry publisher builds the downloadable projects and uploads immutable artifacts to `examples.grida.co`. The website, CLI and Desktop can use the same catalog. The website also pins detail stills and browser captions in [artwork.json](../www/public/artwork.json). The gallery reuses the catalog thumbnail and hover clip.
+The [gallery](https://grida.co/examples) serves the [catalog](https://grida.co/examples/registry/v1/index.json), [JSON Schema](https://grida.co/examples/registry/v1/schema.json) and [consumer guide](https://grida.co/examples/llms.txt). The registry publisher builds the downloadable projects and uploads immutable artifacts to `examples.grida.co`. The website, CLI and Desktop can use the same catalog. The website also pins detail stills and browser captions in [artwork.json](../www/public/artwork.json). The gallery reuses the catalog thumbnail and hover clip.
 
 ## Release workflow
 
@@ -45,7 +45,7 @@ To update only one example, put its ID after the staging directory in both comma
 
 ## Prune unused artifacts
 
-The prune command protects the union of the live [standalone registry](https://grida-examples.vercel.app/examples/registry/v1/index.json), the [live artwork pins](https://grida-examples.vercel.app/examples/artwork.json), both corresponding local files, and [pending films](film/releases.json). Missing, malformed or mismatched live documents block cleanup. Supply any extra deployment to protect with `--deployed`, for example when rolling back. A snapshot cannot replace the live check.
+The prune command reads the [catalog](https://grida-examples.vercel.app/examples/registry/v1/index.json) and [artwork pins](https://grida-examples.vercel.app/examples/artwork.json) directly from the production deployment. It protects every asset referenced by those two live documents, both corresponding local files and [pending films](film/releases.json). Missing, malformed or mismatched live documents block cleanup. Supply any extra deployment to protect with `--deployed`, for example when rolling back. A snapshot cannot replace the live check.
 
 ```sh
 bun run registry prune

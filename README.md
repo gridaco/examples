@@ -10,7 +10,7 @@ To explore one technique at a time, see the [Nothing films](https://github.com/g
 | `film` | Film projects using [Nothing](https://github.com/gridaco/nothing). |
 | `canvas` | Design projects using [dotcanvas](https://grida.co/dotcanvas). |
 
-[Browse the examples](https://grida-examples.vercel.app/examples), read the [registry guide](llms.txt) or inspect the [catalog](www/public/registry/v1/index.json) and [schema](www/public/registry/v1/schema.json). Each published Film project includes a ready-to-open timeline.
+[Browse the examples](https://grida.co/examples), read the [registry guide](https://grida.co/examples/llms.txt) or inspect the [catalog](https://grida.co/examples/registry/v1/index.json) and [schema](https://grida.co/examples/registry/v1/schema.json). Each published Film project includes a ready-to-open timeline.
 
 ## Repository layout
 

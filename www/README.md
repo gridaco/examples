@@ -1,6 +1,6 @@
 # Grida Examples website
 
-A standalone Next.js site mounted at `/examples`, following [Grida FX](https://github.com/gridaco/fx/tree/main/www). The static export includes the gallery, one page per selected film, a sitemap, an agent guide and the installable project registry. [Open the standalone site](https://grida-examples.vercel.app/examples).
+[Grida Examples](https://grida.co/examples) is a separately deployed Next.js site following the [Grida FX](https://github.com/gridaco/fx/tree/main/www) setup. The static export includes the gallery, one page per selected film, a sitemap, an agent guide and the installable project registry.
 
 ## Develop
 
@@ -50,14 +50,14 @@ Follow the [Film delivery guide](../registry/film/README.md) to prepare, check a
 
 ## Registry
 
-- [Catalog](public/registry/v1/index.json) lists the published examples with direct artifact references. The same catalog powers the project download and film player on each detail page.
-- [Schema](public/registry/v1/schema.json) validates the wire format. The [validator](../registry/catalog.ts) also checks unique IDs, paths, hashes and sizes.
-- [Guide](../llms.txt) is served at [the standalone llms.txt](https://grida-examples.vercel.app/examples/llms.txt) with generated links to the film pages. Use the [standalone index](https://grida-examples.vercel.app/examples/registry/v1/index.json) until the main app adds the mount.
+- [Catalog](https://grida.co/examples/registry/v1/index.json) lists the published examples with direct artifact references. The same catalog powers the project download and film player on each detail page.
+- [Schema](https://grida.co/examples/registry/v1/schema.json) validates the wire format. The [validator](../registry/catalog.ts) also checks unique IDs, paths, hashes and sizes.
+- [Guide](https://grida.co/examples/llms.txt) combines the [root llms.txt](../llms.txt) with generated links to each film on `grida.co/examples`.
 
 The site needs no runtime registry API. The catalog, schema and guide revalidate independently of immutable CDN artifacts.
 
 ## Hosting
 
-Use the Grida team’s separate `grida-examples` Vercel project with the Next.js preset, root directory `www`, and access to source files outside the root directory for the workspace lockfile, media configuration and releases, film READMEs and top-level `llms.txt`. [The build filter](scripts/ignore-build.sh) includes those inputs. Check the deployed preview at `/examples`.
+The [grida-examples Vercel project](https://vercel.com/grida/grida-examples) deploys from `main` with the Next.js preset and `www` as its root. The build reads the workspace lockfile, media configuration and releases, film READMEs and top-level `llms.txt` from outside `www`. [The build filter](scripts/ignore-build.sh) includes those inputs and skips unrelated changes.
 
-The first standalone deployment uses the checked static export mounted under `/examples`. Connecting Git and routing production traffic from the main site are separate steps. The [routing issue](https://github.com/gridaco/grida/issues/1295) tracks the cutover. The main [Grida app](https://github.com/gridaco/grida/blob/main/editor/next.config.ts) owns the public mount. Follow its FX rewrites for the exact prefix, nested paths and static navigation requests. Keep slashless links, move the existing development pages, preserve `/examples/canvas/*.grida1` and scope the existing CORS rule to those assets. Register `https://grida.co/examples/sitemap.xml` in the root robots file at cutover.
+The main [Grida app](https://github.com/gridaco/grida/blob/main/editor/next.config.ts) routes [`/examples`](https://grida.co/examples) and its nested pages to this deployment. Use the same `/examples` prefix when checking a preview. The [sitemap](https://grida.co/examples/sitemap.xml) lists the public gallery and film URLs.

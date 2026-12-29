@@ -7,7 +7,7 @@ import { films as sources, type Slug } from "../../../registry/film/config";
 import catalog from "../../public/registry/v1/index.json";
 
 // The site builds in www/. Bun can also run all tests from the repository root.
-const root = existsSync(resolve(process.cwd(), "registry/film/releases.json"))
+export const repositoryRoot = existsSync(resolve(process.cwd(), "registry/film/releases.json"))
   ? process.cwd() : resolve(process.cwd(), "..");
 
 // Editorial selection for the website. Adding a work-in-progress folder never lists it.
@@ -28,7 +28,7 @@ function selectFilm(selection: Selection) {
   const pins: FilmArtwork = artwork.films[slug];
   if (pins.videoSha256 !== release.film.video.sha256) throw new Error(`Artwork mismatch for ${slug}`);
   const { repository, revision, path } = release.source;
-  const readme = readFileSync(resolve(root, slug, "README.md"), "utf8");
+  const readme = readFileSync(resolve(repositoryRoot, slug, "README.md"), "utf8");
   const frontMatter = /^---\r?\n([\s\S]+?)\r?\n---\r?\n/.exec(readme);
   if (!frontMatter) throw new Error(`Missing front matter in ${slug}/README.md`);
   const data = parse(frontMatter[1]);

@@ -17,7 +17,7 @@ export function canonical(path = "") {
   return site.origin + site.basePath + path;
 }
 
-// The public origin also remains reachable when grida.co adds its /examples rewrite.
+// Pruning checks the deployment directly, independently of the main site's rewrites.
 export function standalone(path = "") {
   return "https://grida-examples.vercel.app" + site.basePath + path;
 }

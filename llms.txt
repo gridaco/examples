@@ -6,7 +6,8 @@ Browse the top-level folders for an example that matches the user's goal. Use th
 
 ## Find an example
 
-- [Browse examples](https://github.com/gridaco/examples/tree/main): Open a project folder to find its README and files.
+- [Browse the gallery](https://grida.co/examples) to preview films and download editable projects.
+- [Explore the source](https://github.com/gridaco/examples/tree/main) to find each project's README and files.
 
 ## Project references
 
@@ -17,13 +18,11 @@ Browse the top-level folders for an example that matches the user's goal. Use th
 
 ## Grida Examples Registry v1
 
-Use this registry to list examples, preview a film or start an editable project. Film is the first supported type. The standalone site is live at [Grida Examples](https://grida-examples.vercel.app/examples). Use the standalone links below until the main Grida app mounts `/examples`.
+Use this registry to list examples, preview a film or start an editable project. Film is the first supported type.
 
-- [Catalog](https://grida-examples.vercel.app/examples/registry/v1/index.json) is one UTF-8 JSON response for the current releases.
-- [JSON Schema](https://grida-examples.vercel.app/examples/registry/v1/schema.json) defines the v1 wire format using JSON Schema 2020-12.
-- [This guide](https://grida-examples.vercel.app/examples/llms.txt) describes the installation and publication rules.
-
-The planned canonical links are [catalog](https://grida.co/examples/registry/v1/index.json), [schema](https://grida.co/examples/registry/v1/schema.json) and [guide](https://grida.co/examples/llms.txt). The schema identifier stays stable across hosts.
+- [Catalog](https://grida.co/examples/registry/v1/index.json) lists the current releases in a single UTF-8 JSON document.
+- [JSON Schema](https://grida.co/examples/registry/v1/schema.json) defines the v1 wire format using JSON Schema 2020-12. The schema identifier stays stable across hosts.
+- [This guide](https://grida.co/examples/llms.txt) describes the installation and publication rules.
 
 A custom registry supplies its own complete catalog URL. Each catalog declares an independent HTTPS asset base ending in a slash. Resolve every artifact with `new URL(artifact.url, catalog.assetBase)`. Preserve the base path. For example, `https://examples.grida.co/` and `assets/<sha256>/project.zip` give the public download. The website and storage may use different domains.
 

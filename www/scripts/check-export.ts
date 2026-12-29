@@ -5,7 +5,7 @@ import { filmAsset } from "../../registry/cdn";
 import releases from "../../registry/film/releases.json";
 import { films as sources } from "../../registry/film/config";
 import { readFileSync, readdirSync } from "node:fs";
-import { canonical, site, standalone } from "../site.config";
+import { canonical, site } from "../site.config";
 import { films } from "../src/lib/films";
 
 const read = (file: string) => readFileSync("out/" + file, "utf8");
@@ -19,14 +19,18 @@ for (const path of readdirSync("out", { recursive: true })) {
   assert(!/\.(mp4|webp|vtt|zip)$/i.test(String(path)), `Unexpected example media in static export: ${path}`);
 }
 assert.deepEqual(index.examples.map(item => item.id).sort(), films.map(film => film.slug).sort());
-for (const file of ["index.json", "schema.json"]) {
-  const path = "registry/v1/" + file;
+const registryFiles = ["registry/v1/index.json", "registry/v1/schema.json"];
+for (const path of registryFiles) {
   assert.equal(read(path), readFileSync("public/" + path, "utf8"));
-  assert(guide.includes(standalone("/" + path)) && guide.includes(canonical("/" + path)), `Missing registry link to ${file}`);
 }
 const urls = [...read("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 const expected = [canonical(), ...films.map(({ slug }) => canonical("/" + slug))];
 assert.deepEqual(urls.sort(), expected.sort(), "Unexpected sitemap entries");
+
+assert.doesNotMatch(guide, /grida-examples\.vercel\.app/i, "Deployment hostname in llms.txt");
+for (const url of [...expected, canonical("/llms.txt"), ...registryFiles.map(path => canonical("/" + path))]) {
+  assert(guide.includes(`](${url})`), `Missing canonical link to ${url} in llms.txt`);
+}
 
 for (const slug of ["", ...films.map((film) => film.slug)]) {
   const html = slug ? read(slug + ".html") : home;
@@ -41,7 +45,6 @@ for (const slug of ["", ...films.map((film) => film.slug)]) {
   assert(!html.includes("/_next/image?"), "Static artwork should load directly");
   if (slug) {
     assert(home.includes(`href="${site.basePath}${path}"`), `Missing card for ${slug}`);
-    assert(guide.includes(standalone(path)), `Missing agent link for ${slug}`);
   }
 }
 for (const { slug, name, tags, description, poster, images, video, captions, preview, download, entrypoint } of films) {

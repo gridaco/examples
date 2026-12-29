@@ -10,6 +10,12 @@ import releases from "../../../registry/film/releases.json";
 
 const www = resolve(import.meta.dir, "../..");
 
+test("gallery cards and detail navigation follow the published catalog order", () => {
+  const ids = catalog.examples.map(entry => entry.id);
+  expect(films.map<string>(film => film.slug)).toEqual(ids);
+  expect(cards.map<string>(card => card.slug)).toEqual(ids);
+});
+
 test("each listed project has one route and revision-pinned source", () => {
   expect(new Set(films.map((film) => film.slug)).size).toBe(films.length);
   for (const film of films) {

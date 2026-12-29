@@ -2,6 +2,12 @@
 
 The [gallery](https://grida.co/examples) serves the [catalog](https://grida.co/examples/registry/v1/index.json), [JSON Schema](https://grida.co/examples/registry/v1/schema.json) and [consumer guide](https://grida.co/examples/llms.txt). The registry publisher builds the downloadable projects and uploads immutable artifacts to `examples.grida.co`. The website, CLI and Desktop can use the same catalog. The website also pins detail stills and browser captions in [artwork.json](../www/public/artwork.json). The gallery reuses the catalog thumbnail and hover clip.
 
+## Gallery order
+
+Edit [order.yml](order.yml) to put published example IDs first in the order shown. Remaining entries follow alphabetically by catalog name, with the ID breaking ties. Use `[]` for a fully alphabetical gallery. Duplicate or unknown IDs fail validation. Removing a line keeps that project published.
+
+Run `bun run sync:gallery` from the repository root and commit the YAML, [catalog](../www/public/registry/v1/index.json) and [README](../README.md) together. This runs offline and reuses every asset and release pin. The website and README both follow the catalog array. Publishing also applies this order to the complete catalog, including when updating a single project.
+
 ## Release workflow
 
 1. Select the project and cut in [film/config.ts](film/config.ts). Follow the [Film delivery guide](film/README.md) to prepare and publish the 1080p video and generate the stills and hover clip.

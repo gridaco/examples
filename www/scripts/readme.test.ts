@@ -2,6 +2,7 @@ import { expect, test } from "bun:test";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { canonical } from "../site.config";
+import catalog from "../public/registry/v1/index.json";
 import { films, repositoryRoot } from "../src/lib/films";
 import { updateReadme } from "./readme";
 
@@ -16,8 +17,8 @@ test("the checked-in gallery is current (run bun run readme to refresh)", () => 
 test("each poster opens its film in gallery order, with a separate pinned source", () => {
   const gallery = updateReadme(start + end);
   const links = [...gallery.matchAll(/<a href="([^"]+)"><img src="([^"]+)"/g)];
-  expect(links.map(match => match.slice(1))).toEqual(films.map(film => [
-    canonical("/" + film.slug), film.poster.src,
+  expect(links.map(match => match.slice(1))).toEqual(catalog.examples.map(entry => [
+    canonical("/" + entry.id), new URL(entry.thumbnail.url, catalog.assetBase).href,
   ]));
   for (const film of films) expect(gallery).toContain(`href="${film.source}">Source</a>`);
   expect(gallery).not.toMatch(/\.(mp4|zip|vtt)/);

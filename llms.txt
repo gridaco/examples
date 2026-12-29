@@ -20,7 +20,7 @@ Browse the top-level folders for an example that matches the user's goal. Use th
 
 Use this registry to list examples, preview a film or start an editable project. Film is the first supported type.
 
-- [Catalog](https://grida.co/examples/registry/v1/index.json) lists the current releases in a single UTF-8 JSON document.
+- [Catalog](https://grida.co/examples/registry/v1/index.json) lists the current releases in a single UTF-8 JSON document. Use the array order for the default gallery and picker. Select a project by its full ID.
 - [JSON Schema](https://grida.co/examples/registry/v1/schema.json) defines the v1 wire format using JSON Schema 2020-12. The schema identifier stays stable across hosts.
 - [This guide](https://grida.co/examples/llms.txt) describes the installation and publication rules.
 

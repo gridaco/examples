@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { checkGalleryPins, parseArtwork } from "../../registry/artwork";
 import { parseLocalCatalog, artifact } from "../../registry/catalog";
+import { checkOrder } from "../../registry/order";
 import { filmAsset } from "../../registry/cdn";
 import releases from "../../registry/film/releases.json";
 import { films as sources } from "../../registry/film/config";
@@ -18,7 +19,12 @@ checkGalleryPins(index, artwork);
 for (const path of readdirSync("out", { recursive: true })) {
   assert(!/\.(mp4|webp|vtt|zip)$/i.test(String(path)), `Unexpected example media in static export: ${path}`);
 }
-assert.deepEqual(index.examples.map(item => item.id).sort(), films.map(film => film.slug).sort());
+checkOrder(index.examples);
+const ids = index.examples.map(item => item.id);
+assert.deepEqual(films.map(film => film.slug), ids, "Website order differs from the registry");
+const cards = [...home.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)]
+  .map(match => match[1]).filter(url => url.startsWith(site.basePath + "/film-"));
+assert.deepEqual(cards, ids.map(id => site.basePath + "/" + id), "Exported gallery order differs from the registry");
 const registryFiles = ["registry/v1/index.json", "registry/v1/schema.json"];
 for (const path of registryFiles) {
   assert.equal(read(path), readFileSync("public/" + path, "utf8"));
@@ -43,9 +49,6 @@ for (const slug of ["", ...films.map((film) => film.slug)]) {
   assert(!html.includes('src="/_next/'), "Root asset path escapes /examples");
   assert(!/\/examples\/(stills|previews|captions)\//.test(html), "Unexpected local media URL");
   assert(!html.includes("/_next/image?"), "Static artwork should load directly");
-  if (slug) {
-    assert(home.includes(`href="${site.basePath}${path}"`), `Missing card for ${slug}`);
-  }
 }
 for (const { slug, name, tags, description, poster, images, video, captions, preview, download, entrypoint } of films) {
   const html = read(slug + ".html");

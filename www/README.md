@@ -26,9 +26,11 @@ The build checks the exported pages, including the full player, caption links, c
 
 ## Content
 
-The root README shows the same films in gallery order. Run `bun run readme` from the repository root after changing the selection, metadata or release pins. It replaces only the marked film gallery, using the published WebP URLs and pinned GitHub source links. Generation runs offline. `bun run test:www` and `bun run verify` flag a stale gallery.
+The gallery, detail navigation, guide and root README follow the [registry catalog](public/registry/v1/index.json) in array order. To reorder them, edit [order.yml](../registry/order.yml) and run `bun run sync:gallery` from the repository root. See [gallery order](../registry/README.md#gallery-order) for the fallback rules.
 
-[The film selection](src/lib/films.ts) controls which projects appear and in what order. It reads each example’s name, slug and description from README front matter. Choose a cover and ordered stills in the film configuration. The registry pins the source revision. The website selection links to the relevant section of its build guide. The [film configuration](../registry/film/config.ts) supplies frame numbers, shot descriptions, entry points and preview ranges. The export check compares the registry with [published films](../registry/film/releases.json) and the [website artwork pins](public/artwork.json). New folders stay unpublished until selected.
+Run `bun run readme` to refresh just the three-column thumbnail gallery after changing metadata or publishing new pins. The generator preserves text outside the gallery markers. `bun run test:www` and `bun run verify` flag a stale README.
+
+[Film page copy](src/lib/films.ts) is keyed by example ID. The site reads each project's name, slug and description from README front matter and links to its build instructions at the pinned source revision. The [film configuration](../registry/film/config.ts) supplies frame numbers, shot descriptions, entry points and preview ranges. The export check compares the registry with [published films](../registry/film/releases.json) and the [website artwork pins](public/artwork.json).
 
 The static export contains no example media. All images, movies, previews, ZIPs and browser captions use direct content-addressed URLs on `examples.grida.co`. The [catalog](public/registry/v1/index.json) pins the thumbnail, preview, film and project for each entry. The website-only [artwork manifest](public/artwork.json) pins the other WebP frames by zero-based frame number and any English WebVTT track. The publisher and pruning tool read both manifests. No browser fetch of the manifests is required to render a page.
 

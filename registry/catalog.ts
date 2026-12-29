@@ -28,17 +28,18 @@ export function artifact({ key, hash, bytes, mime }: Asset): Artifact {
   return { url: key, sha256: hash, bytes, contentType: mime };
 }
 
+export function pinnedAsset(name: Filename, ref: Artifact) {
+  const file = asset(name, ref.sha256, ref.bytes);
+  assert.equal(ref.url, file.key, `Digest/path mismatch for ${name}`);
+  assert.equal(ref.contentType, file.mime);
+  return file;
+}
+
 export function entryAssets(entry: Entry) {
-  function from(name: Filename, ref: Artifact) {
-    const file = asset(name, ref.sha256, ref.bytes);
-    assert.equal(ref.url, file.key, `Digest/path mismatch for ${entry.id} ${name}`);
-    assert.equal(ref.contentType, file.mime);
-    return file;
-  }
   return [
-    from("project.zip", entry.project), from("thumbnail.webp", entry.thumbnail),
-    ...(entry.preview ? [from("preview.mp4", entry.preview)] : []),
-    from("film.mp4", entry.film.video),
+    pinnedAsset("project.zip", entry.project), pinnedAsset("thumbnail.webp", entry.thumbnail),
+    ...(entry.preview ? [pinnedAsset("preview.mp4", entry.preview)] : []),
+    pinnedAsset("film.mp4", entry.film.video),
   ];
 }
 

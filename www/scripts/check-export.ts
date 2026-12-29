@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
-import { createHash } from "node:crypto";
+import { checkGalleryPins, parseArtwork } from "../../registry/artwork";
 import { parseLocalCatalog, artifact } from "../../registry/catalog";
 import { filmAsset } from "../../registry/cdn";
 import releases from "../../registry/film/releases.json";
 import { films as sources } from "../../registry/film/config";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { canonical, site, standalone } from "../site.config";
 import { films } from "../src/lib/films";
 
@@ -12,6 +12,12 @@ const read = (file: string) => readFileSync("out/" + file, "utf8");
 const home = read("index.html");
 const guide = read("llms.txt");
 const index = parseLocalCatalog(JSON.parse(read("registry/v1/index.json")));
+const artwork = parseArtwork(JSON.parse(read("artwork.json")));
+assert.equal(read("artwork.json"), readFileSync("public/artwork.json", "utf8"));
+checkGalleryPins(index, artwork);
+for (const path of readdirSync("out", { recursive: true })) {
+  assert(!/\.(mp4|webp|vtt|zip)$/i.test(String(path)), `Unexpected example media in static export: ${path}`);
+}
 assert.deepEqual(index.examples.map(item => item.id).sort(), films.map(film => film.slug).sort());
 for (const file of ["index.json", "schema.json"]) {
   const path = "registry/v1/" + file;
@@ -31,19 +37,20 @@ for (const slug of ["", ...films.map((film) => film.slug)]) {
     assert(html.includes(`href="${link}"`), `Missing navigation destination ${link}`);
   }
   assert(!html.includes('src="/_next/'), "Root asset path escapes /examples");
+  assert(!/\/examples\/(stills|previews|captions)\//.test(html), "Unexpected local media URL");
   assert(!html.includes("/_next/image?"), "Static artwork should load directly");
   if (slug) {
     assert(home.includes(`href="${site.basePath}${path}"`), `Missing card for ${slug}`);
     assert(guide.includes(standalone(path)), `Missing agent link for ${slug}`);
   }
 }
-for (const { slug, name, tags, description, poster, video, captions, preview, download, entrypoint } of films) {
+for (const { slug, name, tags, description, poster, images, video, captions, preview, download, entrypoint } of films) {
   const html = read(slug + ".html");
   const entry = index.examples.find(item => item.id === slug)!;
   assert(html.includes(`href="${download}"`) && html.includes(entrypoint), `Missing project for ${slug}`);
   assert.equal(entry.name, name);
   assert.deepEqual(entry.tags, tags);
-  assert(html.includes(new URL(poster.src, standalone()).href), `Missing share image for ${slug}`);
+  assert(html.includes(`property="og:image" content="${poster.src}"`), `Missing share image for ${slug}`);
   assert.equal(entry.description, description);
   assert.equal(entry.entrypoint, sources[slug].entrypoint);
   const folder = "subfolder" in sources[slug] ? "/" + sources[slug].subfolder : "";
@@ -54,11 +61,15 @@ for (const { slug, name, tags, description, poster, video, captions, preview, do
   assert.equal(entry.film.fps, sources[slug].fps);
   assert.equal(entry.film.frames, sources[slug].frames);
   assert.deepEqual(entry.film.video, artifact(filmAsset(releases[slug])));
-  for (const [url, ref] of [[poster.src, entry.thumbnail], [preview, entry.preview]] as const) {
-    const bytes = readFileSync("out" + url.slice(site.basePath.length));
-    assert(ref, "Missing website asset in registry");
-    assert.equal(bytes.length, ref.bytes);
-    assert.equal(createHash("sha256").update(bytes).digest("hex"), ref.sha256, url);
+  assert(entry.preview, `Missing preview for ${slug}`);
+  assert.equal(preview, new URL(entry.preview.url, index.assetBase).href);
+  assert.equal(poster.src, new URL(entry.thumbnail.url, index.assetBase).href);
+  assert(home.includes(preview) && home.includes(poster.src), `Gallery pins missing for ${slug}`);
+  const pins = artwork.films[slug];
+  for (const { frame, src } of images) {
+    const pin = frame === poster.frame ? entry.thumbnail : pins.stills[frame];
+    assert.equal(src, new URL(pin.url, index.assetBase).href);
+    assert(html.includes(src), `Missing image for ${slug} frame ${frame}`);
   }
   const player = html.match(/<video\b[^>]*>/)?.[0];
   assert(player && player.includes(`src="${video}"`), `Missing full film for ${slug}`);
@@ -66,9 +77,9 @@ for (const { slug, name, tags, description, poster, video, captions, preview, do
     `Expected user-controlled playback for ${slug}`);
   assert(!html.includes(preview), `Hover preview on detail page for ${slug}`);
   assert(!home.includes(video), `Full film on gallery page for ${slug}`);
-  if (captions) {
-    assert(captions.startsWith(site.basePath + "/captions/"), `Non-local caption URL for ${slug}`);
-    assert(read(captions.slice(site.basePath.length + 1)).startsWith("WEBVTT"), `Invalid WebVTT for ${slug}`);
+  if (pins.captions) {
+    assert.equal(captions, new URL(pins.captions.url, artwork.assetBase).href);
+    assert(player.includes('crossOrigin="anonymous"') || player.includes('crossorigin="anonymous"'), "Captions require CORS");
     assert(html.match(/<track\b[^>]*>/)?.[0].includes(`src="${captions}"`), `Missing captions for ${slug}`);
   }
 }

@@ -39,7 +39,7 @@ const server = Bun.serve({
       status: file ? 200 : 404,
       headers: {
         "Content-Type": body.type, "Content-Length": String(body.size),
-        ...(file && path.startsWith(basePath + "/registry/") ? {
+        ...(file && (path.startsWith(basePath + "/registry/") || path === basePath + "/artwork.json") ? {
           "Access-Control-Allow-Origin": "*", "Cache-Control": "public, max-age=0, must-revalidate",
         } : {}),
       },

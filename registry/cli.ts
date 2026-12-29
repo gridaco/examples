@@ -3,19 +3,19 @@ import { readFileSync, renameSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { filmAsset, publishAsset, verify, type Release } from "./cdn";
 import { films, type FilmConfig, type Slug } from "./film/config";
-import { buildGallery, checkGallery } from "./film/gallery";
+import { buildGallery } from "./film/gallery";
 import { checkPrepared, output, prepare } from "./film/prepare";
 import { clearTimers, exclusive, prune } from "./prune";
 import { publishRegistry } from "./publish";
 import { catalogFile, entryAssets, parseLocalCatalog } from "./catalog";
+import { artworkAssets, artworkFile, checkGalleryPins, parseArtwork } from "./artwork";
 
 const manifest = resolve(import.meta.dir, "film/releases.json");
-const web = resolve(import.meta.dir, "../www/public");
 const usage = `bun run registry prepare <slug> <master.mp4>
-bun run registry gallery <slug> <master.mp4> [--apply]
+bun run registry gallery <slug> <master.mp4>
 bun run registry publish-video <slug>... [--apply]
 bun run registry publish <revision> <staging-directory> [slug...] [--apply]
-bun run registry prune [--deployed <releases.json|index.json>] [--apply]
+bun run registry prune [--deployed <releases.json|index.json|artwork.json>]... [--apply]
 bun run registry check [--full]
 bun run registry check-gallery`;
 
@@ -45,7 +45,7 @@ async function publishVideo(slugs: Slug[], apply: boolean) {
 
   // Protect both sides of the switch, even when a film was re-pinned between scans.
   clearTimers([...Object.values(previous), ...Object.values(releases)].map(release => filmAsset(release).key));
-  for (const slug of slugs) await publishAsset(output(slug), filmAsset(releases[slug]));
+  for (const slug of slugs) await publishAsset(resolve(output(slug), "film.mp4"), filmAsset(releases[slug]));
 
   // Move all requested pins together, only after every public checksum matched.
   assert.equal(readFileSync(manifest, "utf8"), before, "Releases changed during publish. Run again.");
@@ -61,13 +61,16 @@ async function publishVideo(slugs: Slug[], apply: boolean) {
 async function main([command, ...args]: string[]) {
   if (!command || command === "--help") return console.log(usage);
   if (command === "check-gallery" && !args.length) {
-    for (const config of Object.values(films)) checkGallery(web, gallerySpec(config));
-    return console.log("Verified gallery stills and hover clips");
+    const catalog = parseLocalCatalog(JSON.parse(readFileSync(catalogFile, "utf8")));
+    checkGalleryPins(catalog, parseArtwork(JSON.parse(readFileSync(artworkFile, "utf8"))));
+    return console.log("Verified gallery pins");
   }
   if (command === "check" && (!args.length || args.join(" ") === "--full")) {
     const releases: Record<string, Release> = JSON.parse(readFileSync(manifest, "utf8"));
     const catalog = parseLocalCatalog(JSON.parse(readFileSync(catalogFile, "utf8")));
-    const files = [...Object.values(releases).map(filmAsset), ...catalog.examples.flatMap(entryAssets)];
+    const artwork = parseArtwork(JSON.parse(readFileSync(artworkFile, "utf8")));
+    const files = [...Object.values(releases).map(filmAsset), ...catalog.examples.flatMap(entryAssets),
+      ...Object.values(artwork.films).flatMap(artworkAssets)];
     for (const file of new Map(files.map(file => [file.key, file])).values()) {
       await verify(file, args.length > 0);
     }
@@ -82,17 +85,21 @@ async function main([command, ...args]: string[]) {
     const run = () => publishVideo(args.map(film), apply);
     return apply ? exclusive(run) : run();
   }
-  if (command === "prune" && (!args.length ||
-      (args.length === 2 && args[0] === "--deployed" && args[1] && !args[1].startsWith("-")))) {
-    const run = () => prune(manifest, args[1], apply);
+  if (command === "prune") {
+    const paths: string[] = [];
+    for (let i = 0; i < args.length; i += 2) {
+      assert(args[i] === "--deployed" && args[i + 1] && !args[i + 1].startsWith("-"), usage);
+      paths.push(args[i + 1]);
+    }
+    const run = () => prune(manifest, paths, apply);
     return apply ? exclusive(run) : run();
   }
   if (command === "prepare" && !apply && args.length === 2) {
     return exclusive(async () => { console.log(await prepare(film(args[0]), args[1])); });
   }
-  if (command === "gallery" && args.length === 2) {
+  if (command === "gallery" && !apply && args.length === 2) {
     const slug = film(args[0]);
-    const dest = apply ? web : output(slug);
+    const dest = resolve(output(slug), "gallery");
     return exclusive(async () => {
       buildGallery(args[1], dest, gallerySpec(films[slug]));
       console.log(`Wrote stills and preview to ${dest}`);

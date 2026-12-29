@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "assetBase": "https://examples.grida.co/",
+  "films": {
+    "film-tom-tom": {
+      "videoSha256": "d9e0f7b86e234bfa85770a0ebb83444af2d68a0e1b6466372b9807559f6aefc6",
+      "stills": {
+        "229": {
+          "url": "assets/5f3d50cf89546fbce33837c83afc8a615eda7dda889e7c0e429b49b6d0e2c7ae/still.webp",
+          "sha256": "5f3d50cf89546fbce33837c83afc8a615eda7dda889e7c0e429b49b6d0e2c7ae",
+          "bytes": 87172,
+          "contentType": "image/webp"
+        },
+        "411": {
+          "url": "assets/ceed826ba0c5db4ab09f26541261f5f9d52050023471ebc9d0e84745d41e42b9/still.webp",
+          "sha256": "ceed826ba0c5db4ab09f26541261f5f9d52050023471ebc9d0e84745d41e42b9",
+          "bytes": 34266,
+          "contentType": "image/webp"
+        },
+        "412": {
+          "url": "assets/6f48495c1765d00b8f7d509a46e4118cddfe51c7def48974510f68b62aab3d7b/still.webp",
+          "sha256": "6f48495c1765d00b8f7d509a46e4118cddfe51c7def48974510f68b62aab3d7b",
+          "bytes": 36402,
+          "contentType": "image/webp"
+        },
+        "501": {
+          "url": "assets/809333dcab458a5451ba58fc2aa6e580e657166ee11567f02c7dc5a50ad6d2c8/still.webp",
+          "sha256": "809333dcab458a5451ba58fc2aa6e580e657166ee11567f02c7dc5a50ad6d2c8",
+          "bytes": 97960,
+          "contentType": "image/webp"
+        },
+        "1279": {
+          "url": "assets/80db14cc8948021ee41f24c1df096c1b5506a61e0e3a42f48bffa6bdb1a6185c/still.webp",
+          "sha256": "80db14cc8948021ee41f24c1df096c1b5506a61e0e3a42f48bffa6bdb1a6185c",
+          "bytes": 75332,
+          "contentType": "image/webp"
+        },
+        "1425": {
+          "url": "assets/65f7c9b483ab7256846f64a83d6dd46882f1a7eacc3969c281b194e79d08fca7/still.webp",
+          "sha256": "65f7c9b483ab7256846f64a83d6dd46882f1a7eacc3969c281b194e79d08fca7",
+          "bytes": 127656,
+          "contentType": "image/webp"
+        }
+      }
+    },
+    "film-stellar-parallax": {
+      "videoSha256": "a3dce34bc415a70a5a71aee130e10173d7db0323f844a7314fea0a313d1dc43f",
+      "stills": {
+        "32": {
+          "url": "assets/44ecb099e0c8f16e3da7f0e29834b6b0e242e4702fac6f1786166e34b0467029/still.webp",
+          "sha256": "44ecb099e0c8f16e3da7f0e29834b6b0e242e4702fac6f1786166e34b0467029",
+          "bytes": 117350,
+          "contentType": "image/webp"
+        },
+        "249": {
+          "url": "assets/0aebd7f2c6baf936067797bf2826bfb9376ef74371a916996f1f8f2519523852/still.webp",
+          "sha256": "0aebd7f2c6baf936067797bf2826bfb9376ef74371a916996f1f8f2519523852",
+          "bytes": 70462,
+          "contentType": "image/webp"
+        },
+        "382": {
+          "url": "assets/3980e17d44283ea56266d4f911fed554c928aa3fac125a9aa0c826c5c4ecde5d/still.webp",
+          "sha256": "3980e17d44283ea56266d4f911fed554c928aa3fac125a9aa0c826c5c4ecde5d",
+          "bytes": 92056,
+          "contentType": "image/webp"
+        }
+      },
+      "captions": {
+        "url": "assets/595feb3080eb37ff4d9d1de959d20842551e1dae4bd19d8cbe49773cfa224e6a/captions.en.vtt",
+        "sha256": "595feb3080eb37ff4d9d1de959d20842551e1dae4bd19d8cbe49773cfa224e6a",
+        "bytes": 2769,
+        "contentType": "text/vtt"
+      }
+    },
+    "film-grida-logo-motion": {
+      "videoSha256": "6d9a9a4174688c500339dba8beb2a1b9ec22bc0d9ef7ea681d7e1830d5fa2d00",
+      "stills": {
+        "30": {
+          "url": "assets/7ad40b8707361a317a09a0294ab5b51eeca70d00921996d98b171bdde9d983e8/still.webp",
+          "sha256": "7ad40b8707361a317a09a0294ab5b51eeca70d00921996d98b171bdde9d983e8",
+          "bytes": 4156,
+          "contentType": "image/webp"
+        },
+        "45": {
+          "url": "assets/3daa71f87e74b097eeb3f8c51faefc0381e469835412e460f26fcc366623af17/still.webp",
+          "sha256": "3daa71f87e74b097eeb3f8c51faefc0381e469835412e460f26fcc366623af17",
+          "bytes": 9126,
+          "contentType": "image/webp"
+        },
+        "62": {
+          "url": "assets/23ff6d363a067ad716f7702c321e107105963990e092c9d2b167e3dbde779aaf/still.webp",
+          "sha256": "23ff6d363a067ad716f7702c321e107105963990e092c9d2b167e3dbde779aaf",
+          "bytes": 7110,
+          "contentType": "image/webp"
+        }
+      }
+    }
+  }
+}

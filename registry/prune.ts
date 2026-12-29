@@ -4,11 +4,12 @@ import { existsSync, mkdirSync, readFileSync, renameSync, rmdirSync, writeFileSy
 import { resolve } from "node:path";
 import { bucket, filmAsset, verify, type Release } from "./cdn";
 import { films } from "./film/config";
-import { pendingKeys, registryKeys } from "./catalog";
+import { parseLocalCatalog, pendingKeys, registryKeys } from "./catalog";
+import { artworkKeys, checkDeployment, parseArtwork, pendingArtworkKeys } from "./artwork";
 import { standalone } from "../www/site.config";
 
 const grace = 7 * 24 * 60 * 60 * 1000;
-const managed = /^assets\/[a-f0-9]{64}\/(?:film\.mp4|preview\.mp4|thumbnail\.webp|project\.zip)$/;
+const managed = /^assets\/[a-f0-9]{64}\/(?:film\.mp4|preview\.mp4|thumbnail\.webp|project\.zip|still\.webp|captions\.en\.vtt)$/;
 const local = resolve(import.meta.dir, "../.media");
 const stateFile = resolve(local, "prune.json");
 type Observation = { since: number; modified: number };
@@ -17,6 +18,7 @@ type Item = { key: string; size: string; modified: string };
 type Page = { items: Item[]; paginationToken?: string };
 type Pins = Map<string, ReturnType<typeof filmAsset>>;
 type Request = (url: string, init: RequestInit) => Promise<Response>;
+type Snapshots = string | string[] | undefined;
 
 // Serialize mutations on the publisher, including the final manifest switch.
 export async function exclusive(run: () => Promise<void>) {
@@ -87,18 +89,43 @@ export function inventory(page: (token?: string) => Page = token =>
   return files;
 }
 
-// The checkout can be ahead of production. A local snapshot never replaces the live read.
-export async function productionKeys(request: Request = fetch) {
-  const url = standalone("/registry/v1/index.json");
+async function production(path: string, request: Request) {
+  const url = standalone(path);
   const response = await request(url, {
     cache: "no-store", headers: { "Cache-Control": "no-cache" },
     redirect: "error", signal: AbortSignal.timeout(15_000),
   });
-  assert.equal(response.status, 200, `Production registry at ${url} returned ${response.status}`);
-  return registryKeys(await response.json());
+  assert.equal(response.status, 200, `Production manifest at ${url} returned ${response.status}`);
+  return response.json();
 }
 
-export function protectedAssets(current: string, deployed: string | undefined,
+export async function productionKeys(request: Request = fetch) {
+  return registryKeys(await production("/registry/v1/index.json", request));
+}
+
+function snapshots(value: Snapshots) {
+  return value === undefined ? [] : Array.isArray(value) ? value : [value];
+}
+
+// A checkout can be ahead of production. No snapshot may replace either live manifest.
+export async function readPins(manifest: string, deployed: Snapshots, request: Request = fetch) {
+  const [index, art] = await Promise.all([
+    production("/registry/v1/index.json", request).then(parseLocalCatalog),
+    production("/artwork.json", request).then(parseArtwork),
+  ]);
+  checkDeployment(index, art);
+  const live = registryKeys(index);
+  const artwork = artworkKeys(art);
+  assert(live.size && artwork.size, "Missing production registry or artwork");
+  const pending = pendingKeys();
+  const localArtwork = pendingArtworkKeys();
+  assert(pending.size && localArtwork.size, "Missing local registry or artwork");
+  const extra = snapshots(deployed).map(path => readFileSync(path, "utf8"));
+  return protectedAssets(readFileSync(manifest, "utf8"), extra,
+    new Set([...live, ...artwork]), new Set([...pending, ...localArtwork]));
+}
+
+export function protectedAssets(current: string, deployed: Snapshots,
   live: Set<string>, pending: Set<string>, required = Object.keys(films)) {
   assert(live.size, "Empty production registry");
   const keys = new Set([...live, ...pending]);
@@ -115,10 +142,15 @@ export function protectedAssets(current: string, deployed: string | undefined,
     }
   }
   addReleases(JSON.parse(current), required);
-  if (deployed !== undefined) {
-    const extra = JSON.parse(deployed);
-    if (Object.keys(extra).every(slug => slug.startsWith("film-"))) addReleases(extra, []);
-    else for (const key of registryKeys(extra)) keys.add(key);
+  for (const raw of snapshots(deployed)) {
+    const extra = JSON.parse(raw);
+    if (Object.keys(extra).every(slug => slug.startsWith("film-"))) {
+      addReleases(extra, []);
+      continue;
+    }
+    const extraKeys = Object.hasOwn(extra, "schemaVersion") ? registryKeys(extra) : artworkKeys(extra);
+    assert(extraKeys.size, "Empty deployment snapshot");
+    for (const key of extraKeys) keys.add(key);
   }
   return { keys, videos };
 }
@@ -150,16 +182,14 @@ function remove(key: string) {
   console.log(`Deleted ${key}`);
 }
 
-export async function prune(manifest: string, deployed: string | undefined, apply: boolean) {
-  const readPins = async () => {
-    const live = await productionKeys();
-    const pins = protectedAssets(readFileSync(manifest, "utf8"),
-      deployed ? readFileSync(deployed, "utf8") : undefined, live, pendingKeys());
+export async function prune(manifest: string, deployed: Snapshots, apply: boolean) {
+  const scan = async () => {
+    const pins = await readPins(manifest, deployed);
     // Persist re-use even if another object fails verification or deletion later.
     if (apply) clearTimers(pins.keys);
     return pins;
   };
-  const pins = await readPins();
+  const pins = await scan();
   const files = inventory();
   const previous = state();
   const { pending, eligible } = plan(files, pins.keys, previous, Date.now());
@@ -177,7 +207,7 @@ export async function prune(manifest: string, deployed: string | undefined, appl
     const fresh = inventory();
     assert.deepEqual(fresh, files, "Inventory changed. Run prune again.");
   }
-  const recheck = async () => assert.deepEqual(await readPins(), pins, "Release references changed. Run prune again.");
+  const recheck = async () => assert.deepEqual(await scan(), pins, "Release references changed. Run prune again.");
   for (const { key } of eligible) {
     await recheck();
     remove(key);

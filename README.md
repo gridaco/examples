@@ -17,7 +17,7 @@ To explore one technique at a time, see the [Nothing films](https://github.com/g
 | Path | Purpose |
 | --- | --- |
 | `<type>-<name>/` | Standalone examples named in lowercase kebab-case |
-| [www/](www/README.md) | Static gallery, project downloads, agent guide and public registry files |
+| [www/](www/README.md) | Static gallery, agent guide and JSON pins for Tigris downloads and media |
 | [registry/](registry/README.md) | Catalog validation, publishing and cleanup |
 | [registry/film/](registry/film/README.md) | Film packaging, encoding, stills and media checks |
 

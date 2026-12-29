@@ -37,11 +37,11 @@ Preparation writes `.media/film-tom-tom/film.mp4` and a local receipt. It reuses
 
 ```sh
 bun run registry gallery film-tom-tom /path/to/master.mp4
-bun run registry gallery film-tom-tom /path/to/master.mp4 --apply
-bun run registry check-gallery
 ```
 
-The first command writes stills and a preview under `.media/film-tom-tom/`. The second regenerates and replaces just that film’s selected files under `www/public/` after validating the set. Review the diff and remove obsolete stills when changing frame selections. Gallery assets ship with the website. A delivery-only re-encode can reuse the existing artwork.
+This writes validated WebP frames and the silent clip to the ignored `.media/film-tom-tom/gallery/` folder. Review them locally. [Publishing the project](../README.md#publish-installable-projects) uploads these files to Tigris. Each cover and preview is pinned in the catalog. Detail stills and the optional browser WebVTT track are pinned in [artwork.json](../../www/public/artwork.json). The browser track is generated from the selected Git revision’s SRT. Keep generated media out of `www/`.
+
+A clean checkout can reuse the deployed pins when the film digest and selected frames are unchanged. Run `gallery` again for a new cut. Run `bun run registry check-gallery` after publication to validate both pin files offline.
 
 ## Publish to Tigris
 
@@ -53,7 +53,7 @@ bun run check:registry
 bun run check:registry --full
 ```
 
-Pass multiple prepared slugs before the final `--apply` to publish a batch. Run one publisher at a time. The command checks every candidate before uploading. Only a public 404 triggers an upload. Each full film pin contains `videoSha256` and `bytes`. The publisher serves one MP4 at `assets/<hash>/film.mp4` with a one-year immutable cache policy. The [website](../../www/README.md#browser-captions) owns any optional browser caption files. Existing objects are verified and reused.
+Pass multiple prepared slugs before the final `--apply` to publish a batch. Run one publisher at a time. The command checks every candidate before uploading. Only a public 404 triggers an upload. Each full film pin contains `videoSha256` and `bytes`. The publisher serves one MP4 at `assets/<hash>/film.mp4` with a one-year immutable cache policy. The [website](../../www/README.md#browser-captions) references a separate browser caption track on Tigris when needed. Existing objects are verified and reused.
 
 The publisher checks the public size, caching, MIME type, CORS and an HTTP 206 range response. It streams each object through SHA-256 before updating all requested entries in [releases.json](releases.json) together. If verification fails, the current releases stay in place. Retry the command to reuse any completed uploads. The standalone `check:registry` checks public headers and ranges for all catalog artifacts and pending films. Add `--full` for checksums.
 

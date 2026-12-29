@@ -1,7 +1,6 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { join } from "node:path";
 import { site } from "../www/site.config";
 
 export const bucket = "grida-examples";
@@ -11,6 +10,8 @@ export const formats = {
   "thumbnail.webp": "image/webp",
   "preview.mp4": "video/mp4",
   "film.mp4": "video/mp4",
+  "still.webp": "image/webp",
+  "captions.en.vtt": "text/vtt",
 } as const;
 export type Filename = keyof typeof formats;
 export type Asset = ReturnType<typeof asset>;
@@ -30,9 +31,9 @@ export function filmAsset({ videoSha256, bytes }: Release) {
   return asset("film.mp4", videoSha256, bytes);
 }
 
-function put(file: Asset, dir: string) {
+function put(file: Asset, source: string) {
   execFileSync("tigris", [
-    "objects", "put", bucket, file.key, join(dir, file.name),
+    "objects", "put", bucket, file.key, source,
     "--access", "public", "--content-type", file.mime, "--cache-control", cache, "--json",
   ], { stdio: "inherit" });
 }
@@ -68,6 +69,6 @@ export async function verify(file: Asset, full: boolean, upload?: () => void, re
   console.log(`Verified ${url} (${size} bytes${full ? ", SHA-256 matched" : ""})`);
 }
 
-export async function publishAsset(dir: string, file: Asset) {
-  await verify(file, true, () => put(file, dir));
+export async function publishAsset(source: string, file: Asset) {
+  await verify(file, true, () => put(file, source));
 }

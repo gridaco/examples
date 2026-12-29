@@ -1,7 +1,8 @@
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { parse } from "yaml";
-import { site } from "../../site.config";
+import type { FilmArtwork } from "../../../registry/artwork";
+import artwork from "../../public/artwork.json";
 import { films as sources, type Slug } from "../../../registry/film/config";
 import catalog from "../../public/registry/v1/index.json";
 
@@ -14,7 +15,6 @@ interface Selection {
   slug: Slug;
   title?: string;
   category: string;
-  captions?: string; // Optional English WebVTT filename in public/captions.
   guide: string;
   technique: string;
   experiment: string;
@@ -22,9 +22,11 @@ interface Selection {
 
 function selectFilm(selection: Selection) {
   const { slug, guide } = selection;
-  const { name: stills, shots, fps, frames, silent, cover } = sources[slug];
+  const { shots, fps, frames, silent, cover } = sources[slug];
   const release = catalog.examples.find(entry => entry.id === slug);
-  if (!release) throw new Error(`Registry entry missing for ${slug}`);
+  if (!release?.preview) throw new Error(`Registry entry or preview missing for ${slug}`);
+  const pins: FilmArtwork = artwork.films[slug];
+  if (pins.videoSha256 !== release.film.video.sha256) throw new Error(`Artwork mismatch for ${slug}`);
   const { repository, revision, path } = release.source;
   const readme = readFileSync(resolve(root, slug, "README.md"), "utf8");
   const frontMatter = /^---\r?\n([\s\S]+?)\r?\n---\r?\n/.exec(readme);
@@ -37,7 +39,10 @@ function selectFilm(selection: Selection) {
 
   const source = `${repository}/tree/${revision}/${path}`;
   const images = shots.map(([frame, alt]) => ({
-    frame, alt, src: `${site.basePath}/stills/${stills}-${frame}.webp`,
+    frame, alt,
+    src: frame === cover
+      ? new URL(release.thumbnail.url, catalog.assetBase).href
+      : new URL(pins.stills[frame].url, artwork.assetBase).href,
   }));
   const poster = images.find((shot) => shot.frame === cover);
   if (!poster) throw new Error(`Missing cover frame for ${slug}`);
@@ -52,8 +57,8 @@ function selectFilm(selection: Selection) {
       ? (release.project.bytes / 1_000_000).toFixed(1) + " MB"
       : Math.ceil(release.project.bytes / 1000) + " KB",
     entrypoint: release.entrypoint,
-    captions: selection.captions ? `${site.basePath}/captions/${selection.captions}` : undefined,
-    preview: `${site.basePath}/previews/${stills}.mp4`,
+    captions: pins.captions ? new URL(pins.captions.url, artwork.assetBase).href : undefined,
+    preview: new URL(release.preview.url, catalog.assetBase).href,
     title: selection.title ?? (data.name as string),
     name: data.name as string,
     tags: data.tags as string[],
@@ -79,7 +84,6 @@ export const films = [
     slug: "film-stellar-parallax",
     title: "Stellar Parallax",
     category: "Animated short",
-    captions: "passenger-04c.en.vtt",
     guide: "from-source",
     technique: "In the Passenger 04C cut, a wink turns the distance between two eyes into a ruler. The glint in the open eye peaks at frame 345, the same instant as frame 39 in the standalone wink.",
     experiment: "Open the two alternate endings in film/coffee-before and film/window-seat. Compare how long you can follow Vega when the edit moves the coffee close-up or leaves it out.",

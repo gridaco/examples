@@ -1,5 +1,9 @@
 import { expect, test } from "bun:test";
-import { inventory, plan, productionKeys, protectedAssets } from "./prune";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { artworkKeys, pendingArtworkKeys } from "./artwork";
+import { catalogFile, pendingKeys } from "./catalog";
+import { inventory, plan, productionKeys, protectedAssets, readPins } from "./prune";
 
 const day = 86_400_000;
 const now = Date.UTC(2026, 4, 20);
@@ -15,6 +19,10 @@ const localPins = (raw: string, extra?: string, required = ["film-one"]) =>
 const pins = localPins(current);
 const old = item("b");
 const files = inventory(() => ({ items: [item("a"), old] }));
+const manifest = resolve(import.meta.dir, "film/releases.json");
+const catalog = readFileSync(catalogFile, "utf8");
+const artwork = readFileSync(resolve(import.meta.dir, "../www/public/artwork.json"), "utf8");
+const artworkUrl = "https://grida-examples.vercel.app/examples/artwork.json";
 
 test("an old upload gets seven full days from its first unreferenced observation", () => {
   const first = plan(files, pins, {}, now);
@@ -58,7 +66,7 @@ test("follow Tigris pages and consider only canonical release objects", () => {
   const unrelated = [
     "notes.txt", "assets/other/film.mp4", old.key + ".tmp",
     old.key.replace("assets/", "uploads/"), old.key.replace("film.mp4", "unrelated.zip"),
-    old.key.replace("film.mp4", "captions.en.vtt"),
+    old.key.replace("film.mp4", "captions.fr.vtt"), old.key.replace("film.mp4", "other.webp"),
   ].map(key => ({ ...old, key }));
   const scanned = inventory(token => token === "more"
     ? { items: [old] }
@@ -81,19 +89,55 @@ test("stop on missing current files, incomplete or invalid release manifests", (
 });
 
 test("production and pending release assets share the seven-day grace period and reset on reuse", () => {
-  const [archive, thumbnail, preview] = ["project.zip", "thumbnail.webp", "preview.mp4"].map(name =>
-    ({ ...old, key: old.key.replace("film.mp4", name) }));
-  const all = inventory(() => ({ items: [item("a"), old, archive, thumbnail, preview] }));
+  const assets = ["project.zip", "thumbnail.webp", "preview.mp4", "still.webp", "captions.en.vtt"]
+    .map(name => ({ ...old, key: old.key.replace("film.mp4", name) }));
+  const [archive, thumbnail, preview, still, captions] = assets;
+  const all = inventory(() => ({ items: [item("a"), old, ...assets] }));
   const first = plan(all, pins, {}, now);
-  expect(plan(all, pins, first.pending, now + 7 * day).eligible).toEqual([old, archive, thumbnail, preview]);
+  expect(plan(all, pins, first.pending, now + 7 * day).eligible).toEqual([old, ...assets]);
 
-  const { keys } = protectedAssets(current, undefined, new Set([archive.key, thumbnail.key]),
-    new Set([preview.key, thumbnail.key]), ["film-one"]);
+  const { keys } = protectedAssets(current, undefined, new Set([archive.key, thumbnail.key, still.key]),
+    new Set([preview.key, thumbnail.key, captions.key]), ["film-one"]);
   expect(() => plan(files, keys, first.pending, now)).toThrow(/Missing live asset/);
   const used = plan(all, keys, first.pending, now + 8 * day);
   expect(used).toEqual({ eligible: [old], pending: {} });
   const again = plan(all, pins, used.pending, now + 9 * day);
-  expect(again.pending[archive.key].since).toBe(now + 9 * day);
+  for (const asset of assets) expect(again.pending[asset.key].since).toBe(now + 9 * day);
+});
+
+test("both deployments protect their artwork even when the same film has different stills", async () => {
+  const local = pendingArtworkKeys();
+  const still = [...local].find(key => key.endsWith("/still.webp"))!;
+  const liveArtwork = artwork.replaceAll(still.split("/")[1], "0".repeat(64));
+  const live = artworkKeys(JSON.parse(liveArtwork));
+  expect(live.has(still)).toBe(false);
+  const { keys } = await readPins(manifest, undefined, async (url, init) => {
+    expect(init.redirect).toBe("error");
+    expect(init.cache).toBe("no-store");
+    return new Response(url === artworkUrl ? liveArtwork : catalog);
+  });
+  for (const key of [...pendingKeys(), ...local, ...live]) expect(keys.has(key)).toBe(true);
+});
+
+test("extra rollback snapshots can include a catalog, artwork and legacy film releases", () => {
+  const legacy = JSON.stringify({ "film-one": release("b") });
+  const keys = localPins(current, catalog);
+  const snapshots = protectedAssets(current, [catalog, artwork, legacy], pins, new Set(), ["film-one"]);
+  expect(snapshots.keys).toEqual(new Set([...keys, ...pendingArtworkKeys(), old.key]));
+  expect(() => localPins(current, '{"version":1,"films":{}}')).toThrow();
+});
+
+test("a valid catalog and extra snapshot cannot substitute for missing or invalid live artwork", async () => {
+  for (const response of [
+    new Response(null, { status: 404 }),
+    new Response("<html>Fallback</html>"),
+    new Response(catalog),
+    new Response(artwork.replace(/"videoSha256": "[a-f0-9]{64}"/, '"videoSha256": "' + "f".repeat(64) + '"')),
+    Response.json({ version: 1, assetBase: "https://examples.grida.co/", films: {} }),
+  ]) {
+    await expect(readPins(manifest, catalogFile, async url =>
+      url === artworkUrl ? response : new Response(catalog))).rejects.toThrow();
+  }
 });
 
 test("missing or malformed production registry blocks even a complete local release", async () => {

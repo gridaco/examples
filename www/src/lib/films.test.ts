@@ -1,8 +1,11 @@
 import { test, expect } from "bun:test";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { cards, films } from "./films";
 import { site } from "../../site.config";
+import catalog from "../../public/registry/v1/index.json";
+import artwork from "../../public/artwork.json";
+import type { FilmArtwork } from "../../../registry/artwork";
 import releases from "../../../registry/film/releases.json";
 
 const www = resolve(import.meta.dir, "../..");
@@ -32,26 +35,27 @@ test("full films have immutable URLs and stay off the gallery", () => {
   }
 });
 
-test("Stellar Parallax serves its English cues from the website", () => {
+test("Stellar Parallax uses the pinned English track outside the install catalog", () => {
   const film = films.find(({ slug }) => slug === "film-stellar-parallax")!;
-  expect(film.captions).toBe(site.basePath + "/captions/passenger-04c.en.vtt");
-  const text = readFileSync(resolve(www, "public" + film.captions!.slice(site.basePath.length)), "utf8");
-  expect(text.startsWith("WEBVTT")).toBe(true);
-  expect(text.match(/ --> /g)).toHaveLength(50);
+  expect(film.captions).toBe(new URL(artwork.films["film-stellar-parallax"].captions.url, site.media).href);
+  expect(film.captions).toMatch(/\/assets\/[a-f0-9]{64}\/captions\.en\.vtt$/);
+  expect(films.filter(film => film.captions)).toHaveLength(1);
 });
 
 for (const film of films) {
   test(`${film.title} has complete stills in frame order`, () => {
     expect(film.images).toContain(film.poster);
-    expect(film.preview.startsWith(site.basePath + "/previews/")).toBe(true);
-    expect(existsSync(resolve(www, "public" + film.preview.slice(site.basePath.length)))).toBe(true);
+    const entry = catalog.examples.find(item => item.id === film.slug)!;
+    const pins: FilmArtwork = artwork.films[film.slug];
+    expect(film.preview).toBe(new URL(entry.preview.url, site.media).href);
+    expect(film.poster.src).toBe(new URL(entry.thumbnail.url, site.media).href);
     let last = -1;
     for (const { src, frame, alt } of film.images) {
       expect(frame).toBeGreaterThan(last);
       expect(frame).toBeLessThan(film.frames);
       expect(alt.trim()).not.toBe("");
-      expect(src.startsWith(site.basePath + "/stills/")).toBe(true);
-      expect(existsSync(resolve(www, "public" + src.slice(site.basePath.length)))).toBe(true);
+      const pin = frame === film.poster.frame ? entry.thumbnail : pins.stills[frame];
+      expect(src).toBe(new URL(pin.url, site.media).href);
       last = frame;
     }
   });

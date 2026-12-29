@@ -11,7 +11,7 @@ bun --no-env-file install --frozen-lockfile
 bun --no-env-file run dev:www
 ```
 
-Open <http://127.0.0.1:3102/examples>. The website uses the top-level README files and local stills. Development and production builds need no GPU, Nothing installation or storage credentials.
+Open <http://127.0.0.1:3102/examples>. The website reads README metadata and committed JSON pins. Browsers load media from Tigris. The static build runs offline. Development and production builds need no GPU, Nothing installation or storage credentials.
 
 ## Check and preview
 
@@ -26,9 +26,11 @@ The build checks the exported pages, including the full player, caption links, c
 
 ## Content
 
-[The film selection](src/lib/films.ts) controls which projects appear and in what order. It reads each example’s name, slug and description from README front matter. Choose a cover and ordered stills in the film configuration. The registry pins the source revision. The website selection links to the relevant section of its build guide. The [film configuration](../registry/film/config.ts) supplies frame numbers, shot descriptions, entry points and preview ranges. The export check compares the registry with [published films](../registry/film/releases.json) and local artwork. New folders stay unpublished until selected.
+[The film selection](src/lib/films.ts) controls which projects appear and in what order. It reads each example’s name, slug and description from README front matter. Choose a cover and ordered stills in the film configuration. The registry pins the source revision. The website selection links to the relevant section of its build guide. The [film configuration](../registry/film/config.ts) supplies frame numbers, shot descriptions, entry points and preview ranges. The export check compares the registry with [published films](../registry/film/releases.json) and the [website artwork pins](public/artwork.json). New folders stay unpublished until selected.
 
-The checked-in WebP stills are 1440 × 810 previews. Filenames end in the zero-based frame number. Tom Tom and Passenger 04C use existing local review exports of the projects. Grida Logo Motion uses strict frame renders from the published Nothing 0.9.10 runtime. The silent, 960 × 540 H.264 excerpts in `public/previews/` use Tom Tom frames 57–153, Passenger 04C frames 306–391 and the 95 frames of Logo Motion. The gallery loads one on mouse hover or keyboard focus unless reduced motion is enabled.
+The static export contains no example media. All images, movies, previews, ZIPs and browser captions use direct content-addressed URLs on `examples.grida.co`. The [catalog](public/registry/v1/index.json) pins the thumbnail, preview, film and project for each entry. The website-only [artwork manifest](public/artwork.json) pins the other WebP frames by zero-based frame number and any English WebVTT track. The publisher and pruning tool read both manifests. No browser fetch of the manifests is required to render a page.
+
+The WebP images are 1440 × 810. The silent 960 × 540 H.264 clips use Tom Tom frames 57–153, Passenger 04C frames 306–391 and the 95 frames of Logo Motion. The gallery plays a preview on mouse hover or keyboard focus unless reduced motion is enabled.
 
 The [Grida mark](public/brand/LICENSE.txt) uses the same 20px size and container as FX and links to Grida home. Header and footer links use absolute destinations outside the site. Only internal navigation uses Next.js routing.
 
@@ -40,13 +42,7 @@ The initial releases use the picture from the Tom Tom and Passenger 04C review e
 
 ### Browser captions
 
-The website ships [Stellar Parallax’s English captions](public/captions/passenger-04c.en.vtt) for browsers that cannot read the MP4 subtitle track. This is an optional static asset selected in [films.ts](src/lib/films.ts). The Tigris release carries its subtitle track inside the MP4.
-
-When the cut or subtitles change, regenerate the browser track from the [source SRT](../film-stellar-parallax/passenger-04/English.srt) from the repository root and review the diff with the film.
-
-```sh
-ffmpeg -y -i film-stellar-parallax/passenger-04/English.srt -map 0:s:0 -f webvtt www/public/captions/passenger-04c.en.vtt
-```
+Stellar Parallax carries embedded English subtitles in its MP4. For browsers that cannot read the embedded track, the publisher converts the [source SRT](../film-stellar-parallax/passenger-04/English.srt) at the selected commit to WebVTT and publishes it to Tigris. The player uses anonymous CORS to load the track. The install catalog stays independent of this browser-specific file.
 
 ### Update a film
 

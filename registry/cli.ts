@@ -8,6 +8,7 @@ import { checkPrepared, output, prepare } from "./film/prepare";
 import { clearTimers, exclusive, prune } from "./prune";
 import { publishRegistry } from "./publish";
 import { catalogFile, entryAssets, parseLocalCatalog } from "./catalog";
+import { checkOrder, orderExamples } from "./order";
 import { artworkAssets, artworkFile, checkGalleryPins, parseArtwork } from "./artwork";
 
 const manifest = resolve(import.meta.dir, "film/releases.json");
@@ -17,6 +18,7 @@ bun run registry publish-video <slug>... [--apply]
 bun run registry publish <revision> <staging-directory> [slug...] [--apply]
 bun run registry prune [--deployed <releases.json|index.json|artwork.json>]... [--apply]
 bun run registry check [--full]
+bun run registry order
 bun run registry check-gallery`;
 
 function film(value: string): Slug {
@@ -60,14 +62,29 @@ async function publishVideo(slugs: Slug[], apply: boolean) {
 
 async function main([command, ...args]: string[]) {
   if (!command || command === "--help") return console.log(usage);
+  if (command === "order" && !args.length) {
+    return exclusive(async () => {
+      const before = readFileSync(catalogFile, "utf8");
+      const catalog = parseLocalCatalog(JSON.parse(before));
+      catalog.examples = orderExamples(catalog.examples);
+      const after = JSON.stringify(catalog, null, 2) + "\n";
+      if (after === before) return;
+      const tmp = catalogFile + "." + process.pid + ".tmp";
+      writeFileSync(tmp, after, { flag: "wx" });
+      renameSync(tmp, catalogFile);
+      console.log("Updated registry catalog order");
+    });
+  }
   if (command === "check-gallery" && !args.length) {
     const catalog = parseLocalCatalog(JSON.parse(readFileSync(catalogFile, "utf8")));
+    checkOrder(catalog.examples);
     checkGalleryPins(catalog, parseArtwork(JSON.parse(readFileSync(artworkFile, "utf8"))));
     return console.log("Verified gallery pins");
   }
   if (command === "check" && (!args.length || args.join(" ") === "--full")) {
     const releases: Record<string, Release> = JSON.parse(readFileSync(manifest, "utf8"));
     const catalog = parseLocalCatalog(JSON.parse(readFileSync(catalogFile, "utf8")));
+    checkOrder(catalog.examples);
     const artwork = parseArtwork(JSON.parse(readFileSync(artworkFile, "utf8")));
     const files = [...Object.values(releases).map(filmAsset), ...catalog.examples.flatMap(entryAssets),
       ...Object.values(artwork.films).flatMap(artworkAssets)];

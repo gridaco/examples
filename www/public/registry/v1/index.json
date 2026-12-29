@@ -3,6 +3,57 @@
   "assetBase": "https://examples.grida.co/",
   "examples": [
     {
+      "id": "film-stellar-parallax",
+      "type": "film",
+      "name": "How Do We Know How Far Away a Star Is?",
+      "description": "A passenger on a night train discovers how astronomers measure the distance to Vega.",
+      "tags": [
+        "astronomy",
+        "parallax",
+        "illustration"
+      ],
+      "source": {
+        "repository": "https://github.com/gridaco/examples",
+        "revision": "403e0fa05eaeee5528f4c625ee1185f7253978e3",
+        "path": "film-stellar-parallax/passenger-04"
+      },
+      "entrypoint": "film/composition.timeline",
+      "runtime": {
+        "name": "nothing",
+        "testedVersion": "0.9.10"
+      },
+      "project": {
+        "url": "assets/1773ac0a773d00c8e44e9e6cf46a82aa41ff54bd5cc35479569f21aeb7f20dca/project.zip",
+        "sha256": "1773ac0a773d00c8e44e9e6cf46a82aa41ff54bd5cc35479569f21aeb7f20dca",
+        "bytes": 96623878,
+        "contentType": "application/zip"
+      },
+      "thumbnail": {
+        "url": "assets/50dddfcc08195bf4f6a08d65019eafeeada88ba4dc2f843e3888bd05800718a7/thumbnail.webp",
+        "sha256": "50dddfcc08195bf4f6a08d65019eafeeada88ba4dc2f843e3888bd05800718a7",
+        "bytes": 87492,
+        "contentType": "image/webp"
+      },
+      "preview": {
+        "url": "assets/3db62b0372ea5473fcdf132f7b15460f3c43dd33fce70bbde4d238ea5ad33e13/preview.mp4",
+        "sha256": "3db62b0372ea5473fcdf132f7b15460f3c43dd33fce70bbde4d238ea5ad33e13",
+        "bytes": 275765,
+        "contentType": "video/mp4"
+      },
+      "film": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "frames": 4111,
+        "video": {
+          "url": "assets/a3dce34bc415a70a5a71aee130e10173d7db0323f844a7314fea0a313d1dc43f/film.mp4",
+          "sha256": "a3dce34bc415a70a5a71aee130e10173d7db0323f844a7314fea0a313d1dc43f",
+          "bytes": 51351552,
+          "contentType": "video/mp4"
+        }
+      }
+    },
+    {
       "id": "film-tom-tom",
       "type": "film",
       "name": "Tom Tom",
@@ -50,57 +101,6 @@
           "url": "assets/d9e0f7b86e234bfa85770a0ebb83444af2d68a0e1b6466372b9807559f6aefc6/film.mp4",
           "sha256": "d9e0f7b86e234bfa85770a0ebb83444af2d68a0e1b6466372b9807559f6aefc6",
           "bytes": 29933283,
-          "contentType": "video/mp4"
-        }
-      }
-    },
-    {
-      "id": "film-stellar-parallax",
-      "type": "film",
-      "name": "How Do We Know How Far Away a Star Is?",
-      "description": "A passenger on a night train discovers how astronomers measure the distance to Vega.",
-      "tags": [
-        "astronomy",
-        "parallax",
-        "illustration"
-      ],
-      "source": {
-        "repository": "https://github.com/gridaco/examples",
-        "revision": "403e0fa05eaeee5528f4c625ee1185f7253978e3",
-        "path": "film-stellar-parallax/passenger-04"
-      },
-      "entrypoint": "film/composition.timeline",
-      "runtime": {
-        "name": "nothing",
-        "testedVersion": "0.9.10"
-      },
-      "project": {
-        "url": "assets/1773ac0a773d00c8e44e9e6cf46a82aa41ff54bd5cc35479569f21aeb7f20dca/project.zip",
-        "sha256": "1773ac0a773d00c8e44e9e6cf46a82aa41ff54bd5cc35479569f21aeb7f20dca",
-        "bytes": 96623878,
-        "contentType": "application/zip"
-      },
-      "thumbnail": {
-        "url": "assets/50dddfcc08195bf4f6a08d65019eafeeada88ba4dc2f843e3888bd05800718a7/thumbnail.webp",
-        "sha256": "50dddfcc08195bf4f6a08d65019eafeeada88ba4dc2f843e3888bd05800718a7",
-        "bytes": 87492,
-        "contentType": "image/webp"
-      },
-      "preview": {
-        "url": "assets/3db62b0372ea5473fcdf132f7b15460f3c43dd33fce70bbde4d238ea5ad33e13/preview.mp4",
-        "sha256": "3db62b0372ea5473fcdf132f7b15460f3c43dd33fce70bbde4d238ea5ad33e13",
-        "bytes": 275765,
-        "contentType": "video/mp4"
-      },
-      "film": {
-        "width": 1920,
-        "height": 1080,
-        "fps": 24,
-        "frames": 4111,
-        "video": {
-          "url": "assets/a3dce34bc415a70a5a71aee130e10173d7db0323f844a7314fea0a313d1dc43f/film.mp4",
-          "sha256": "a3dce34bc415a70a5a71aee130e10173d7db0323f844a7314fea0a313d1dc43f",
-          "bytes": 51351552,
           "contentType": "video/mp4"
         }
       }

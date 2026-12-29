@@ -2,11 +2,17 @@
 
 The [gallery](https://grida.co/examples) serves the [catalog](https://grida.co/examples/registry/v1/index.json), [JSON Schema](https://grida.co/examples/registry/v1/schema.json) and [consumer guide](https://grida.co/examples/llms.txt). The registry publisher builds the downloadable projects and uploads immutable artifacts to `examples.grida.co`. The website, CLI and Desktop can use the same catalog. The website also pins detail stills and browser captions in [artwork.json](../www/public/artwork.json). The gallery reuses the catalog thumbnail and hover clip.
 
+## Gallery order
+
+Edit [order.yml](order.yml) to put published example IDs first in the order shown. Remaining entries follow alphabetically by catalog name, with the ID breaking ties. Use `[]` for a fully alphabetical gallery. Duplicate or unknown IDs fail validation. Removing a line keeps that project published.
+
+Run `bun run sync:gallery` from the repository root and commit the YAML, [catalog](../www/public/registry/v1/index.json) and [README](../README.md) together. This runs offline and reuses every asset and release pin. The website and README both follow the catalog array. Publishing also applies this order to the complete catalog, including when updating a single project.
+
 ## Release workflow
 
 1. Select the project and cut in [film/config.ts](film/config.ts). Follow the [Film delivery guide](film/README.md) to prepare and publish the 1080p video and generate the stills and hover clip.
 2. Build a clean project and run the registry publisher below. Check the ZIP before using `--apply`.
-3. Run `bun run verify` and `bun run check:registry --full`. Commit the release pins, catalog and artwork manifest together. Deploy the website and compare the live catalog to the committed file.
+3. Run `bun run readme`, `bun run verify` and `bun run check:registry --full`. Commit the updated README with the release pins, catalog and artwork manifest. Deploy the website and compare the live catalog to the committed file.
 4. Run [cleanup](#prune-unused-artifacts) separately on a persistent publisher.
 
 Use Bun 1.4.0 with `bun --no-env-file install --frozen-lockfile` at the repository root. Run `bun run registry --help` to list commands. Keep the ignored `.media/` directory between releases for prepared files, receipts and cleanup state. Keep your original master outside each project's prepared output folder.
@@ -37,6 +43,7 @@ The publisher takes checked-in sources and licenses directly from the given comm
 
 ```sh
 bun run registry publish "$rev" "$stage" --apply
+bun run readme
 bun run check:registry --full
 bun run verify
 ```

@@ -10,6 +10,7 @@ import { checkGallery } from "./film/gallery";
 import { output, sha256 } from "./film/prepare";
 import { clearTimers } from "./prune";
 import { artifact, catalogFile, entryAssets, parseLocalCatalog, type Entry } from "./catalog";
+import { orderExamples } from "./order";
 import { artworkAssets, artworkFile, checkGalleryPins, parseArtwork, type Artwork, type FilmArtwork } from "./artwork";
 
 const root = resolve(import.meta.dir, "..");
@@ -115,6 +116,7 @@ export async function publishRegistry(ref: string, stage: string, slugs: Slug[],
     artwork.films[slug] = item.artwork;
   }
   const catalog = parseLocalCatalog({ schemaVersion: 1, assetBase: site.media + "/", examples });
+  catalog.examples = orderExamples(catalog.examples);
   checkGalleryPins(catalog, parseArtwork(artwork));
   const files = new Map([...examples.flatMap(entryAssets), ...Object.values(artwork.films).flatMap(artworkAssets)]
     .map(file => [file.key, file]));

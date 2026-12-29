@@ -10,9 +10,8 @@ import catalog from "../../public/registry/v1/index.json";
 export const repositoryRoot = existsSync(resolve(process.cwd(), "registry/film/releases.json"))
   ? process.cwd() : resolve(process.cwd(), "..");
 
-// Editorial selection for the website. Adding a work-in-progress folder never lists it.
-interface Selection {
-  slug: Slug;
+// The catalog controls membership and order. Website copy is keyed by the registry ID.
+interface FilmCopy {
   title?: string;
   category: string;
   guide: string;
@@ -20,11 +19,12 @@ interface Selection {
   experiment: string;
 }
 
-function selectFilm(selection: Selection) {
-  const { slug, guide } = selection;
+function selectFilm(release: (typeof catalog.examples)[number]) {
+  const slug = release.id as Slug;
+  if (!Object.hasOwn(copy, slug)) throw new Error(`Missing website copy for ${slug}`);
+  const selection = copy[slug];
   const { shots, fps, frames, silent, cover } = sources[slug];
-  const release = catalog.examples.find(entry => entry.id === slug);
-  if (!release?.preview) throw new Error(`Registry entry or preview missing for ${slug}`);
+  if (!release.preview) throw new Error(`Registry preview missing for ${slug}`);
   const pins: FilmArtwork = artwork.films[slug];
   if (pins.videoSha256 !== release.film.video.sha256) throw new Error(`Artwork mismatch for ${slug}`);
   const { repository, revision, path } = release.source;
@@ -68,35 +68,33 @@ function selectFilm(selection: Selection) {
     experiment: selection.experiment,
     frames,
     duration: `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`,
-    instructions: `${source}#${guide}`,
+    instructions: `${source}#${selection.guide}`,
   };
 }
 
-export const films = [
-  selectFilm({
-    slug: "film-tom-tom",
+const copy: Record<Slug, FilmCopy> = {
+  "film-tom-tom": {
     category: "Title sequence",
     guide: "how-to-open-or-run",
     technique: "At the cut from the taxi to the band, the headlamp becomes a drum. Compare frames 411 and 412. Two cameras line up the circles at exactly the same size.",
     experiment: "Change the camera elevation in tools/avenue.py and rebuild the street shot. Watch how the taxi roof widens as the windows get shorter.",
-  }),
-  selectFilm({
-    slug: "film-stellar-parallax",
+  },
+  "film-stellar-parallax": {
     title: "Stellar Parallax",
     category: "Animated short",
     guide: "from-source",
     technique: "In the Passenger 04C cut, a wink turns the distance between two eyes into a ruler. The glint in the open eye peaks at frame 345, the same instant as frame 39 in the standalone wink.",
     experiment: "Open the two alternate endings in film/coffee-before and film/window-seat. Compare how long you can follow Vega when the edit moves the coffee close-up or leaves it out.",
-  }),
-  selectFilm({
-    slug: "film-grida-logo-motion",
+  },
+  "film-grida-logo-motion": {
     category: "Motion graphics",
     guide: "how-to-open-or-run",
     technique: "Three drawing tools trace the Grida symbol. At frame 48 the symbol starts sliding left, and a moving mask reveals the wordmark on the second video track.",
     experiment: "Add “track V2 off” after the composition line in composition.timeline. Scrub frames 48 to 64 to see the slide on its own, then remove the line to restore the lettering.",
-  }),
-];
+  },
+};
 
+export const films = catalog.examples.map(selectFilm);
 export type Film = (typeof films)[number];
 export const cards = films.map(({ slug, title, category, duration, poster, preview }) =>
   ({ slug, title, category, duration, poster, preview }));

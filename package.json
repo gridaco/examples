@@ -8,6 +8,8 @@
     "www"
   ],
   "scripts": {
+    "readme": "bun --no-env-file www/scripts/readme.ts",
+    "sync:gallery": "bun --no-env-file run registry order && bun --no-env-file run readme",
     "dev:www": "bun --no-env-file run --cwd www dev",
     "check:www": "bun --no-env-file run --cwd www check",
     "test:www": "bun --no-env-file run --cwd www test",

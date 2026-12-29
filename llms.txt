@@ -14,3 +14,67 @@ Browse the top-level folders for an example that matches the user's goal. Use th
 - [Nothing](https://github.com/gridaco/nothing): The engine and format specifications behind Film.
 - [Nothing films](https://github.com/gridaco/nothing/tree/main/runtime/examples) and [NCF scenes](https://github.com/gridaco/nothing/tree/main/ncf/examples) demonstrate individual techniques and edits.
 - [dotcanvas](https://grida.co/dotcanvas): Canvas project format and tooling.
+
+## Grida Examples Registry v1
+
+Use this registry to list examples, preview a film or start an editable project. Film is the first supported type. The standalone site is live at [Grida Examples](https://grida-examples.vercel.app/examples). Use the standalone links below until the main Grida app mounts `/examples`.
+
+- [Catalog](https://grida-examples.vercel.app/examples/registry/v1/index.json) is one UTF-8 JSON response for the current releases.
+- [JSON Schema](https://grida-examples.vercel.app/examples/registry/v1/schema.json) defines the v1 wire format using JSON Schema 2020-12.
+- [This guide](https://grida-examples.vercel.app/examples/llms.txt) describes the installation and publication rules.
+
+The planned canonical links are [catalog](https://grida.co/examples/registry/v1/index.json), [schema](https://grida.co/examples/registry/v1/schema.json) and [guide](https://grida.co/examples/llms.txt). The schema identifier stays stable across hosts.
+
+A custom registry supplies its own complete catalog URL. Each catalog declares an independent HTTPS asset base ending in a slash. Resolve every artifact with `new URL(artifact.url, catalog.assetBase)`. Preserve the base path. For example, `https://examples.grida.co/` and `assets/<sha256>/project.zip` give the public download. The website and storage may use different domains.
+
+### Read the catalog
+
+```ts
+type Catalog = {
+  schemaVersion: 1
+  assetBase: string
+  examples: FilmExample[]
+}
+
+type FilmExample = {
+  id: string
+  type: "film"
+  name: string
+  description: string
+  tags: string[]
+  source: { repository: string, revision: string, path: string }
+  entrypoint: string
+  runtime: { name: "nothing", testedVersion: string }
+  project: Artifact
+  thumbnail: Artifact
+  preview?: Artifact
+  film: { width: number, height: number, fps: number, frames: number, video: Artifact }
+}
+
+type Artifact = {
+  url: string
+  sha256: string
+  bytes: number
+  contentType: string
+}
+```
+
+- Match the complete, unique ID, for example `film-tom-tom`. Reject unsupported schema versions, duplicate IDs and malformed entries. Ignore unknown additive fields. A future type needs a compatible reader before it can be installed.
+- `source` gives the Git repository URL, 40-character commit ID and project directory in that commit. Some source trees require a build. The ZIP includes the generated files.
+- `runtime.testedVersion` records a released Nothing version used to check the extracted project. It makes no minimum-version guarantee. See the bundled README for font and platform requirements.
+- Each artifact has a positive byte count and a lowercase 64-digit hex SHA-256 of the exact file. Its path is `assets/<sha256>/<filename>`. Verify that its digest segment equals the declared hash in addition to validating the schema.
+- `project.zip` is the editable project. `thumbnail.webp` is a still. Optional `preview.mp4` is a short silent excerpt. `film.mp4` is the full render. Film width and height are pixels, fps is frames per second and duration in seconds is frames divided by fps. The player may offer captions separately.
+
+### Install a project
+
+1. Use the default catalog or an explicitly trusted custom URL. Use HTTPS for public registries. A loopback HTTP server can serve a local test catalog. Validate the URL and destination origin before each request. Reject credentials, unexpected redirects and paths that escape the declared asset base. Never forward registry credentials to the asset host.
+2. Resolve an ID from one catalog snapshot. Fetch only `project` for installation. Stream into a temporary file and verify the declared size and digest before extraction. A trusted expected digest must match. The digest in an untrusted catalog alone cannot authenticate its author.
+3. Choose a new folder, normally named after the ID. The ZIP root contains the project contents directly. Extract into fresh staging beside the destination. Bound file counts and decompressed sizes. Reject absolute or escaping paths, duplicate or colliding names, symlinks, special files and attempts to overwrite existing files.
+4. Require a regular file at `entrypoint` relative to the extracted root. Open that timeline, even if the project includes other timelines. For `film-stellar-parallax` this selects Passenger 04C at `film/composition.timeline`. The other initial releases open at `composition.timeline`.
+5. Promote only the complete verified directory. On failure, clean up staging and leave existing files untouched. Never execute project scripts or install dependencies during extraction. Report the resulting folder, entry point and ZIP digest.
+
+### Updating releases
+
+The registry lists only the latest release per ID. Revalidate the catalog for a new installation. The ZIP digest identifies a particular download. The source commit describes its provenance. Neither guarantees indefinite access to an old file. On a missing object, refresh the catalog once. Never silently substitute a different digest for an explicit pin.
+
+Publish and verify immutable assets before deploying the updated catalog. Use long-lived caching, public GET and HEAD, cross-origin reads and byte ranges for video. Grida keeps assets referenced by the deployed catalog and pending releases. Unreferenced assets receive a seven-day grace period before cleanup.

@@ -1,0 +1,14 @@
+{
+  "film-tom-tom": {
+    "videoSha256": "d9e0f7b86e234bfa85770a0ebb83444af2d68a0e1b6466372b9807559f6aefc6",
+    "bytes": 29933283
+  },
+  "film-stellar-parallax": {
+    "videoSha256": "a3dce34bc415a70a5a71aee130e10173d7db0323f844a7314fea0a313d1dc43f",
+    "bytes": 51351552
+  },
+  "film-grida-logo-motion": {
+    "videoSha256": "6d9a9a4174688c500339dba8beb2a1b9ec22bc0d9ef7ea681d7e1830d5fa2d00",
+    "bytes": 104021
+  }
+}

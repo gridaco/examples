@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "assetBase": "https://examples.grida.co/",
+  "examples": [
+    {
+      "id": "film-tom-tom",
+      "type": "film",
+      "name": "Tom Tom",
+      "description": "A mouse follows the sound of jazz through New York at night in this cut-paper title sequence.",
+      "tags": [
+        "title-sequence",
+        "night",
+        "character-animation",
+        "typography"
+      ],
+      "source": {
+        "repository": "https://github.com/gridaco/examples",
+        "revision": "403e0fa05eaeee5528f4c625ee1185f7253978e3",
+        "path": "film-tom-tom"
+      },
+      "entrypoint": "composition.timeline",
+      "runtime": {
+        "name": "nothing",
+        "testedVersion": "0.9.10"
+      },
+      "project": {
+        "url": "assets/2de2ef4f2e47d2fb3e5187a9ecb3365aadcdf017cf757f12d239987fa3a96fb2/project.zip",
+        "sha256": "2de2ef4f2e47d2fb3e5187a9ecb3365aadcdf017cf757f12d239987fa3a96fb2",
+        "bytes": 54981255,
+        "contentType": "application/zip"
+      },
+      "thumbnail": {
+        "url": "assets/abfa83543d2d9a2db217810e60c319913449aeaeb795aec3196467fa2ba6bece/thumbnail.webp",
+        "sha256": "abfa83543d2d9a2db217810e60c319913449aeaeb795aec3196467fa2ba6bece",
+        "bytes": 70428,
+        "contentType": "image/webp"
+      },
+      "preview": {
+        "url": "assets/5de964004e81c7e8a547704dd5ce8d7e69b4b308d550ad3c9bf93ffd723daa46/preview.mp4",
+        "sha256": "5de964004e81c7e8a547704dd5ce8d7e69b4b308d550ad3c9bf93ffd723daa46",
+        "bytes": 467541,
+        "contentType": "video/mp4"
+      },
+      "film": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "frames": 1647,
+        "video": {
+          "url": "assets/d9e0f7b86e234bfa85770a0ebb83444af2d68a0e1b6466372b9807559f6aefc6/film.mp4",
+          "sha256": "d9e0f7b86e234bfa85770a0ebb83444af2d68a0e1b6466372b9807559f6aefc6",
+          "bytes": 29933283,
+          "contentType": "video/mp4"
+        }
+      }
+    },
+    {
+      "id": "film-stellar-parallax",
+      "type": "film",
+      "name": "How Do We Know How Far Away a Star Is?",
+      "description": "A passenger on a night train discovers how astronomers measure the distance to Vega.",
+      "tags": [
+        "astronomy",
+        "parallax",
+        "illustration"
+      ],
+      "source": {
+        "repository": "https://github.com/gridaco/examples",
+        "revision": "403e0fa05eaeee5528f4c625ee1185f7253978e3",
+        "path": "film-stellar-parallax/passenger-04"
+      },
+      "entrypoint": "film/composition.timeline",
+      "runtime": {
+        "name": "nothing",
+        "testedVersion": "0.9.10"
+      },
+      "project": {
+        "url": "assets/1773ac0a773d00c8e44e9e6cf46a82aa41ff54bd5cc35479569f21aeb7f20dca/project.zip",
+        "sha256": "1773ac0a773d00c8e44e9e6cf46a82aa41ff54bd5cc35479569f21aeb7f20dca",
+        "bytes": 96623878,
+        "contentType": "application/zip"
+      },
+      "thumbnail": {
+        "url": "assets/50dddfcc08195bf4f6a08d65019eafeeada88ba4dc2f843e3888bd05800718a7/thumbnail.webp",
+        "sha256": "50dddfcc08195bf4f6a08d65019eafeeada88ba4dc2f843e3888bd05800718a7",
+        "bytes": 87492,
+        "contentType": "image/webp"
+      },
+      "preview": {
+        "url": "assets/3db62b0372ea5473fcdf132f7b15460f3c43dd33fce70bbde4d238ea5ad33e13/preview.mp4",
+        "sha256": "3db62b0372ea5473fcdf132f7b15460f3c43dd33fce70bbde4d238ea5ad33e13",
+        "bytes": 275765,
+        "contentType": "video/mp4"
+      },
+      "film": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "frames": 4111,
+        "video": {
+          "url": "assets/a3dce34bc415a70a5a71aee130e10173d7db0323f844a7314fea0a313d1dc43f/film.mp4",
+          "sha256": "a3dce34bc415a70a5a71aee130e10173d7db0323f844a7314fea0a313d1dc43f",
+          "bytes": 51351552,
+          "contentType": "video/mp4"
+        }
+      }
+    },
+    {
+      "id": "film-grida-logo-motion",
+      "type": "film",
+      "name": "Grida Logo Motion",
+      "description": "Three drafting compasses draw the Grida symbol in white ink before the name slides into place.",
+      "tags": [
+        "branding",
+        "typography",
+        "motion"
+      ],
+      "source": {
+        "repository": "https://github.com/gridaco/examples",
+        "revision": "403e0fa05eaeee5528f4c625ee1185f7253978e3",
+        "path": "film-grida-logo-motion"
+      },
+      "entrypoint": "composition.timeline",
+      "runtime": {
+        "name": "nothing",
+        "testedVersion": "0.9.10"
+      },
+      "project": {
+        "url": "assets/4c9a29e4cc40378e0388bbe59f5967e033c0e33f197a08a477b0c68b14779bc3/project.zip",
+        "sha256": "4c9a29e4cc40378e0388bbe59f5967e033c0e33f197a08a477b0c68b14779bc3",
+        "bytes": 40802,
+        "contentType": "application/zip"
+      },
+      "thumbnail": {
+        "url": "assets/19b2cae1de29493df5ad9fa2573d40cfb52c9b2dedd1b05055a5894a310c0a8a/thumbnail.webp",
+        "sha256": "19b2cae1de29493df5ad9fa2573d40cfb52c9b2dedd1b05055a5894a310c0a8a",
+        "bytes": 6866,
+        "contentType": "image/webp"
+      },
+      "preview": {
+        "url": "assets/986c003fe675a4c3df7dc839dd0a586a4998bd55540bbbdada9eb526c0bdaac9/preview.mp4",
+        "sha256": "986c003fe675a4c3df7dc839dd0a586a4998bd55540bbbdada9eb526c0bdaac9",
+        "bytes": 48793,
+        "contentType": "video/mp4"
+      },
+      "film": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "frames": 95,
+        "video": {
+          "url": "assets/6d9a9a4174688c500339dba8beb2a1b9ec22bc0d9ef7ea681d7e1830d5fa2d00/film.mp4",
+          "sha256": "6d9a9a4174688c500339dba8beb2a1b9ec22bc0d9ef7ea681d7e1830d5fa2d00",
+          "bytes": 104021,
+          "contentType": "video/mp4"
+        }
+      }
+    }
+  ]
+}

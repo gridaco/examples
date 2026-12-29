@@ -1,0 +1,75 @@
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import { parseLocalCatalog, artifact } from "../../registry/catalog";
+import { filmAsset } from "../../registry/cdn";
+import releases from "../../registry/film/releases.json";
+import { films as sources } from "../../registry/film/config";
+import { readFileSync } from "node:fs";
+import { canonical, site, standalone } from "../site.config";
+import { films } from "../src/lib/films";
+
+const read = (file: string) => readFileSync("out/" + file, "utf8");
+const home = read("index.html");
+const guide = read("llms.txt");
+const index = parseLocalCatalog(JSON.parse(read("registry/v1/index.json")));
+assert.deepEqual(index.examples.map(item => item.id).sort(), films.map(film => film.slug).sort());
+for (const file of ["index.json", "schema.json"]) {
+  const path = "registry/v1/" + file;
+  assert.equal(read(path), readFileSync("public/" + path, "utf8"));
+  assert(guide.includes(standalone("/" + path)) && guide.includes(canonical("/" + path)), `Missing registry link to ${file}`);
+}
+const urls = [...read("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
+const expected = [canonical(), ...films.map(({ slug }) => canonical("/" + slug))];
+assert.deepEqual(urls.sort(), expected.sort(), "Unexpected sitemap entries");
+
+for (const slug of ["", ...films.map((film) => film.slug)]) {
+  const html = slug ? read(slug + ".html") : home;
+  const path = slug ? "/" + slug : "";
+  assert(html.includes(`rel="canonical" href="${canonical(path)}"`), `Bad canonical for ${slug}`);
+  assert(html.includes(`href="${site.home}" aria-label="Grida home"`), "The mark must go to Grida home");
+  for (const link of [site.docs, site.downloads, site.repository, site.contact, site.privacy, site.terms]) {
+    assert(html.includes(`href="${link}"`), `Missing navigation destination ${link}`);
+  }
+  assert(!html.includes('src="/_next/'), "Root asset path escapes /examples");
+  assert(!html.includes("/_next/image?"), "Static artwork should load directly");
+  if (slug) {
+    assert(home.includes(`href="${site.basePath}${path}"`), `Missing card for ${slug}`);
+    assert(guide.includes(standalone(path)), `Missing agent link for ${slug}`);
+  }
+}
+for (const { slug, name, tags, description, poster, video, captions, preview, download, entrypoint } of films) {
+  const html = read(slug + ".html");
+  const entry = index.examples.find(item => item.id === slug)!;
+  assert(html.includes(`href="${download}"`) && html.includes(entrypoint), `Missing project for ${slug}`);
+  assert.equal(entry.name, name);
+  assert.deepEqual(entry.tags, tags);
+  assert(html.includes(new URL(poster.src, standalone()).href), `Missing share image for ${slug}`);
+  assert.equal(entry.description, description);
+  assert.equal(entry.entrypoint, sources[slug].entrypoint);
+  const folder = "subfolder" in sources[slug] ? "/" + sources[slug].subfolder : "";
+  assert.equal(entry.source.path, slug + folder);
+  assert.equal(entry.source.repository, site.repository);
+  assert.equal(entry.film.width, 1920);
+  assert.equal(entry.film.height, 1080);
+  assert.equal(entry.film.fps, sources[slug].fps);
+  assert.equal(entry.film.frames, sources[slug].frames);
+  assert.deepEqual(entry.film.video, artifact(filmAsset(releases[slug])));
+  for (const [url, ref] of [[poster.src, entry.thumbnail], [preview, entry.preview]] as const) {
+    const bytes = readFileSync("out" + url.slice(site.basePath.length));
+    assert(ref, "Missing website asset in registry");
+    assert.equal(bytes.length, ref.bytes);
+    assert.equal(createHash("sha256").update(bytes).digest("hex"), ref.sha256, url);
+  }
+  const player = html.match(/<video\b[^>]*>/)?.[0];
+  assert(player && player.includes(`src="${video}"`), `Missing full film for ${slug}`);
+  assert(player.includes("controls") && !/\b(?:muted|autoplay|loop)\b/i.test(player),
+    `Expected user-controlled playback for ${slug}`);
+  assert(!html.includes(preview), `Hover preview on detail page for ${slug}`);
+  assert(!home.includes(video), `Full film on gallery page for ${slug}`);
+  if (captions) {
+    assert(captions.startsWith(site.basePath + "/captions/"), `Non-local caption URL for ${slug}`);
+    assert(read(captions.slice(site.basePath.length + 1)).startsWith("WEBVTT"), `Invalid WebVTT for ${slug}`);
+    assert(html.match(/<track\b[^>]*>/)?.[0].includes(`src="${captions}"`), `Missing captions for ${slug}`);
+  }
+}
+console.log(`Verified ${expected.length} static pages, sitemap, llms.txt and Registry v1`);

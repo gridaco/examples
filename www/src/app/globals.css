@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #171717;
+  --color-muted: #646464;
+  --color-line: #e8e8e8;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+}
+
+@layer base {
+  body { color: var(--color-ink); }
+  h1 { font-size: clamp(2.6rem, 4.5vw, 4rem); line-height: 1.07; font-weight: 600; letter-spacing: -0.04em; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid #2361e8; outline-offset: 4px; }
+  footer a:hover { text-decoration: underline; }
+}
+
+.wrap { @apply container mx-auto px-4 2xl:max-w-[1400px]; }
+.page { @apply pt-8 pb-20 sm:pt-12 sm:pb-28; }
+.button {
+  @apply inline-flex min-h-9 items-center justify-center gap-2 rounded-full bg-ink px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-neutral-700;
+}
+.layout-option {
+  @apply grid h-8 w-9 place-items-center rounded-lg text-muted hover:text-ink aria-pressed:bg-white aria-pressed:text-ink aria-pressed:shadow-sm;
+}
+.gallery { @apply grid grid-cols-1 gap-x-7 gap-y-10 sm:grid-cols-2 lg:gap-y-12; }
+.project { @apply grid gap-4 rounded-xl; }
+@media (width >= 40rem) {
+  .gallery.rows { @apply grid-cols-1 gap-y-0; }
+  .rows .project { @apply grid-cols-[min(28%,280px)_1fr] items-center gap-8 rounded-none border-t border-line py-6; }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "@grida/examples-www",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "homepage": "https://grida.co/examples",
+  "type": "module",
+  "scripts": {
+    "dev": "NEXT_TELEMETRY_DISABLED=1 next dev --webpack --hostname 127.0.0.1 --port 3102",
+    "check": "NEXT_TELEMETRY_DISABLED=1 next typegen && tsc --noEmit",
+    "test": "bun --no-env-file test",
+    "build": "NEXT_TELEMETRY_DISABLED=1 next build --webpack && bun --no-env-file scripts/check-export.ts",
+    "preview": "bun --no-env-file scripts/preview.ts"
+  },
+  "dependencies": {
+    "lucide-react": "1.96.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/bun": "1.5.0",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.1.2"
+  }
+}

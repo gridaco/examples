@@ -4,6 +4,8 @@
 2. Keep project files, assets, credits, and licenses together in that folder. Write a `README.md` that explains how to run the project, why you made key choices, and what readers can try changing.
 3. Test the folder on its own with the latest public release of the tools it needs. Record the versions you tested in the README.
 
+For gallery releases, follow the [film delivery guidelines](registry/film/README.md). Keep full exports out of Git and use the dry run to verify the prepared media before publishing. Build installable projects from a reviewed source revision and follow the [registry workflow](registry/README.md#publish-installable-projects) before deploying the website.
+
 ## Working with upstream projects
 
 You can develop a sample alongside a local engine checkout. Select the local build explicitly and keep machine-specific paths and dependency overrides out of the project.

@@ -1,0 +1,255 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://grida.co/examples/registry/v1/schema.json",
+  "title": "Grida Examples Registry v1",
+  "description": "Each id is unique. Resolve artifact paths against assetBase. The hash segment must match sha256. Check these invariants in addition to JSON Schema validation.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "assetBase",
+    "examples"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "assetBase": {
+      "type": "string",
+      "pattern": "^https://[a-zA-Z0-9.-]+(?::[0-9]+)?/(?:[a-zA-Z0-9_-][a-zA-Z0-9_.-]*/)*$"
+    },
+    "examples": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/film"
+      }
+    }
+  },
+  "$defs": {
+    "positiveInteger": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "film": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "name",
+        "description",
+        "tags",
+        "source",
+        "entrypoint",
+        "runtime",
+        "project",
+        "thumbnail",
+        "film"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^film-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "type": {
+          "const": "film"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "repository",
+            "revision",
+            "path"
+          ],
+          "properties": {
+            "repository": {
+              "type": "string",
+              "pattern": "^https://[^\\s?#@]+$"
+            },
+            "revision": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{40}$"
+            },
+            "path": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9_-][a-zA-Z0-9_.-]*(?:/[a-zA-Z0-9_-][a-zA-Z0-9_.-]*)*$"
+            }
+          }
+        },
+        "entrypoint": {
+          "type": "string",
+          "pattern": "^(?:[a-zA-Z0-9_-][a-zA-Z0-9_.-]*/)*composition\\.timeline$"
+        },
+        "runtime": {
+          "type": "object",
+          "required": [
+            "name",
+            "testedVersion"
+          ],
+          "properties": {
+            "name": {
+              "const": "nothing"
+            },
+            "testedVersion": {
+              "type": "string",
+              "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+            }
+          }
+        },
+        "project": {
+          "$ref": "#/$defs/project"
+        },
+        "thumbnail": {
+          "$ref": "#/$defs/thumbnail"
+        },
+        "preview": {
+          "$ref": "#/$defs/preview"
+        },
+        "film": {
+          "type": "object",
+          "required": [
+            "width",
+            "height",
+            "fps",
+            "frames",
+            "video"
+          ],
+          "properties": {
+            "width": {
+              "$ref": "#/$defs/positiveInteger"
+            },
+            "height": {
+              "$ref": "#/$defs/positiveInteger"
+            },
+            "fps": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "frames": {
+              "$ref": "#/$defs/positiveInteger"
+            },
+            "video": {
+              "$ref": "#/$defs/video"
+            }
+          }
+        }
+      }
+    },
+    "project": {
+      "type": "object",
+      "required": [
+        "url",
+        "bytes",
+        "sha256",
+        "contentType"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^assets/[0-9a-f]{64}/project\\.zip$"
+        },
+        "bytes": {
+          "$ref": "#/$defs/positiveInteger"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "contentType": {
+          "const": "application/zip"
+        }
+      }
+    },
+    "thumbnail": {
+      "type": "object",
+      "required": [
+        "url",
+        "bytes",
+        "sha256",
+        "contentType"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^assets/[0-9a-f]{64}/thumbnail\\.webp$"
+        },
+        "bytes": {
+          "$ref": "#/$defs/positiveInteger"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "contentType": {
+          "const": "image/webp"
+        }
+      }
+    },
+    "preview": {
+      "type": "object",
+      "required": [
+        "url",
+        "bytes",
+        "sha256",
+        "contentType"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^assets/[0-9a-f]{64}/preview\\.mp4$"
+        },
+        "bytes": {
+          "$ref": "#/$defs/positiveInteger"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "contentType": {
+          "const": "video/mp4"
+        }
+      }
+    },
+    "video": {
+      "type": "object",
+      "required": [
+        "url",
+        "bytes",
+        "sha256",
+        "contentType"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^assets/[0-9a-f]{64}/film\\.mp4$"
+        },
+        "bytes": {
+          "$ref": "#/$defs/positiveInteger"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "contentType": {
+          "const": "video/mp4"
+        }
+      }
+    }
+  }
+}

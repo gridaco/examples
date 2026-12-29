@@ -1,0 +1,30 @@
+{
+  "name": "grida-examples-workspace",
+  "private": true,
+  "license": "MIT",
+  "homepage": "https://grida.co/examples",
+  "packageManager": "bun@1.4.0",
+  "workspaces": [
+    "www"
+  ],
+  "scripts": {
+    "dev:www": "bun --no-env-file run --cwd www dev",
+    "check:www": "bun --no-env-file run --cwd www check",
+    "test:www": "bun --no-env-file run --cwd www test",
+    "build:www": "bun --no-env-file run --cwd www build",
+    "preview:www": "bun --no-env-file run --cwd www preview",
+    "registry": "bun --no-env-file registry/cli.ts",
+    "check:registry": "bun --no-env-file registry/cli.ts check",
+    "test:registry": "tsc -p registry --noEmit && bun --no-env-file test ./registry && python3 -B -m unittest discover -s registry/film",
+    "verify": "bun run test:registry && bun run registry check-gallery && bun run check:www && bun run test:www && bun run build:www"
+  },
+  "devDependencies": {
+    "@types/bun": "1.5.0",
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
+  },
+  "dependencies": {
+    "ajv": "8.21.0",
+    "yaml": "2.9.1"
+  }
+}

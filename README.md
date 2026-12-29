@@ -9,12 +9,12 @@ Watch a film, see how it was made, and open the editable timeline in Grida Film.
 <table>
   <tr>
     <td valign="top" width="33%">
-      <a href="https://grida.co/examples/film-tom-tom"><img src="https://examples.grida.co/assets/abfa83543d2d9a2db217810e60c319913449aeaeb795aec3196467fa2ba6bece/thumbnail.webp" width="100%" alt="A mouse listens on a rooftop against the orange Manhattan skyline."><br><strong>Tom Tom</strong></a><br>
-      <sub>Title sequence · 1:08 · <a href="https://github.com/gridaco/examples/tree/403e0fa05eaeee5528f4c625ee1185f7253978e3/film-tom-tom">Source</a></sub>
-    </td>
-    <td valign="top" width="33%">
       <a href="https://grida.co/examples/film-stellar-parallax"><img src="https://examples.grida.co/assets/50dddfcc08195bf4f6a08d65019eafeeada88ba4dc2f843e3888bd05800718a7/thumbnail.webp" width="100%" alt="A star glints in the passenger’s open eye as she winks."><br><strong>Stellar Parallax</strong></a><br>
       <sub>Animated short · 2:51 · <a href="https://github.com/gridaco/examples/tree/403e0fa05eaeee5528f4c625ee1185f7253978e3/film-stellar-parallax/passenger-04">Source</a></sub>
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://grida.co/examples/film-tom-tom"><img src="https://examples.grida.co/assets/abfa83543d2d9a2db217810e60c319913449aeaeb795aec3196467fa2ba6bece/thumbnail.webp" width="100%" alt="A mouse listens on a rooftop against the orange Manhattan skyline."><br><strong>Tom Tom</strong></a><br>
+      <sub>Title sequence · 1:08 · <a href="https://github.com/gridaco/examples/tree/403e0fa05eaeee5528f4c625ee1185f7253978e3/film-tom-tom">Source</a></sub>
     </td>
     <td valign="top" width="33%">
       <a href="https://grida.co/examples/film-grida-logo-motion"><img src="https://examples.grida.co/assets/19b2cae1de29493df5ad9fa2573d40cfb52c9b2dedd1b05055a5894a310c0a8a/thumbnail.webp" width="100%" alt="The finished white Grida wordmark on black."><br><strong>Grida Logo Motion</strong></a><br>

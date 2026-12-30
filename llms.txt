@@ -66,6 +66,10 @@ type Artifact = {
 
 ### Install a project
 
+[Install Grida CLI](https://grida.co/docs/cli#install) and check `grida --help`. If it lists `init`, go to the folder where you keep your projects and run `grida init --example <id>` using the full catalog ID. Grida verifies and extracts the ZIP into a new folder named after the ID. That folder must not already exist. In Grida Film, open the declared `entrypoint` relative to the new folder.
+
+If your CLI lacks `init`, choose **Download project** on the example page and unzip the project. For a manual installation or a registry client, follow these steps.
+
 1. Use the default catalog or an explicitly trusted custom URL. Use HTTPS for public registries. A loopback HTTP server can serve a local test catalog. Validate the URL and destination origin before each request. Reject credentials, unexpected redirects and paths that escape the declared asset base. Never forward registry credentials to the asset host.
 2. Resolve an ID from one catalog snapshot. Fetch only `project` for installation. Stream into a temporary file and verify the declared size and digest before extraction. A trusted expected digest must match. The digest in an untrusted catalog alone cannot authenticate its author.
 3. Choose a new folder, normally named after the ID. The ZIP root contains the project contents directly. Extract into fresh staging beside the destination. Bound file counts and decompressed sizes. Reject absolute or escaping paths, duplicate or colliding names, symlinks, special files and attempts to overwrite existing files.

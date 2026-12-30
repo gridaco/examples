@@ -34,6 +34,7 @@ const expected = [canonical(), ...films.map(({ slug }) => canonical("/" + slug))
 assert.deepEqual(urls.sort(), expected.sort(), "Unexpected sitemap entries");
 
 assert.doesNotMatch(guide, /grida-examples\.vercel\.app/i, "Deployment hostname in llms.txt");
+assert(guide.includes(`](${site.cliInstall})`), "Missing CLI installation guide in llms.txt");
 for (const url of [...expected, canonical("/llms.txt"), ...registryFiles.map(path => canonical("/" + path))]) {
   assert(guide.includes(`](${url})`), `Missing canonical link to ${url} in llms.txt`);
 }
@@ -50,10 +51,18 @@ for (const slug of ["", ...films.map((film) => film.slug)]) {
   assert(!/\/examples\/(stills|previews|captions)\//.test(html), "Unexpected local media URL");
   assert(!html.includes("/_next/image?"), "Static artwork should load directly");
 }
-for (const { slug, name, tags, description, poster, images, video, captions, preview, download, entrypoint } of films) {
+for (const film of films) {
+  const { slug, name, tags, description, poster, images, video, captions, preview, download, source, instructions } = film;
   const html = read(slug + ".html");
   const entry = index.examples.find(item => item.id === slug)!;
-  assert(html.includes(`href="${download}"`) && html.includes(entrypoint), `Missing project for ${slug}`);
+  assert(html.includes(`href="${download}"`), `Missing project download for ${slug}`);
+  assert(html.includes(`>${entry.entrypoint}</code>`), `Missing entrypoint for ${slug}`);
+  assert(html.includes(`href="${source}"`) && html.includes(`href="${instructions}"`), `Missing source links for ${slug}`);
+  const command = `grida init --example ${entry.id}`;
+  assert(guide.includes(`\`${command}\``), `Missing command for ${slug} in llms.txt`);
+  assert(html.includes(`>${command}</code>`), `Missing visible command for ${slug}`);
+  assert(html.includes('aria-label="Copy command"'), `Missing copy button for ${slug}`);
+  assert(html.includes(`href="${site.cliInstall}"`), `Missing CLI installation guide for ${slug}`);
   assert.equal(entry.name, name);
   assert.deepEqual(entry.tags, tags);
   assert(html.includes(`property="og:image" content="${poster.src}"`), `Missing share image for ${slug}`);

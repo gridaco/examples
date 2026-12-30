@@ -22,7 +22,7 @@ bun --no-env-file run build:www
 bun --no-env-file run preview:www
 ```
 
-The build checks the exported pages, including the full player, caption links, canonical links, sitemap and `llms.txt`. The preview serves `www/out/` with the same path prefix as production. Use `PORT=3103` to run it alongside the development server.
+The build checks the exported pages, including the full player, caption links, project downloads, CLI commands, canonical links, sitemap and `llms.txt`. The preview serves `www/out/` with the same path prefix as production. Use `PORT=3103` to run it alongside the development server.
 
 ## Content
 
@@ -56,7 +56,7 @@ Follow the [Film delivery guide](../registry/film/README.md) to prepare, check a
 
 - [Catalog](https://grida.co/examples/registry/v1/index.json) lists the published examples with direct artifact references. The same catalog powers the project download and film player on each detail page.
 - [Schema](https://grida.co/examples/registry/v1/schema.json) validates the wire format. The [validator](../registry/catalog.ts) also checks unique IDs, paths, hashes and sizes.
-- [Guide](https://grida.co/examples/llms.txt) combines the [root llms.txt](../llms.txt) with generated links to each film on `grida.co/examples`.
+- [Guide](https://grida.co/examples/llms.txt) combines the [root llms.txt](../llms.txt) with each film’s link, `grida init --example <id>` command and entrypoint. The detail pages use the same registry IDs and keep a direct ZIP download for users whose [Grida CLI](https://grida.co/docs/cli#install) lacks `init`.
 
 The site needs no runtime registry API. The catalog, schema and guide revalidate independently of immutable CDN artifacts.
 

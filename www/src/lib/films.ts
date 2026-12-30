@@ -53,6 +53,7 @@ function selectFilm(release: (typeof catalog.examples)[number]) {
     silent,
     video: new URL(release.film.video.url, catalog.assetBase).href,
     download: new URL(release.project.url, catalog.assetBase).href,
+    initCommand: `grida init --example ${release.id}`,
     size: release.project.bytes >= 1_000_000
       ? (release.project.bytes / 1_000_000).toFixed(1) + " MB"
       : Math.ceil(release.project.bytes / 1000) + " KB",

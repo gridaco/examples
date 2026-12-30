@@ -6,6 +6,7 @@ export const site = {
   media: "https://examples.grida.co",
   home: origin + "/home",
   docs: origin + "/docs",
+  cliInstall: origin + "/docs/cli#install",
   downloads: origin + "/downloads",
   contact: origin + "/contact",
   privacy: origin + "/privacy",

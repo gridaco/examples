@@ -1,0 +1,13 @@
+# Local renders and exports
+/renders/
+/exports/
+/*.mp4
+/*.mov
+/.DS_Store
+
+# Written by tools/setup.sh from the scripts in tools/
+/scenes/
+/art/
+/sound/
+/composition.timeline
+/thumbnail.nothing
